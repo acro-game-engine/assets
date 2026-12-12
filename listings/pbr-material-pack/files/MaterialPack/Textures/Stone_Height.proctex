@@ -1,0 +1,18 @@
+{
+  "angle" : 0,
+  "colorA" : [0.3, 0.3, 0.3],
+  "colorB" : [0.85, 0.85, 0.85],
+  "colorC" : [0.02, 0.03, 0.05],
+  "columns" : 8,
+  "fraction" : 0.5,
+  "generator" : "ridged",
+  "height" : 512,
+  "margin" : 0.2,
+  "normalStrength" : 2,
+  "octaves" : 6,
+  "rows" : 8,
+  "scale" : 4,
+  "seed" : 3,
+  "variation" : 0.25,
+  "width" : 512
+}

@@ -1,0 +1,282 @@
+{
+  "nodes" : [
+    {
+      "condition" : "quest.wolfCull == \"done\"",
+      "else" : "statusReady",
+      "id" : "statusDone",
+      "next" : "afterLine",
+      "position" : [0, 0],
+      "type" : "condition"
+    },
+    {
+      "id" : "afterLine",
+      "next" : "end",
+      "position" : [260, 0],
+      "speaker" : "hale",
+      "text" : "The roads are quieter thanks to you. The gate's always open to you.",
+      "type" : "line"
+    },
+    {
+      "condition" : "quest.wolfCull == \"ready\"",
+      "else" : "statusActive",
+      "id" : "statusReady",
+      "next" : "turnInLine",
+      "position" : [260, 120],
+      "type" : "condition"
+    },
+    {
+      "id" : "turnInLine",
+      "next" : "turnInEvent",
+      "position" : [520, 0],
+      "speaker" : "hale",
+      "text" : "Six pelts! You've done the village a real service.",
+      "type" : "line"
+    },
+    {
+      "args" : {
+        "choice" : 0,
+        "quest" : "wolfCull"
+      },
+      "event" : "quest.turnIn",
+      "id" : "turnInEvent",
+      "next" : "markDone",
+      "position" : [780, 0],
+      "type" : "event"
+    },
+    {
+      "changes" : [
+        {
+          "value" : "done",
+          "variable" : "quest.wolfCull"
+        }
+      ],
+      "id" : "markDone",
+      "next" : "rewardLine",
+      "position" : [1040, 0],
+      "type" : "set"
+    },
+    {
+      "id" : "rewardLine",
+      "next" : "end",
+      "position" : [1300, 0],
+      "speaker" : "hale",
+      "text" : "Here: {rewardGold} gold, as promised. Spend it at Mira's before the drink gets it.",
+      "type" : "line"
+    },
+    {
+      "condition" : "quest.wolfCull == \"active\"",
+      "else" : "offerCheck",
+      "id" : "statusActive",
+      "next" : "reminder",
+      "position" : [520, 120],
+      "type" : "condition"
+    },
+    {
+      "id" : "reminder",
+      "next" : "reminderChoice",
+      "position" : [780, 120],
+      "speaker" : "hale",
+      "text" : "Still {wolvesSlain} of {wolvesNeeded} pelts. The pack dens in the woods east of the mill.",
+      "type" : "line"
+    },
+    {
+      "choices" : [
+        {
+          "next" : "end",
+          "text" : "I'm on it."
+        },
+        {
+          "next" : "abandonEvent",
+          "text" : "I want to give up on this."
+        }
+      ],
+      "id" : "reminderChoice",
+      "position" : [1040, 120],
+      "type" : "choice"
+    },
+    {
+      "args" : {
+        "quest" : "wolfCull"
+      },
+      "event" : "quest.abandon",
+      "id" : "abandonEvent",
+      "next" : "markAbandoned",
+      "position" : [1300, 120],
+      "type" : "event"
+    },
+    {
+      "changes" : [
+        {
+          "value" : "available",
+          "variable" : "quest.wolfCull"
+        },
+        {
+          "value" : 0,
+          "variable" : "wolvesSlain"
+        }
+      ],
+      "id" : "markAbandoned",
+      "next" : "abandonLine",
+      "position" : [1560, 0],
+      "type" : "set"
+    },
+    {
+      "id" : "abandonLine",
+      "next" : "end",
+      "position" : [1820, 0],
+      "speaker" : "hale",
+      "text" : "Hm. Come back if you find your nerve.",
+      "type" : "line"
+    },
+    {
+      "condition" : "timesDeclined > 0",
+      "else" : "offer",
+      "id" : "offerCheck",
+      "next" : "offerAgain",
+      "position" : [780, 240],
+      "type" : "condition"
+    },
+    {
+      "id" : "offer",
+      "next" : "offerChoice",
+      "position" : [1040, 240],
+      "speaker" : "hale",
+      "text" : "You there, you look handy with a blade. Wolves have been taking our sheep.",
+      "type" : "line"
+    },
+    {
+      "id" : "offerAgain",
+      "next" : "offerChoice",
+      "position" : [1040, 360],
+      "speaker" : "hale",
+      "text" : "Back again. Changed your mind about those wolves?",
+      "type" : "line"
+    },
+    {
+      "choices" : [
+        {
+          "next" : "acceptEvent",
+          "text" : "I'll do it."
+        },
+        {
+          "condition" : "timesDeclined == 0",
+          "next" : "details",
+          "text" : "Tell me more first."
+        },
+        {
+          "next" : "decline",
+          "text" : "Not right now."
+        }
+      ],
+      "id" : "offerChoice",
+      "position" : [1300, 240],
+      "speaker" : "hale",
+      "text" : "Bring me {wolvesNeeded} wolf pelts and I'll pay {rewardGold} gold.",
+      "type" : "choice"
+    },
+    {
+      "id" : "details",
+      "next" : "offerChoice",
+      "position" : [1560, 120],
+      "speaker" : "hale",
+      "text" : "A pack of six or so, led by a grey brute. They den east of the mill. Watch your flanks.",
+      "type" : "line"
+    },
+    {
+      "args" : {
+        "quest" : "wolfCull"
+      },
+      "event" : "quest.accept",
+      "id" : "acceptEvent",
+      "next" : "markActive",
+      "position" : [1560, 240],
+      "type" : "event"
+    },
+    {
+      "changes" : [
+        {
+          "value" : "active",
+          "variable" : "quest.wolfCull"
+        }
+      ],
+      "id" : "markActive",
+      "next" : "acceptLine",
+      "position" : [1820, 120],
+      "type" : "set"
+    },
+    {
+      "id" : "acceptLine",
+      "next" : "end",
+      "position" : [2080, 0],
+      "speaker" : "hale",
+      "text" : "Good. Bring the pelts here when you have them.",
+      "type" : "line"
+    },
+    {
+      "changes" : [
+        {
+          "op" : "add",
+          "value" : 1,
+          "variable" : "timesDeclined"
+        }
+      ],
+      "id" : "decline",
+      "next" : "declineLine",
+      "position" : [1560, 360],
+      "type" : "set"
+    },
+    {
+      "id" : "declineLine",
+      "next" : "end",
+      "position" : [1820, 240],
+      "speaker" : "hale",
+      "text" : "Suit yourself. The offer stands.",
+      "type" : "line"
+    },
+    {
+      "id" : "end",
+      "position" : [520, 240],
+      "type" : "end"
+    }
+  ],
+  "speakers" : [
+    {
+      "color" : "#D9644A",
+      "id" : "hale",
+      "name" : "Captain Hale"
+    },
+    {
+      "color" : "#8FC1FF",
+      "id" : "player",
+      "name" : "You"
+    }
+  ],
+  "start" : "statusDone",
+  "variables" : [
+    {
+      "default" : "available",
+      "name" : "quest.wolfCull",
+      "type" : "text"
+    },
+    {
+      "default" : 0,
+      "name" : "wolvesSlain",
+      "type" : "number"
+    },
+    {
+      "default" : 6,
+      "name" : "wolvesNeeded",
+      "type" : "number"
+    },
+    {
+      "default" : 0,
+      "name" : "timesDeclined",
+      "type" : "number"
+    },
+    {
+      "default" : 50,
+      "name" : "rewardGold",
+      "type" : "number"
+    }
+  ]
+}

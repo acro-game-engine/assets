@@ -1,0 +1,93 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [3, 1.5],
+        "type" : "uv"
+      },
+      {
+        "id" : "b",
+        "texture" : "MaterialPack/Textures/Brick.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "gt",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "g",
+        "texture" : "MaterialPack/Textures/Grime.proctex",
+        "type" : "texture",
+        "uv" : "gt"
+      },
+      {
+        "a" : "b.rgb",
+        "b" : "g.rgb",
+        "factor" : 0.55,
+        "id" : "dirty",
+        "mode" : "overlay",
+        "type" : "blend"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:aa118144e9053352131b4925c521aec1#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "gn",
+        "normalMap" : true,
+        "texture" : "asset:d13fd16264077cc6b5abbbdc1e5c1e95#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "a" : "nm.xyz",
+        "b" : "gn.xyz",
+        "c" : 0,
+        "id" : "nsum",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "rough",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.82,
+        "outMin" : 0.95,
+        "type" : "remap",
+        "value" : "g.x"
+      }
+    ],
+    "output" : {
+      "baseColor" : "dirty.rgb",
+      "normal" : "nsum.xyz",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

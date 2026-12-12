@@ -1,0 +1,2453 @@
+{
+  "arrangement": [
+    "theme",
+    "bloom",
+    "rest"
+  ],
+  "genre": "orchestral",
+  "key": "D",
+  "master": {
+    "reverbMix": 0.3,
+    "reverbSize": 0.85,
+    "volume": 0.9
+  },
+  "mood": "calm",
+  "sampleRate": 44100,
+  "scale": "major",
+  "sections": [
+    {
+      "bars": 8,
+      "name": "theme",
+      "progression": "I V6 vi iii IV I6 ii7 V",
+      "tracks": {
+        "Flute": {
+          "notes": [
+            {
+              "length": 1.9,
+              "pitch": "F#5",
+              "start": 0,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 2,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 3,
+              "velocity": 0.72
+            },
+            {
+              "length": 2.85,
+              "pitch": "E5",
+              "start": 4,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "C#5",
+              "start": 7,
+              "velocity": 0.72
+            },
+            {
+              "length": 1.425,
+              "pitch": "D5",
+              "start": 8,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "B4",
+              "start": 9.5,
+              "velocity": 0.72
+            },
+            {
+              "length": 1.9,
+              "pitch": "F#5",
+              "start": 10,
+              "velocity": 0.72
+            },
+            {
+              "length": 1.9,
+              "pitch": "A5",
+              "start": 12,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "F#5",
+              "start": 14,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 15,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 16,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 17,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 18,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 19,
+              "velocity": 0.72
+            },
+            {
+              "length": 2.85,
+              "pitch": "F#5",
+              "start": 20,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 23,
+              "velocity": 0.72
+            },
+            {
+              "length": 1.425,
+              "pitch": "G5",
+              "start": 24,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "F#5",
+              "start": 25.5,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 26,
+              "velocity": 0.72
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 27,
+              "velocity": 0.72
+            },
+            {
+              "length": 2.85,
+              "pitch": "E5",
+              "start": 28,
+              "velocity": 0.8
+            }
+          ]
+        },
+        "Harp": {
+          "mute": true
+        }
+      }
+    },
+    {
+      "bars": 8,
+      "name": "bloom",
+      "progression": "IV V iii vi IV V I V",
+      "tracks": {
+        "Flute": {
+          "notes": [
+            {
+              "length": 1.9,
+              "pitch": "B5",
+              "start": 0,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 2,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 3,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "A5",
+              "start": 4,
+              "velocity": 0.86
+            },
+            {
+              "length": 1.9,
+              "pitch": "E5",
+              "start": 6,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.425,
+              "pitch": "F#5",
+              "start": 8,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.475,
+              "pitch": "E5",
+              "start": 9.5,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "C#5",
+              "start": 10,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 11,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "D5",
+              "start": 12,
+              "velocity": 0.86
+            },
+            {
+              "length": 1.9,
+              "pitch": "F#5",
+              "start": 14,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 16,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 17,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "B5",
+              "start": 18,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "D6",
+              "start": 19,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "C#6",
+              "start": 20,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 22,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 23,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "F#5",
+              "start": 24,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.475,
+              "pitch": "E5",
+              "start": 25,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 25.5,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "A5",
+              "start": 26,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "E5",
+              "start": 28,
+              "velocity": 0.86
+            },
+            {
+              "length": 0.95,
+              "pitch": "C#5",
+              "start": 30,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 31,
+              "velocity": 0.78
+            }
+          ]
+        },
+        "Piano": {
+          "pattern": {
+            "kind": "arpeggio",
+            "octave": 4,
+            "rate": 0.5,
+            "style": "up"
+          }
+        }
+      }
+    },
+    {
+      "bars": 8,
+      "name": "rest",
+      "progression": "vi IV I V vi IV ii7 V7",
+      "tracks": {
+        "Clarinet": {
+          "notes": [
+            {
+              "length": 3.8,
+              "pitch": "D5",
+              "start": 0,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "D5",
+              "start": 4,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "F#4",
+              "start": 8,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "E4",
+              "start": 12,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "F#4",
+              "start": 16,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "G4",
+              "start": 20,
+              "velocity": 0.68
+            },
+            {
+              "length": 3.8,
+              "pitch": "A4",
+              "start": 24,
+              "velocity": 0.68
+            },
+            {
+              "length": 1.9,
+              "pitch": "G4",
+              "start": 28,
+              "velocity": 0.68
+            },
+            {
+              "length": 1.9,
+              "pitch": "E4",
+              "start": 30,
+              "velocity": 0.6
+            }
+          ]
+        },
+        "Flute": {
+          "mute": true
+        },
+        "Harp": {
+          "mute": true
+        },
+        "Strings": {
+          "pattern": {
+            "kind": "chords",
+            "style": "pad",
+            "velocity": 0.6
+          }
+        }
+      }
+    }
+  ],
+  "seed": 101,
+  "swing": 0,
+  "tempo": 81,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "tracks": [
+    {
+      "instrument": "keys",
+      "name": "Piano",
+      "pan": -0.2,
+      "pattern": {
+        "kind": "arpeggio",
+        "octave": 4,
+        "rate": 0.5,
+        "style": "upDown"
+      },
+      "reverb": 0.4,
+      "samples": {
+        "preset": "Grand Piano (VCSL)",
+        "program": 0,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "A#0",
+            "release": 0.45,
+            "root": "A0",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A0 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#1",
+            "low": "B0",
+            "release": 0.45,
+            "root": "C1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C1 v1.ogg",
+            "tune": -4,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E1",
+            "low": "D1",
+            "release": 0.45,
+            "root": "D#1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds1 v1.ogg",
+            "tune": 11,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G1",
+            "low": "F1",
+            "release": 0.45,
+            "root": "F#1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs1 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#1",
+            "low": "G#1",
+            "release": 0.45,
+            "root": "A1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A1 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#2",
+            "low": "B1",
+            "release": 0.45,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C2 v1.ogg",
+            "tune": 9,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E2",
+            "low": "D2",
+            "release": 0.45,
+            "root": "D#2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds2 v1.ogg",
+            "tune": 8,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G2",
+            "low": "F2",
+            "release": 0.45,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs2 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#2",
+            "low": "G#2",
+            "release": 0.45,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A2 v1.ogg",
+            "tune": 6,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#3",
+            "low": "B2",
+            "release": 0.45,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C3 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "D#3",
+            "low": "D3",
+            "release": 0.45,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D3 v1.ogg",
+            "tune": 5,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "F3",
+            "low": "E3",
+            "release": 0.45,
+            "root": "E3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E3 v1.ogg",
+            "tune": 6,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G3",
+            "low": "F#3",
+            "release": 0.45,
+            "root": "F#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs3 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G#3",
+            "release": 0.45,
+            "root": "G#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs3 v1.ogg",
+            "tune": 4,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "B3",
+            "low": "A#3",
+            "release": 0.45,
+            "root": "A#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As3 v1.ogg",
+            "tune": 6,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#4",
+            "low": "C4",
+            "release": 0.45,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C4 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "D#4",
+            "low": "D4",
+            "release": 0.45,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D4 v1.ogg",
+            "tune": 8,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "F4",
+            "low": "E4",
+            "release": 0.45,
+            "root": "E4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E4 v1.ogg",
+            "tune": 6,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G4",
+            "low": "F#4",
+            "release": 0.45,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs4 v1.ogg",
+            "tune": 8,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A4",
+            "low": "G#4",
+            "release": 0.45,
+            "root": "G#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs4 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "B4",
+            "low": "A#4",
+            "release": 0.45,
+            "root": "A#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As4 v1.ogg",
+            "tune": 5,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#5",
+            "low": "C5",
+            "release": 0.45,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C5 v1.ogg",
+            "tune": 5,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "D#5",
+            "low": "D5",
+            "release": 0.45,
+            "root": "D5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "F5",
+            "low": "E5",
+            "release": 0.45,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G5",
+            "low": "F#5",
+            "release": 0.45,
+            "root": "F#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A5",
+            "low": "G#5",
+            "release": 0.45,
+            "root": "G#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "B5",
+            "low": "A#5",
+            "release": 0.45,
+            "root": "A#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#6",
+            "low": "C6",
+            "release": 0.45,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C6 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E6",
+            "low": "D6",
+            "release": 0.45,
+            "root": "D#6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds6 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "G6",
+            "low": "F6",
+            "release": 0.45,
+            "root": "F#6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs6 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#6",
+            "low": "G#6",
+            "release": 0.45,
+            "root": "A6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A6 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "C#7",
+            "low": "B6",
+            "release": 0.45,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C7 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "F#7",
+            "low": "D7",
+            "release": 0.45,
+            "root": "D#7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds7 v1.ogg",
+            "tune": -6,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#7",
+            "low": "G7",
+            "release": 0.45,
+            "root": "A7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A7 v1.ogg",
+            "tune": 7,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "low": "B7",
+            "release": 0.45,
+            "root": "C8",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C8 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#0",
+            "release": 0.45,
+            "root": "A0",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A0 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#1",
+            "low": "B0",
+            "release": 0.45,
+            "root": "C1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C1 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E1",
+            "low": "D1",
+            "release": 0.45,
+            "root": "D#1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds1 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G1",
+            "low": "F1",
+            "release": 0.45,
+            "root": "F#1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs1 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#1",
+            "low": "G#1",
+            "release": 0.45,
+            "root": "A1",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A1 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#2",
+            "low": "B1",
+            "release": 0.45,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C2 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E2",
+            "low": "D2",
+            "release": 0.45,
+            "root": "D#2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds2 v2.ogg",
+            "tune": 7,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G2",
+            "low": "F2",
+            "release": 0.45,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs2 v2.ogg",
+            "tune": -9,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#2",
+            "low": "G#2",
+            "release": 0.45,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A2 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#3",
+            "low": "B2",
+            "release": 0.45,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C3 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "D#3",
+            "low": "D3",
+            "release": 0.45,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D3 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "F3",
+            "low": "E3",
+            "release": 0.45,
+            "root": "E3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E3 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G3",
+            "low": "F#3",
+            "release": 0.45,
+            "root": "F#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs3 v2.ogg",
+            "tune": -6,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G#3",
+            "release": 0.45,
+            "root": "G#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs3 v2.ogg",
+            "tune": -3,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "B3",
+            "low": "A#3",
+            "release": 0.45,
+            "root": "A#3",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As3 v2.ogg",
+            "tune": -7,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#4",
+            "low": "C4",
+            "release": 0.45,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C4 v2.ogg",
+            "tune": -5,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "D#4",
+            "low": "D4",
+            "release": 0.45,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D4 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "F4",
+            "low": "E4",
+            "release": 0.45,
+            "root": "E4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E4 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G4",
+            "low": "F#4",
+            "release": 0.45,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs4 v2.ogg",
+            "tune": 3,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A4",
+            "low": "G#4",
+            "release": 0.45,
+            "root": "G#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs4 v2.ogg",
+            "tune": -8,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "B4",
+            "low": "A#4",
+            "release": 0.45,
+            "root": "A#4",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As4 v2.ogg",
+            "tune": -6,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#5",
+            "low": "C5",
+            "release": 0.45,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "D#5",
+            "low": "D5",
+            "release": 0.45,
+            "root": "D5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano D5 v2.ogg",
+            "tune": -5,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "F5",
+            "low": "E5",
+            "release": 0.45,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano E5 v2.ogg",
+            "tune": -6,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G5",
+            "low": "F#5",
+            "release": 0.45,
+            "root": "F#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs5 v2.ogg",
+            "tune": -4,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A5",
+            "low": "G#5",
+            "release": 0.45,
+            "root": "G#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Gs5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "B5",
+            "low": "A#5",
+            "release": 0.45,
+            "root": "A#5",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano As5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#6",
+            "low": "C6",
+            "release": 0.45,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C6 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E6",
+            "low": "D6",
+            "release": 0.45,
+            "root": "D#6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds6 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G6",
+            "low": "F6",
+            "release": 0.45,
+            "root": "F#6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs6 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#6",
+            "low": "G#6",
+            "release": 0.45,
+            "root": "A6",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A6 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "C#7",
+            "low": "B6",
+            "release": 0.45,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C7 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E7",
+            "low": "D7",
+            "release": 0.45,
+            "root": "D#7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Ds7 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "G7",
+            "low": "F7",
+            "release": 0.45,
+            "root": "F#7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano Fs7 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#7",
+            "low": "G#7",
+            "release": 0.45,
+            "root": "A7",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano A7 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "low": "B7",
+            "release": 0.45,
+            "root": "C8",
+            "sample": "MusicLoops/Instruments/Grand Piano/GrandPiano C8 v2.ogg",
+            "velocityLow": 85
+          }
+        ]
+      },
+      "volume": 0.858
+    },
+    {
+      "instrument": "strings",
+      "name": "Strings",
+      "pan": 0.15,
+      "pattern": {
+        "kind": "chords",
+        "style": "pad"
+      },
+      "reverb": 0.5,
+      "samples": {
+        "preset": "Strings (VSCO 2 CE)",
+        "program": 48,
+        "zones": [
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D2",
+            "loop": true,
+            "loopEnd": 209367,
+            "loopStart": 144534,
+            "release": 0.5,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Strings/Strings C2 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F2",
+            "loop": true,
+            "loopEnd": 156056,
+            "loopStart": 68119,
+            "low": "D#2",
+            "release": 0.5,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Strings/Strings E2 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A2",
+            "loop": true,
+            "loopEnd": 136636,
+            "loopStart": 68143,
+            "low": "F#2",
+            "release": 0.5,
+            "root": "G2",
+            "sample": "MusicLoops/Instruments/Strings/Strings G2 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C3",
+            "loop": true,
+            "loopEnd": 160734,
+            "loopStart": 77702,
+            "low": "A#2",
+            "release": 0.5,
+            "root": "B2",
+            "sample": "MusicLoops/Instruments/Strings/Strings B2 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D#3",
+            "loop": true,
+            "loopEnd": 209370,
+            "loopStart": 146061,
+            "low": "C#3",
+            "release": 0.5,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Strings/Strings D3 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F#3",
+            "loop": true,
+            "loopEnd": 185813,
+            "loopStart": 116500,
+            "low": "E3",
+            "release": 0.5,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Strings/Strings F3 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A3",
+            "loop": true,
+            "loopEnd": 188846,
+            "loopStart": 122223,
+            "low": "G3",
+            "release": 0.5,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Strings/Strings G3 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C4",
+            "loop": true,
+            "loopEnd": 217719,
+            "loopStart": 144262,
+            "low": "A#3",
+            "release": 0.5,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Strings/Strings B3 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "E4",
+            "loop": true,
+            "loopEnd": 200573,
+            "loopStart": 134322,
+            "low": "C#4",
+            "release": 0.5,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Strings/Strings D4 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 140119,
+            "loopStart": 82766,
+            "low": "F4",
+            "release": 0.5,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Strings/Strings Fs4 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A#4",
+            "loop": true,
+            "loopEnd": 177441,
+            "loopStart": 102234,
+            "low": "G#4",
+            "release": 0.5,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Strings/Strings A4 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D5",
+            "loop": true,
+            "loopEnd": 201045,
+            "loopStart": 147849,
+            "low": "B4",
+            "release": 0.5,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Strings/Strings C5 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F5",
+            "loop": true,
+            "loopEnd": 186314,
+            "loopStart": 121661,
+            "low": "D#5",
+            "release": 0.5,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Strings/Strings E5 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A5",
+            "loop": true,
+            "loopEnd": 168974,
+            "loopStart": 100729,
+            "low": "F#5",
+            "release": 0.5,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Strings/Strings G5 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C6",
+            "loop": true,
+            "loopEnd": 185133,
+            "loopStart": 131713,
+            "low": "A#5",
+            "release": 0.5,
+            "root": "B5",
+            "sample": "MusicLoops/Instruments/Strings/Strings B5 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 139406,
+            "loopStart": 85629,
+            "low": "C#6",
+            "release": 0.5,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Strings/Strings D6 v1.ogg",
+            "velocityHigh": 90
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D2",
+            "loop": true,
+            "loopEnd": 218482,
+            "loopStart": 135149,
+            "release": 0.5,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Strings/Strings C2 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F2",
+            "loop": true,
+            "loopEnd": 95364,
+            "loopStart": 30927,
+            "low": "D#2",
+            "release": 0.5,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Strings/Strings E2 v2.ogg",
+            "tune": 6,
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A2",
+            "loop": true,
+            "loopEnd": 84036,
+            "loopStart": 30928,
+            "low": "F#2",
+            "release": 0.5,
+            "root": "G2",
+            "sample": "MusicLoops/Instruments/Strings/Strings G2 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C3",
+            "loop": true,
+            "loopEnd": 122419,
+            "loopStart": 52939,
+            "low": "A#2",
+            "release": 0.5,
+            "root": "B2",
+            "sample": "MusicLoops/Instruments/Strings/Strings B2 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D#3",
+            "loop": true,
+            "loopEnd": 130330,
+            "loopStart": 48598,
+            "low": "C#3",
+            "release": 0.5,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Strings/Strings D3 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F#3",
+            "loop": true,
+            "loopEnd": 157068,
+            "loopStart": 89515,
+            "low": "E3",
+            "release": 0.5,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Strings/Strings F3 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A3",
+            "loop": true,
+            "loopEnd": 127121,
+            "loopStart": 53173,
+            "low": "G3",
+            "release": 0.5,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Strings/Strings G3 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C4",
+            "loop": true,
+            "loopEnd": 140158,
+            "loopStart": 59260,
+            "low": "A#3",
+            "release": 0.5,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Strings/Strings B3 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "E4",
+            "loop": true,
+            "loopEnd": 106264,
+            "loopStart": 39701,
+            "low": "C#4",
+            "release": 0.5,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Strings/Strings D4 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 140547,
+            "loopStart": 73768,
+            "low": "F4",
+            "release": 0.5,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Strings/Strings Fs4 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A#4",
+            "loop": true,
+            "loopEnd": 175204,
+            "loopStart": 93670,
+            "low": "G#4",
+            "release": 0.5,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Strings/Strings A4 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "D5",
+            "loop": true,
+            "loopEnd": 164736,
+            "loopStart": 85251,
+            "low": "B4",
+            "release": 0.5,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Strings/Strings C5 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "F5",
+            "loop": true,
+            "loopEnd": 132235,
+            "loopStart": 67001,
+            "low": "D#5",
+            "release": 0.5,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Strings/Strings E5 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "A5",
+            "loop": true,
+            "loopEnd": 202338,
+            "loopStart": 135011,
+            "low": "F#5",
+            "release": 0.5,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Strings/Strings G5 v2.ogg",
+            "tune": -4,
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "high": "C6",
+            "loop": true,
+            "loopEnd": 229337,
+            "loopStart": 175241,
+            "low": "A#5",
+            "release": 0.5,
+            "root": "B5",
+            "sample": "MusicLoops/Instruments/Strings/Strings B5 v2.ogg",
+            "velocityLow": 91
+          },
+          {
+            "attack": 0.06,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 135653,
+            "loopStart": 80740,
+            "low": "C#6",
+            "release": 0.5,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Strings/Strings D6 v2.ogg",
+            "velocityLow": 91
+          }
+        ]
+      },
+      "volume": 0.655
+    },
+    {
+      "instrument": "strings",
+      "name": "Cello",
+      "pattern": {
+        "kind": "bass",
+        "octave": 2,
+        "style": "sustained"
+      },
+      "samples": {
+        "preset": "Cello (Karoryfer x bigcat Cello)",
+        "program": 42,
+        "zones": [
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#2",
+            "loop": true,
+            "loopEnd": 103648,
+            "loopStart": 61264,
+            "release": 0.35,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Cello/Cello C2 v1.ogg",
+            "tune": -3,
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E2",
+            "loop": true,
+            "loopEnd": 67302,
+            "loopStart": 26496,
+            "low": "D2",
+            "release": 0.35,
+            "root": "D#2",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds2 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G2",
+            "loop": true,
+            "loopEnd": 95143,
+            "loopStart": 54981,
+            "low": "F2",
+            "release": 0.35,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs2 v1.ogg",
+            "tune": 5,
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#2",
+            "loop": true,
+            "loopEnd": 108691,
+            "loopStart": 50943,
+            "low": "G#2",
+            "release": 0.35,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Cello/Cello A2 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#3",
+            "loop": true,
+            "loopEnd": 133129,
+            "loopStart": 91290,
+            "low": "B2",
+            "release": 0.35,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Cello/Cello C3 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E3",
+            "loop": true,
+            "loopEnd": 116310,
+            "loopStart": 76074,
+            "low": "D3",
+            "release": 0.35,
+            "root": "D#3",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds3 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G3",
+            "loop": true,
+            "loopEnd": 117119,
+            "loopStart": 48994,
+            "low": "F3",
+            "release": 0.35,
+            "root": "F#3",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs3 v1.ogg",
+            "tune": -4,
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#3",
+            "loop": true,
+            "loopEnd": 143198,
+            "loopStart": 72956,
+            "low": "G#3",
+            "release": 0.35,
+            "root": "A3",
+            "sample": "MusicLoops/Instruments/Cello/Cello A3 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#4",
+            "loop": true,
+            "loopEnd": 102596,
+            "loopStart": 56537,
+            "low": "B3",
+            "release": 0.35,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Cello/Cello C4 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E4",
+            "loop": true,
+            "loopEnd": 138143,
+            "loopStart": 77347,
+            "low": "D4",
+            "release": 0.35,
+            "root": "D#4",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds4 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 129304,
+            "loopStart": 76384,
+            "low": "F4",
+            "release": 0.35,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs4 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#4",
+            "loop": true,
+            "loopEnd": 89328,
+            "loopStart": 49406,
+            "low": "G#4",
+            "release": 0.35,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Cello/Cello A4 v1.ogg",
+            "tune": -4,
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#5",
+            "loop": true,
+            "loopEnd": 167463,
+            "loopStart": 100529,
+            "low": "B4",
+            "release": 0.35,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Cello/Cello C5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E5",
+            "loop": true,
+            "loopEnd": 132123,
+            "loopStart": 92248,
+            "low": "D5",
+            "release": 0.35,
+            "root": "D#5",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 100941,
+            "loopStart": 50385,
+            "low": "F5",
+            "release": 0.35,
+            "root": "F#5",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs5 v1.ogg",
+            "tune": -4,
+            "velocityHigh": 84
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#2",
+            "loop": true,
+            "loopEnd": 71973,
+            "loopStart": 31082,
+            "release": 0.35,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Cello/Cello C2 v2.ogg",
+            "tune": -9,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E2",
+            "loop": true,
+            "loopEnd": 74624,
+            "loopStart": 31512,
+            "low": "D2",
+            "release": 0.35,
+            "root": "D#2",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds2 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G2",
+            "loop": true,
+            "loopEnd": 94181,
+            "loopStart": 45362,
+            "low": "F2",
+            "release": 0.35,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs2 v2.ogg",
+            "tune": 5,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#2",
+            "loop": true,
+            "loopEnd": 138667,
+            "loopStart": 68340,
+            "low": "G#2",
+            "release": 0.35,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Cello/Cello A2 v2.ogg",
+            "tune": 7,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#3",
+            "loop": true,
+            "loopEnd": 66403,
+            "loopStart": 26546,
+            "low": "B2",
+            "release": 0.35,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Cello/Cello C3 v2.ogg",
+            "tune": 5,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E3",
+            "loop": true,
+            "loopEnd": 138538,
+            "loopStart": 78442,
+            "low": "D3",
+            "release": 0.35,
+            "root": "D#3",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds3 v2.ogg",
+            "tune": -8,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G3",
+            "loop": true,
+            "loopEnd": 99828,
+            "loopStart": 44102,
+            "low": "F3",
+            "release": 0.35,
+            "root": "F#3",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs3 v2.ogg",
+            "tune": -4,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#3",
+            "loop": true,
+            "loopEnd": 132102,
+            "loopStart": 92279,
+            "low": "G#3",
+            "release": 0.35,
+            "root": "A3",
+            "sample": "MusicLoops/Instruments/Cello/Cello A3 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#4",
+            "loop": true,
+            "loopEnd": 130794,
+            "loopStart": 90915,
+            "low": "B3",
+            "release": 0.35,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Cello/Cello C4 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E4",
+            "loop": true,
+            "loopEnd": 106782,
+            "loopStart": 36545,
+            "low": "D4",
+            "release": 0.35,
+            "root": "D#4",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds4 v2.ogg",
+            "tune": -8,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 79646,
+            "loopStart": 37101,
+            "low": "F4",
+            "release": 0.35,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs4 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "A#4",
+            "loop": true,
+            "loopEnd": 96125,
+            "loopStart": 56371,
+            "low": "G#4",
+            "release": 0.35,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Cello/Cello A4 v2.ogg",
+            "tune": -3,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "C#5",
+            "loop": true,
+            "loopEnd": 107380,
+            "loopStart": 41606,
+            "low": "B4",
+            "release": 0.35,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Cello/Cello C5 v2.ogg",
+            "tune": 5,
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "high": "E5",
+            "loop": true,
+            "loopEnd": 101885,
+            "loopStart": 53452,
+            "low": "D5",
+            "release": 0.35,
+            "root": "D#5",
+            "sample": "MusicLoops/Instruments/Cello/Cello Ds5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "attack": 0.04,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 78875,
+            "loopStart": 39071,
+            "low": "F5",
+            "release": 0.35,
+            "root": "F#5",
+            "sample": "MusicLoops/Instruments/Cello/Cello Fs5 v2.ogg",
+            "velocityLow": 85
+          }
+        ]
+      },
+      "volume": 0.78
+    },
+    {
+      "instrument": "pluck",
+      "mute": false,
+      "name": "Harp",
+      "pan": 0.35,
+      "pattern": {
+        "kind": "arpeggio",
+        "octave": 5,
+        "rate": 0.25,
+        "style": "up"
+      },
+      "reverb": 0.5,
+      "samples": {
+        "preset": "Harp (VSCO 2 CE)",
+        "program": 46,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "F1",
+            "release": 0.6,
+            "root": "E1",
+            "sample": "MusicLoops/Instruments/Harp/Harp E1.ogg",
+            "tune": 17
+          },
+          {
+            "gain": 4,
+            "high": "A1",
+            "low": "F#1",
+            "release": 0.6,
+            "root": "G1",
+            "sample": "MusicLoops/Instruments/Harp/Harp G1.ogg",
+            "tune": 22
+          },
+          {
+            "gain": 4,
+            "high": "C2",
+            "low": "A#1",
+            "release": 0.6,
+            "root": "B1",
+            "sample": "MusicLoops/Instruments/Harp/Harp B1.ogg",
+            "tune": 14
+          },
+          {
+            "gain": 4,
+            "high": "D#2",
+            "low": "C#2",
+            "release": 0.6,
+            "root": "D2",
+            "sample": "MusicLoops/Instruments/Harp/Harp D2.ogg",
+            "tune": 5
+          },
+          {
+            "gain": 4,
+            "high": "G2",
+            "low": "E2",
+            "release": 0.6,
+            "root": "F2",
+            "sample": "MusicLoops/Instruments/Harp/Harp F2.ogg",
+            "tune": 7
+          },
+          {
+            "gain": 4,
+            "high": "A#2",
+            "low": "G#2",
+            "release": 0.6,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Harp/Harp A2.ogg",
+            "tune": 4
+          },
+          {
+            "gain": 4,
+            "high": "D3",
+            "low": "B2",
+            "release": 0.6,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Harp/Harp C3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F3",
+            "low": "D#3",
+            "release": 0.6,
+            "root": "E3",
+            "sample": "MusicLoops/Instruments/Harp/Harp E3.ogg",
+            "tune": 4
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "F#3",
+            "release": 0.6,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Harp/Harp G3.ogg",
+            "tune": 8
+          },
+          {
+            "gain": 4,
+            "high": "C4",
+            "low": "A#3",
+            "release": 0.6,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Harp/Harp B3.ogg",
+            "tune": 11
+          },
+          {
+            "gain": 4,
+            "high": "D#4",
+            "low": "C#4",
+            "release": 0.6,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Harp/Harp D4.ogg",
+            "tune": 12
+          },
+          {
+            "gain": 4,
+            "high": "G4",
+            "low": "E4",
+            "release": 0.6,
+            "root": "F4",
+            "sample": "MusicLoops/Instruments/Harp/Harp F4.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A#4",
+            "low": "G#4",
+            "release": 0.6,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Harp/Harp A4.ogg",
+            "tune": 10
+          },
+          {
+            "gain": 4,
+            "high": "D5",
+            "low": "B4",
+            "release": 0.6,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Harp/Harp C5.ogg",
+            "tune": 11
+          },
+          {
+            "gain": 4,
+            "high": "F5",
+            "low": "D#5",
+            "release": 0.6,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Harp/Harp E5.ogg",
+            "tune": 11
+          },
+          {
+            "gain": 4,
+            "high": "A5",
+            "low": "F#5",
+            "release": 0.6,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Harp/Harp G5.ogg",
+            "tune": 7
+          },
+          {
+            "gain": 4,
+            "high": "C6",
+            "low": "A#5",
+            "release": 0.6,
+            "root": "B5",
+            "sample": "MusicLoops/Instruments/Harp/Harp B5.ogg",
+            "tune": 8
+          },
+          {
+            "gain": 4,
+            "high": "D#6",
+            "low": "C#6",
+            "release": 0.6,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Harp/Harp D6.ogg",
+            "tune": 7
+          },
+          {
+            "gain": 4,
+            "high": "G6",
+            "low": "E6",
+            "release": 0.6,
+            "root": "F6",
+            "sample": "MusicLoops/Instruments/Harp/Harp F6.ogg",
+            "tune": 5
+          },
+          {
+            "gain": 4,
+            "high": "B6",
+            "low": "G#6",
+            "release": 0.6,
+            "root": "A6",
+            "sample": "MusicLoops/Instruments/Harp/Harp A6.ogg",
+            "tune": 15
+          },
+          {
+            "gain": 4,
+            "high": "D#7",
+            "low": "C7",
+            "release": 0.6,
+            "root": "D7",
+            "sample": "MusicLoops/Instruments/Harp/Harp D7.ogg"
+          },
+          {
+            "gain": 4,
+            "low": "E7",
+            "release": 0.6,
+            "root": "F7",
+            "sample": "MusicLoops/Instruments/Harp/Harp F7.ogg",
+            "tune": 17
+          }
+        ]
+      },
+      "volume": 0.546
+    },
+    {
+      "instrument": "softLead",
+      "name": "Flute",
+      "pan": 0.05,
+      "pattern": {
+        "kind": "none"
+      },
+      "reverb": 0.45,
+      "samples": {
+        "preset": "Flute (VSCO 2 CE)",
+        "program": 73,
+        "zones": [
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "D4",
+            "loop": true,
+            "loopEnd": 69030,
+            "loopStart": 34401,
+            "release": 0.25,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Flute/Flute C4.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "F#4",
+            "loop": true,
+            "loopEnd": 87113,
+            "loopStart": 39692,
+            "low": "D#4",
+            "release": 0.25,
+            "root": "E4",
+            "sample": "MusicLoops/Instruments/Flute/Flute E4.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "A#4",
+            "loop": true,
+            "loopEnd": 91706,
+            "loopStart": 34468,
+            "low": "G4",
+            "release": 0.25,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Flute/Flute A4.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "D5",
+            "loop": true,
+            "loopEnd": 87546,
+            "loopStart": 31834,
+            "low": "B4",
+            "release": 0.25,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Flute/Flute C5.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "F#5",
+            "loop": true,
+            "loopEnd": 86780,
+            "loopStart": 34401,
+            "low": "D#5",
+            "release": 0.25,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Flute/Flute E5.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "A#5",
+            "loop": true,
+            "loopEnd": 66242,
+            "loopStart": 34420,
+            "low": "G5",
+            "release": 0.25,
+            "root": "A5",
+            "sample": "MusicLoops/Instruments/Flute/Flute A5.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "D6",
+            "loop": true,
+            "loopEnd": 96422,
+            "loopStart": 51964,
+            "low": "B5",
+            "release": 0.25,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Flute/Flute C6.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "F#6",
+            "loop": true,
+            "loopEnd": 65305,
+            "loopStart": 34400,
+            "low": "D#6",
+            "release": 0.25,
+            "root": "E6",
+            "sample": "MusicLoops/Instruments/Flute/Flute E6.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "high": "A#6",
+            "loop": true,
+            "loopEnd": 88139,
+            "loopStart": 37049,
+            "low": "G6",
+            "release": 0.25,
+            "root": "A6",
+            "sample": "MusicLoops/Instruments/Flute/Flute A6.ogg"
+          },
+          {
+            "attack": 0.02,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 73102,
+            "loopStart": 39705,
+            "low": "B6",
+            "release": 0.25,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Flute/Flute C7.ogg"
+          }
+        ]
+      },
+      "volume": 0.967
+    },
+    {
+      "instrument": "softLead",
+      "name": "Clarinet",
+      "pan": -0.1,
+      "pattern": {
+        "kind": "none"
+      },
+      "reverb": 0.45,
+      "samples": {
+        "preset": "Clarinet (VSCO 2 CE)",
+        "program": 71,
+        "zones": [
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#3",
+            "loop": true,
+            "loopEnd": 100411,
+            "loopStart": 68278,
+            "release": 0.25,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D3.ogg",
+            "tune": -3
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G3",
+            "loop": true,
+            "loopEnd": 73682,
+            "loopStart": 26480,
+            "low": "E3",
+            "release": 0.25,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F3.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C4",
+            "loop": true,
+            "loopEnd": 65796,
+            "loopStart": 31753,
+            "low": "G#3",
+            "release": 0.25,
+            "root": "A#3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As3.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#4",
+            "loop": true,
+            "loopEnd": 77207,
+            "loopStart": 41172,
+            "low": "C#4",
+            "release": 0.25,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D4.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 63576,
+            "loopStart": 31850,
+            "low": "E4",
+            "release": 0.25,
+            "root": "F4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F4.ogg",
+            "tune": -6
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C5",
+            "loop": true,
+            "loopEnd": 65765,
+            "loopStart": 34482,
+            "low": "G#4",
+            "release": 0.25,
+            "root": "A#4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As4.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#5",
+            "loop": true,
+            "loopEnd": 57884,
+            "loopStart": 26465,
+            "low": "C#5",
+            "release": 0.25,
+            "root": "D5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D5.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G5",
+            "loop": true,
+            "loopEnd": 83142,
+            "loopStart": 51863,
+            "low": "E5",
+            "release": 0.25,
+            "root": "F5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F5.ogg",
+            "tune": -5
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C6",
+            "loop": true,
+            "loopEnd": 92117,
+            "loopStart": 39693,
+            "low": "G#5",
+            "release": 0.25,
+            "root": "A#5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As5.ogg",
+            "tune": -4
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#6",
+            "loop": true,
+            "loopEnd": 79700,
+            "loopStart": 31772,
+            "low": "C#6",
+            "release": 0.25,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D6.ogg",
+            "tune": -6
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 71271,
+            "loopStart": 31758,
+            "low": "E6",
+            "release": 0.25,
+            "root": "F6",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F6.ogg"
+          }
+        ]
+      },
+      "volume": 0.78
+    }
+  ]
+}

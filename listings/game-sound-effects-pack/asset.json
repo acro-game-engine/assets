@@ -1,0 +1,27 @@
+{
+  "name": "Game Sound Effects Pack",
+  "summary": "28 synthesized game sound effects (jump, coin, hit, explosion, UI, door, splash…) as editable .sfx files plus WAVs.",
+  "description": "28 synthesized game sound effects made with Acro's Sound Builder: player movement, pickups, combat, UI and world sounds, in five folders. Each sound comes twice: as an editable `.sfx` file and as a rendered 16-bit mono WAV (44.1 kHz).\n\n## Player/\n\n- `Jump` (0.22 s): rising square blip\n- `DoubleJump` (0.19 s): higher, faster rise with a jump up a fourth\n- `Land` (0.12 s): short low thud\n- `Footstep1` (0.06 s): short soft step\n- `Footstep2` (0.07 s): short soft step\n- `Footstep3` (0.05 s): short soft step\n- `Hurt` (0.21 s): falling buzzy saw\n\n## Pickups/\n\n- `Coin` (0.30 s): two-note chime\n- `Gem` (0.42 s): bright sine chime, up a fifth\n- `PowerUp` (0.55 s): rising square with fast vibrato\n- `Health` (0.56 s): soft rising sine, up a third\n\n## Combat/\n\n- `Hit` (0.13 s): punchy noise burst\n- `EnemyDeath` (0.43 s): falling, warbling, bit-crushed square\n- `ExplosionSmall` (0.43 s): low noise burst\n- `ExplosionBig` (1.50 s): long low rumbling noise\n- `Laser` (0.27 s): falling saw zap\n- `Shot` (0.18 s): sharp noise crack\n- `SwordSwing` (0.23 s): airy noise swoosh\n\n## UI/\n\n- `Click` (0.03 s): very short square tick\n- `Hover` (0.04 s): very short soft sine tick\n- `Confirm` (0.22 s): two rising notes, up a fifth\n- `Cancel` (0.22 s): low buzz that drops a fourth\n- `MenuOpen` (0.16 s): quick rising sine\n- `LevelComplete` (0.95 s): two-note fanfare, up a fifth\n- `GameOver` (1.31 s): slow falling square with vibrato\n\n## World/\n\n- `Door` (0.35 s): low thud (a door closing)\n- `Splash` (0.51 s): bright noise wash with a slow fade\n- `Teleport` (0.62 s): rising sine with deep vibrato\n\n## Using it in Acro\n\nUnzip into your project's `Assets/` folder; you get `Assets/SoundPack/`. The `.meta` files keep the asset IDs.\n\n- **`.sfx` files** (`Player/`, `Pickups/`, `Combat/`, `UI/`, `World/`) import as audio, so they play anywhere an audio file does: set an `AudioEmitter`'s `clip` to one, use the **play sound** node in a visual script, or load it with `AssetDatabase.loadSound`. Double-click one (or use **Open in Sound Builder** in the inspector) to open the **Sound Builder** tab, where you can see the waveform, play it and change any parameter (pitch, slide, envelope, filters, vibrato, bit crush) or use Mutate for a variation. The sound is generated from those parameters, so the files are tiny and give the same samples on every platform.\n- **`WAV/`** holds the same 28 sounds rendered to WAV, for use in Acro as plain audio clips or in any other engine or tool. They don't change if you edit the `.sfx` files; export again with **Export WAV…** in the Sound Builder if you do.\n\n## Levels\n\nEvery sound is normalized to a peak of about -1.5 dBFS (footsteps and the hover tick -3 dBFS, the click -2.5 dBFS so the quiet, frequent ones sit back a little), with no clipping. Noise-based sounds (explosions, hits, door, splash, swoosh) are less loud on average than the tonal ones at the same peak; set per-emitter volume to taste.\n\nThe Sound Builder is a single-voice synth, so the jingles (`Confirm`, `LevelComplete`) are two notes rather than full melodies.",
+  "category": "audio",
+  "tags": [
+    "sound-effects",
+    "sfx",
+    "retro",
+    "ui-sounds",
+    "wav"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg"
+  ]
+}

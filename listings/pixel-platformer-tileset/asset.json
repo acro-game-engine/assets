@@ -1,0 +1,29 @@
+{
+  "name": "Pixel Platformer Tileset",
+  "summary": "16×16 pixel art platformer kit: auto-tiling grass and stone, props, animated water, a hero, a slime, coins and a sample level with collision.",
+  "description": "A 16 × 16 pixel art platformer kit: a tile set, a player character, a slime enemy, a spinning coin and a sample level with 2D collision, all made in Acro's Pixel Sprite Builder and Tilemap Builder. Everything shares one 25-colour palette; the hero adds two teals, so there are 27 colours in all.\n\n## What's in it\n\n- `PixelPlatformer/Tiles/Tiles.sprite`: the tile set, 68 tiles of 16 × 16 (tile *i* is frame *i*):\n  - 0–15 grass-topped dirt and 16–31 stone brick. These are two auto-tiling **edges** terrains (\"Grass\" and \"Stone\"), with every edge and outer corner by the N1 E2 S4 W8 neighbour mask\n  - 32–35 wooden one-way platforms (left, middle, right, single), 36 ladder, 37 ladder top (one-way)\n  - 38 spikes, 39–40 crates\n  - 41–44 animated water surface, 45–48 animated water, 49–52 spinning coin. The tags `water_surface`, `water` and `coin` animate them in tile maps\n  - 53–62 decoration: grass tuft, tall grass, red and yellow flowers, a two-tile bush, a small bush, rock, signpost, mushroom\n  - 63 dark dirt back wall, 64–65 a two-tile cloud, 66–67 goal flag (top and pole)\n- `PixelPlatformer/Sprites/Hero.sprite`: a 16 × 16 adventurer in a teal hood with a pointed tip, a red scarf, an ochre tunic and brown trousers. It has four tags: `idle` (2 frames), `run` (4 frames, with a `step` event on each foot contact), `jump` and `fall`\n- `PixelPlatformer/Sprites/Slime.sprite`: a 16 × 16 purple slime with a 4-frame squash-and-stretch `walk`\n- `PixelPlatformer/Sprites/Coin.sprite`: a coin pickup with a 6-frame `spin` loop and a 3-frame `collect` sparkle that plays once and fires a `done` event. Its pivot is at the centre\n- `PixelPlatformer/Levels/SampleLevel.tilemap`: a 34 × 19 level that uses every kind of tile. It has four layers: Sky, Decor, Ground and Water. Ground is the only layer with collision. The level also has the objects `PlayerSpawn`, `SlimeSpawn` and a `Goal` trigger area\n\nThe tile data is set up in the map. Terrain tiles and crates have `full` collision. Platforms and the ladder top have `top` collision with one-way on. The ladder, spikes, water and decoration have no collision. Tiles are tagged `ground`, `stone`, `platform`, `ladder`, `hazard` (spikes), `crate`, `water`, `coin` (with a `value` property) and `goal`.\n\n## How to use it\n\nUnzip into your project's `Assets/` folder. The `.meta` files keep the asset IDs, so the level finds its tile set.\n\n- **Level**: double-click `SampleLevel.tilemap` to open it in the **Tilemap Builder** tab. Paint with the Terrain tool (T) to auto-tile grass or stone, and use Pencil for the other tiles. **Place in Scene** (or drag in the prefab) gives you the layer meshes, animated water and coin tiles, and a `Collision` node of merged static `Collider2D` shapes for 2D physics. In game code, `assets.tilemap(path:)` gives you the object points and tile tags, for example `level.hasTag(\"hazard\", atWorld: p)`. To start your own level, use **New Tilemap** and pick `Tiles.sprite` as the tile set; the tile size is taken from it. Then copy the per-tile collision and terrain settings from the sample map.\n- **Characters and coin**: double-click a `.sprite` to edit it in the **Pixel Sprite Builder**. To show one in a scene, add a `Sprite` component whose atlas is the sprite's path (for example `PixelPlatformer/Sprites/Hero.sprite`). To animate it, use `SpriteAssetLibrary`: `library.animator(path: \"PixelPlatformer/Sprites/Hero.sprite\", playing: \"run\")` returns a `SpriteAnimator` with one clip per tag.\n- Sprites are 16 pixels per unit, so one tile is one world unit. The atlases use nearest filtering.\n\nThe characters face right; use `flipX` on the `Sprite` to face left. The cover is an in-editor render of the sample level, shown at 3× pixel scale.",
+  "category": "2d-art",
+  "tags": [
+    "pixel-art",
+    "platformer",
+    "tileset",
+    "tilemap",
+    "sprites",
+    "2d"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg"
+  ]
+}

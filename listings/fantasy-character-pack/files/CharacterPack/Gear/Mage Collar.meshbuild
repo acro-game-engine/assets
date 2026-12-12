@@ -1,0 +1,52 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "angle" : 240,
+      "color" : [0.85, 0.66, 0.3],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Collar",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.12, -0.01],
+      "profile" : [
+        [0.13, 0],
+        [0.16, 0.03],
+        [0.18, 0.07]
+      ],
+      "rotation" : [0, -30, 0],
+      "roughness" : 0.8,
+      "segments" : 10,
+      "shape" : "lathe",
+      "size" : [1, 1, 0.85],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "wall" : 0.012,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.5, 0.85, 1],
+      "glow" : [0.4, 0.8, 1],
+      "glowStrength" : 2,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Clasp",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.14, 0.115],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.5,
+      "segments" : 8,
+      "shape" : "sphere",
+      "size" : [0.045, 0.045, 0.03],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

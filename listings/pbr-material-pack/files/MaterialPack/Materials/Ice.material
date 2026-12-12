@@ -1,0 +1,106 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "blend",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "c",
+        "texture" : "MaterialPack/Textures/Ice_Cracks.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:de90ba4c225f5f08247ccf2a8ac98d49#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "a" : "c.x",
+        "b" : 0,
+        "c" : 0,
+        "id" : "crack",
+        "op" : "oneMinus",
+        "type" : "math"
+      },
+      {
+        "id" : "rim",
+        "power" : 3,
+        "type" : "fresnel"
+      },
+      {
+        "id" : "deep",
+        "type" : "color",
+        "value" : [0.1, 0.3, 0.42, 1]
+      },
+      {
+        "id" : "frost",
+        "type" : "color",
+        "value" : [0.75, 0.88, 0.95, 1]
+      },
+      {
+        "a" : "deep",
+        "b" : "frost",
+        "c" : "crack",
+        "id" : "base",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : 0.7,
+        "b" : 1,
+        "c" : "rim",
+        "id" : "alpha0",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : "alpha0",
+        "b" : "crack",
+        "c" : 0,
+        "id" : "alpha",
+        "op" : "max",
+        "type" : "math"
+      },
+      {
+        "a" : 0.06,
+        "b" : 0.6,
+        "c" : "crack",
+        "id" : "rough",
+        "op" : "lerp",
+        "type" : "math"
+      }
+    ],
+    "output" : {
+      "baseColor" : "base.rgb",
+      "normal" : "nm.xyz",
+      "opacity" : "alpha",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

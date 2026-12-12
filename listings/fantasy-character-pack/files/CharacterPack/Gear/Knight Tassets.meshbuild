@@ -1,0 +1,73 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.42, 0.44, 0.48],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Mail",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "profile" : [
+        [0.17, 0.06],
+        [0.1989, -0.04],
+        [0.22, -0.14]
+      ],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 10,
+      "shape" : "lathe",
+      "size" : [1, 1, 0.8],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "wall" : 0.015,
+      "worldUV" : false
+    },
+    {
+      "bevel" : 0.01,
+      "color" : [0.72, 0.74, 0.78],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "mirror" : "x",
+      "name" : "Tasset Left",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0.12, -0.06, 0.1],
+      "rotation" : [-8, 25, -10],
+      "roughness" : 0.35,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.13, 0.16, 0.03],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.72, 0.15, 0.13],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Front Flap",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, -0.09, 0.14],
+      "rotation" : [-5, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.13, 0.24, 0.015],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

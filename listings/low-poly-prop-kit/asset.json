@@ -1,0 +1,30 @@
+{
+  "name": "Low-poly Prop Kit",
+  "summary": "16 stylized low-poly village and adventure props: crates, barrels, rocks, trees, fences, a campfire and an opening treasure chest.",
+  "description": "Sixteen stylized low-poly props for a fantasy village, camp or adventure level, all in one palette: warm woods, mossy greens, grey stone, with red, cream and gold accents. Plain colors, no textures, small triangle counts (18 to about 1,800 triangles; most under 500).\n\n## What's in it\n\nAll sizes are width × height × depth in meters.\n\n- **Crate**: 0.71 × 0.70 × 0.71, framed with cross braces; stacks on itself\n- **Barrel**: 0.65 × 0.82 × 0.65, iron and wooden hoops\n- **Sack**: 0.49 × 0.64 × 0.42, tied with a rope\n- **Rock Small**: 0.56 × 0.38 × 0.47\n- **Rock Large**: 1.24 × 1.02 × 1.16, with a moss cap\n- **Rock Cluster**: 1.61 × 0.97 × 1.22, four rocks, the biggest mossy\n- **Fence Segment**: 2.16 × 1.12 × 0.21, two posts 2 m apart with two rails; place segments 2 m apart along X to make a run\n- **Fence Post**: 0.16 × 1.12 × 0.16, a single post for ends and corners\n- **Signpost**: 1.34 × 2.2 × 0.63, three arrow boards on a pole over a dirt mound\n- **Lantern Post**: 0.24 × 2.3 × 0.78, a hanging lantern with a glowing glass that sways (`Sway` animation, autoplay)\n- **Pine Tree**: 2.15 × 4.0 × 2.09, three stacked tiers\n- **Round Tree**: 2.91 × 4.05 × 2.13, a tapered trunk with a branch and a four-blob crown\n- **Bush**: 1.40 × 0.75 × 1.06\n- **Mushrooms**: 0.61 × 0.44 × 0.41, three red-capped toadstools with cream spots\n- **Treasure Chest**: 0.83 × 0.58 × 0.55, with gold straps, a lock and coins inside. The lid is a separate part on a hinge pivot (`Lid Hinge`), with `Open` and `Close` animations (autoplay off)\n- **Campfire**: 1.06 × 0.67 × 1.07, a stone ring, crossed and leaning logs, and glowing flames that flicker (`Flicker` animation, autoplay)\n\n## Using it in Acro\n\nUnzip into your project's `Assets/` folder, so you get `Assets/PropKit/`. Each prop is a `.meshbuild` file. The editor imports it as a model: a prefab with one mesh and material per part. Drag a file from the asset browser into the Scene view to place it. Double-click it, or use **Open in Mesh Builder** in the inspector, to edit its parts, colors and animations in the Mesh Builder tab. Copies you've already placed update when you edit the file.\n\nEvery prop stands on y = 0 with its pivot at the base center and its front facing -Z, so it drops straight onto the ground. Autoplay animations (lantern sway, campfire flicker) run in play mode. The chest's `Open` and `Close` animations don't autoplay: play them from your game code when the player interacts. The glowing parts (fire, lantern glass) glow, but they don't light the scene: add a Point Light next to them if you want light. The preview renders have one at the campfire and one at the lantern.\n\nThe `.meta` files keep each prop's asset ID, so scenes that use the props still find them after you reinstall or update the pack.\n",
+  "category": "3d-models",
+  "tags": [
+    "low-poly",
+    "stylized",
+    "props",
+    "fantasy",
+    "nature",
+    "mesh-builder"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg",
+    "preview-5.jpg"
+  ]
+}

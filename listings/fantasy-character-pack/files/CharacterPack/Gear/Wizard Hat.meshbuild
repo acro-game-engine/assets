@@ -1,0 +1,93 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.18, 0.17, 0.45],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Brim",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 20,
+      "shape" : "cylinder",
+      "size" : [0.46, 0.02, 0.46],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.22, 0.2, 0.55],
+      "deform" : [
+        {
+          "bend" : {
+            "axis" : "z",
+            "degrees" : -35
+          }
+        }
+      ],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Crown",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.21, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 16,
+      "shape" : "cone",
+      "size" : [0.24, 0.42, 0.24],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.95, 0.74, 0.3],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Band",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.03, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 16,
+      "shape" : "cylinder",
+      "size" : [0.235, 0.04, 0.235],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [1, 0.92, 0.6],
+      "glow" : [1, 0.85, 0.4],
+      "glowStrength" : 2,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Star",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.08, 0.115],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.5,
+      "segments" : 8,
+      "shape" : "sphere",
+      "size" : [0.05, 0.05, 0.02],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

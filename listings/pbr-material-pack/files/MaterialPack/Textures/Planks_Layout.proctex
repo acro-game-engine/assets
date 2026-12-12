@@ -1,0 +1,18 @@
+{
+  "angle" : 0,
+  "colorA" : [1, 1, 1],
+  "colorB" : [0.05, 0.05, 0.05],
+  "colorC" : [0.02, 0.03, 0.05],
+  "columns" : 1,
+  "fraction" : 0.5,
+  "generator" : "bricks",
+  "height" : 1024,
+  "margin" : 0.025,
+  "normalStrength" : 3,
+  "octaves" : 4,
+  "rows" : 6,
+  "scale" : 4,
+  "seed" : 9,
+  "variation" : 0.3,
+  "width" : 1024
+}

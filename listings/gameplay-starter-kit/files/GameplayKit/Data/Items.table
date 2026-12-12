@@ -1,0 +1,375 @@
+{
+  "columns" : [
+    {
+      "name" : "name",
+      "type" : "text"
+    },
+    {
+      "name" : "description",
+      "type" : "text"
+    },
+    {
+      "name" : "icon",
+      "type" : "asset"
+    },
+    {
+      "default" : "common",
+      "name" : "quality",
+      "options" : [
+        "poor",
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "legendary",
+        "artifact"
+      ],
+      "type" : "enum"
+    },
+    {
+      "default" : 1,
+      "min" : 1,
+      "name" : "stackSize",
+      "type" : "number"
+    },
+    {
+      "default" : "none",
+      "name" : "slot",
+      "options" : [
+        "none",
+        "head",
+        "neck",
+        "shoulders",
+        "back",
+        "chest",
+        "shirt",
+        "tabard",
+        "wrists",
+        "hands",
+        "waist",
+        "legs",
+        "feet",
+        "finger",
+        "trinket",
+        "oneHand",
+        "mainHand",
+        "offHand",
+        "twoHand",
+        "ranged",
+        "bag"
+      ],
+      "type" : "enum"
+    },
+    {
+      "name" : "stats",
+      "type" : "text"
+    },
+    {
+      "name" : "useAbility",
+      "type" : "asset"
+    },
+    {
+      "default" : true,
+      "name" : "consumeOnUse",
+      "type" : "bool"
+    },
+    {
+      "default" : "none",
+      "name" : "bind",
+      "options" : [
+        "none",
+        "pickup",
+        "equip",
+        "use"
+      ],
+      "type" : "enum"
+    },
+    {
+      "name" : "unique",
+      "type" : "bool"
+    },
+    {
+      "min" : 0,
+      "name" : "durability",
+      "type" : "number"
+    },
+    {
+      "min" : 0,
+      "name" : "sellPrice",
+      "type" : "number"
+    },
+    {
+      "min" : 0,
+      "name" : "level",
+      "type" : "number"
+    },
+    {
+      "name" : "classes",
+      "type" : "text"
+    },
+    {
+      "name" : "requires",
+      "type" : "text"
+    },
+    {
+      "max" : 64,
+      "min" : 0,
+      "name" : "bagSlots",
+      "type" : "number"
+    },
+    {
+      "name" : "visual",
+      "type" : "asset"
+    },
+    {
+      "name" : "bone",
+      "type" : "text"
+    },
+    {
+      "name" : "covers",
+      "type" : "text"
+    },
+    {
+      "max" : 0.05999999865889549,
+      "min" : 0,
+      "name" : "shell",
+      "type" : "number"
+    },
+    {
+      "default" : "cloth",
+      "name" : "finish",
+      "options" : [
+        "cloth",
+        "leather",
+        "mail",
+        "plate"
+      ],
+      "type" : "enum"
+    },
+    {
+      "name" : "hidesHair",
+      "type" : "bool"
+    },
+    {
+      "name" : "dye",
+      "type" : "text"
+    },
+    {
+      "name" : "visuals",
+      "type" : "text"
+    },
+    {
+      "name" : "sheath",
+      "type" : "text"
+    }
+  ],
+  "rows" : [
+    {
+      "bind" : "equip",
+      "description" : "A plain, sturdy blade.",
+      "durability" : 50,
+      "id" : "copperSword",
+      "name" : "Copper Sword",
+      "sellPrice" : 12,
+      "slot" : "oneHand",
+      "stats" : "strength +3, attackPower +5"
+    },
+    {
+      "bind" : "equip",
+      "durability" : 85,
+      "id" : "greatAxe",
+      "level" : 10,
+      "name" : "Woodsman's Great Axe",
+      "quality" : "uncommon",
+      "requires" : "strength >= 15",
+      "sellPrice" : 64,
+      "sheath" : "back",
+      "slot" : "twoHand",
+      "stats" : "strength +8, attackPower +12, critChance +1%"
+    },
+    {
+      "durability" : 40,
+      "id" : "buckler",
+      "name" : "Oak Buckler",
+      "sellPrice" : 8,
+      "slot" : "offHand",
+      "stats" : "armor +20"
+    },
+    {
+      "durability" : 30,
+      "dye" : "primary #6b4a2e",
+      "finish" : "leather",
+      "id" : "leatherCap",
+      "name" : "Leather Cap",
+      "sellPrice" : 4,
+      "slot" : "head",
+      "stats" : "armor +6, stamina +1"
+    },
+    {
+      "classes" : "mage, priest",
+      "covers" : "torso, arms, thighs",
+      "durability" : 45,
+      "dye" : "primary #3f3a7a, trim #d4af37",
+      "id" : "apprenticeRobe",
+      "name" : "Apprentice Robe",
+      "sellPrice" : 9,
+      "shell" : 0.012,
+      "slot" : "chest",
+      "stats" : "intellect +4, maxMana +10%"
+    },
+    {
+      "bind" : "pickup",
+      "id" : "signetRing",
+      "name" : "Signet of the Vale",
+      "quality" : "rare",
+      "sellPrice" : 150,
+      "slot" : "finger",
+      "stats" : "stamina +5, critRating +12",
+      "unique" : true
+    },
+    {
+      "bagSlots" : 6,
+      "id" : "smallBag",
+      "name" : "Small Pouch",
+      "sellPrice" : 3,
+      "slot" : "bag"
+    },
+    {
+      "bagSlots" : 12,
+      "id" : "travelersPack",
+      "name" : "Traveler's Pack",
+      "quality" : "uncommon",
+      "sellPrice" : 30,
+      "slot" : "bag"
+    },
+    {
+      "description" : "Point useAbility at a heal .ability to make it drinkable.",
+      "id" : "healingPotion",
+      "name" : "Minor Healing Potion",
+      "sellPrice" : 2,
+      "stackSize" : 20
+    },
+    {
+      "id" : "linenCloth",
+      "name" : "Linen Cloth",
+      "sellPrice" : 1,
+      "stackSize" : 200
+    },
+    {
+      "id" : "wolfPelt",
+      "name" : "Wolf Pelt",
+      "quality" : "poor",
+      "sellPrice" : 3,
+      "stackSize" : 20
+    },
+    {
+      "description" : "Point useAbility at a mana-restore .ability to make it drinkable.",
+      "id" : "manaPotion",
+      "name" : "Minor Mana Potion",
+      "sellPrice" : 2,
+      "stackSize" : 20
+    },
+    {
+      "description" : "Game code restores stamina when it is used.",
+      "id" : "staminaDraught",
+      "name" : "Stamina Draught",
+      "sellPrice" : 3,
+      "stackSize" : 20
+    },
+    {
+      "description" : "Restores health out of combat (game-side).",
+      "id" : "rations",
+      "name" : "Trail Rations",
+      "sellPrice" : 1,
+      "stackSize" : 20
+    },
+    {
+      "id" : "torch",
+      "name" : "Torch",
+      "sellPrice" : 1,
+      "stackSize" : 10
+    },
+    {
+      "id" : "bedroll",
+      "name" : "Bedroll",
+      "sellPrice" : 4
+    },
+    {
+      "id" : "arrows",
+      "name" : "Bundle of Arrows",
+      "sellPrice" : 1,
+      "stackSize" : 200
+    },
+    {
+      "id" : "lockpick",
+      "name" : "Lockpick",
+      "sellPrice" : 2,
+      "stackSize" : 10
+    },
+    {
+      "id" : "boneFragment",
+      "name" : "Bone Fragment",
+      "quality" : "poor",
+      "sellPrice" : 1,
+      "stackSize" : 50
+    },
+    {
+      "id" : "roughGem",
+      "name" : "Rough Gemstone",
+      "quality" : "uncommon",
+      "sellPrice" : 18,
+      "stackSize" : 20
+    },
+    {
+      "durability" : 20,
+      "id" : "rustyDagger",
+      "name" : "Rusty Dagger",
+      "quality" : "poor",
+      "sellPrice" : 2,
+      "slot" : "oneHand",
+      "stats" : "attackPower +1"
+    },
+    {
+      "bind" : "equip",
+      "durability" : 60,
+      "id" : "huntersBow",
+      "level" : 8,
+      "name" : "Hunter's Bow",
+      "quality" : "uncommon",
+      "sellPrice" : 28,
+      "slot" : "ranged",
+      "stats" : "agility +4, attackPower +6"
+    },
+    {
+      "bind" : "pickup",
+      "durability" : 100,
+      "id" : "runedBlade",
+      "level" : 15,
+      "name" : "Runed Longblade",
+      "quality" : "epic",
+      "sellPrice" : 240,
+      "slot" : "mainHand",
+      "stats" : "strength +12, critChance +2%"
+    },
+    {
+      "bind" : "pickup",
+      "durability" : 120,
+      "id" : "dragonscaleCloak",
+      "level" : 20,
+      "name" : "Dragonscale Cloak",
+      "quality" : "legendary",
+      "sellPrice" : 900,
+      "slot" : "back",
+      "stats" : "stamina +15, armor +60",
+      "unique" : true
+    },
+    {
+      "description" : "A boss-only tonic; game code decides what it does.",
+      "id" : "elixirOfVigor",
+      "name" : "Elixir of Vigor",
+      "quality" : "rare",
+      "sellPrice" : 25,
+      "stackSize" : 5
+    }
+  ]
+}

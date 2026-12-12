@@ -1,0 +1,103 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "blend",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "flowA",
+        "speed" : [0.035, 0.015],
+        "type" : "scrollUV",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "flowB",
+        "speed" : [-0.02, 0.03],
+        "type" : "scrollUV",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "na",
+        "normalMap" : true,
+        "texture" : "asset:35203d02ec81493479211ed4e2338f04#normal",
+        "type" : "texture",
+        "uv" : "flowA"
+      },
+      {
+        "id" : "nb",
+        "normalMap" : true,
+        "texture" : "asset:35203d02ec81493479211ed4e2338f04#normal",
+        "type" : "texture",
+        "uv" : "flowB"
+      },
+      {
+        "a" : "na.xyz",
+        "b" : "nb.xyz",
+        "c" : 0,
+        "id" : "nsum",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "rim",
+        "power" : 5,
+        "type" : "fresnel"
+      },
+      {
+        "id" : "deep",
+        "type" : "color",
+        "value" : [0.003, 0.02, 0.03, 1]
+      },
+      {
+        "id" : "shallow",
+        "type" : "color",
+        "value" : [0.015, 0.09, 0.11, 1]
+      },
+      {
+        "a" : "shallow",
+        "b" : "deep",
+        "c" : "rim",
+        "id" : "tint",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : 0.72,
+        "b" : 1,
+        "c" : "rim",
+        "id" : "alpha",
+        "op" : "lerp",
+        "type" : "math"
+      }
+    ],
+    "output" : {
+      "baseColor" : "tint.rgb",
+      "normal" : "nsum.xyz",
+      "opacity" : "alpha",
+      "roughness" : 0.03
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

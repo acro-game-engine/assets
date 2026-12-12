@@ -1,0 +1,45 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.4, 0.26, 0.16],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Post",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.5, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.85,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.14, 1, 0.14],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.4, 0.26, 0.16],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Post Cap",
+      "opacity" : 1,
+      "parent" : "Post",
+      "position" : [0, 0.56, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.85,
+      "segments" : 24,
+      "shape" : "pyramid",
+      "size" : [0.16, 0.12, 0.16],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

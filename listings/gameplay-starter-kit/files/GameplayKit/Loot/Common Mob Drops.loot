@@ -1,0 +1,47 @@
+{
+  "description" : "Everyday drops for trash mobs: a little money, one roll on junk / crafting / potions (or nothing), a rare poor-quality dagger, and a per-player quest pelt while the looter is on Wolf Cull.",
+  "entries" : [
+    {
+      "entries" : [
+        {
+          "count" : "1-3",
+          "item" : "linenCloth",
+          "weight" : 6
+        },
+        {
+          "count" : "1-2",
+          "item" : "boneFragment",
+          "weight" : 4
+        },
+        {
+          "item" : "healingPotion",
+          "weight" : 2
+        },
+        {
+          "item" : "manaPotion",
+          "weight" : 2
+        },
+        {
+          "item" : "roughGem"
+        },
+        {
+          "weight" : 5
+        }
+      ],
+      "pick" : 1
+    },
+    {
+      "chance" : 6,
+      "item" : "rustyDagger"
+    },
+    {
+      "chance" : 60,
+      "item" : "wolfPelt",
+      "quest" : "wolfCull"
+    }
+  ],
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "money" : "3-12",
+  "moneyChance" : 70,
+  "name" : "Common Mob Drops"
+}

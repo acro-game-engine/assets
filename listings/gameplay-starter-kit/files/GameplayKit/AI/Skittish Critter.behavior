@@ -1,0 +1,82 @@
+{
+  "blackboard" : {
+    "health" : 10
+  },
+  "nodes" : [
+    {
+      "children" : [
+        "bolt",
+        "freeze",
+        "wander"
+      ],
+      "id" : "critter",
+      "name" : "Skittish critter",
+      "type" : "selector"
+    },
+    {
+      "children" : [
+        "playerNear",
+        "runAway"
+      ],
+      "id" : "bolt",
+      "memory" : false,
+      "name" : "Player near: flee",
+      "type" : "sequence"
+    },
+    {
+      "id" : "playerNear",
+      "name" : "Player within 5 m",
+      "range" : 5,
+      "type" : "withinRange"
+    },
+    {
+      "id" : "runAway",
+      "name" : "Run 14 m away",
+      "safeDistance" : 14,
+      "speed" : 6,
+      "type" : "flee"
+    },
+    {
+      "children" : [
+        "playerClose",
+        "holdStill"
+      ],
+      "id" : "freeze",
+      "memory" : false,
+      "name" : "Player close: freeze",
+      "type" : "sequence"
+    },
+    {
+      "id" : "playerClose",
+      "name" : "Player within 9 m",
+      "range" : 9,
+      "type" : "withinRange"
+    },
+    {
+      "id" : "holdStill",
+      "name" : "Hold still",
+      "seconds" : 0.5,
+      "type" : "wait"
+    },
+    {
+      "id" : "wander",
+      "loop" : true,
+      "name" : "Wander and graze",
+      "points" : [
+        [0, 0, 0],
+        [2.5, 0, 1.5],
+        [1, 0, -2.5],
+        [-2, 0, -1],
+        [-1.5, 0, 2]
+      ],
+      "relative" : true,
+      "speed" : 1.4,
+      "type" : "patrol",
+      "wait" : 2.5
+    }
+  ],
+  "root" : "critter",
+  "speed" : 1.4,
+  "tickRate" : 0,
+  "turnSpeed" : 12
+}

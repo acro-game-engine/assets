@@ -1,0 +1,107 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "fine",
+        "scale" : 0.8,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Grass_Fine.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "patch",
+        "scale" : 0.2,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Stone_Tint.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "deep",
+        "type" : "color",
+        "value" : [0.035, 0.075, 0.014, 1]
+      },
+      {
+        "id" : "lush",
+        "type" : "color",
+        "value" : [0.1, 0.19, 0.032, 1]
+      },
+      {
+        "id" : "dry",
+        "type" : "color",
+        "value" : [0.24, 0.21, 0.08, 1]
+      },
+      {
+        "a" : "deep",
+        "b" : "lush",
+        "c" : "fine.x",
+        "id" : "g",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : 0.55,
+        "b" : 0.85,
+        "c" : "patch.x",
+        "id" : "dryAmt",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "a" : "g",
+        "b" : "dry",
+        "factor" : "dryAmt",
+        "id" : "col",
+        "mode" : "mix",
+        "type" : "blend"
+      },
+      {
+        "id" : "tiling",
+        "scale" : [4, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:2c89a716602ee5056649501fd2cc69e2#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "ao",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.6,
+        "type" : "remap",
+        "value" : "fine.x"
+      }
+    ],
+    "output" : {
+      "baseColor" : "col.rgb",
+      "normal" : "nm.xyz",
+      "occlusion" : "ao",
+      "roughness" : 0.92
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

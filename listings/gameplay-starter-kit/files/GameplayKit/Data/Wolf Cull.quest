@@ -1,0 +1,20 @@
+{
+  "description" : "Wolves have been taking the village's sheep. Bring Captain Hale six wolf pelts.",
+  "dialogue" : "GameplayKit/Dialogue/Quest Giver.dialogue",
+  "giver" : "Captain Hale",
+  "id" : "wolfCull",
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "objectives" : [
+    {
+      "count" : 6,
+      "item" : "wolfPelt",
+      "type" : "collect"
+    }
+  ],
+  "rewards" : {
+    "money" : 50,
+    "xp" : 250
+  },
+  "title" : "Wolf Cull",
+  "turnIn" : "Captain Hale"
+}

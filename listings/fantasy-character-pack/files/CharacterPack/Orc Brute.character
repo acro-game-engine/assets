@@ -1,0 +1,90 @@
+{
+  "attachments" : [
+    {
+      "asset" : "CharacterPack/Gear/Orc Tusks.meshbuild",
+      "bone" : "head",
+      "name" : "Tusks",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Topknot.meshbuild",
+      "bone" : "head",
+      "name" : "Topknot",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Spiked Club.meshbuild",
+      "bone" : "hand.R",
+      "name" : "Club",
+      "position" : [0, -0.085, 0.02],
+      "rotation" : [60, 0, 0],
+      "scale" : 1.2
+    },
+    {
+      "asset" : "CharacterPack/Gear/Orc Shoulder.meshbuild",
+      "bone" : "upperArm.L",
+      "name" : "Shoulder",
+      "position" : [0.03, -0.01, 0],
+      "rotation" : [0, 0, -25],
+      "scale" : 1.2
+    },
+    {
+      "asset" : "CharacterPack/Gear/Orc Belt.meshbuild",
+      "bone" : "hips",
+      "name" : "Belt",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1.1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Bracer.meshbuild",
+      "bone" : "lowerArm.L",
+      "name" : "Bracer L",
+      "position" : [0, -0.14, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1.3
+    },
+    {
+      "asset" : "CharacterPack/Gear/Bracer.meshbuild",
+      "bone" : "lowerArm.R",
+      "name" : "Bracer R",
+      "position" : [0, -0.14, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1.3
+    }
+  ],
+  "clips" : [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+  ],
+  "colors" : {
+    "accent" : [0.2, 0.18, 0.16],
+    "body" : [0.38, 0.28, 0.2],
+    "eyes" : [0.9, 0.3, 0.1],
+    "legs" : [0.26, 0.21, 0.17],
+    "skin" : [0.48, 0.56, 0.36]
+  },
+  "defaultClip" : "idle",
+  "proportions" : {
+    "arms" : 1.1,
+    "head" : 1.12,
+    "height" : 1.15,
+    "legs" : 1,
+    "neck" : 0.6,
+    "tail" : 1,
+    "torso" : 1,
+    "width" : 1.4
+  },
+  "segments" : 8,
+  "smooth" : true,
+  "style" : "toy",
+  "template" : "humanoid"
+}

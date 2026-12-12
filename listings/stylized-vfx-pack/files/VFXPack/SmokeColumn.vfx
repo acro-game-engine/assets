@@ -1,0 +1,161 @@
+{
+  "background" : [0.03, 0.035, 0.06],
+  "duration" : 6,
+  "emitters" : [
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "alpha",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0.3,
+      "bursts" : [],
+      "capacity" : 256,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.1, 0.095, 0.1, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.1, 0.095, 0.1, 0.75],
+          "time" : 0.1
+        },
+        {
+          "color" : [0.09, 0.09, 0.1, 0.45],
+          "time" : 0.6
+        },
+        {
+          "color" : [0.08, 0.08, 0.09, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0.2,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0.1, 0],
+      "groundHeight" : 0,
+      "intensity" : 1,
+      "killOnCollision" : false,
+      "lifetime" : [5.5, 7],
+      "lit" : false,
+      "name" : "Smoke",
+      "orbit" : 0,
+      "position" : [0, 0, 0],
+      "prewarm" : 7,
+      "randomStartFrame" : false,
+      "rate" : 14,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "sphere",
+      "shapeSize" : [0.35, 0.1, 0.35],
+      "size" : [0.5, 0.65],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 0.45
+        },
+        {
+          "time" : 0.25,
+          "value" : 1
+        },
+        {
+          "time" : 1,
+          "value" : 2.8
+        }
+      ],
+      "softness" : 0,
+      "speed" : [0.75, 1],
+      "spin" : 0.25,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.15,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "VFXPack/Textures/Puff.png",
+      "turbulence" : 0.2,
+      "turbulenceFrequency" : 0.8
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "alpha",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 64,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.03, 0.03, 0.03, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.03, 0.03, 0.03, 0.8],
+          "time" : 0.2
+        },
+        {
+          "color" : [0.06, 0.06, 0.07, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 1,
+      "killOnCollision" : false,
+      "lifetime" : [1.5, 2.2],
+      "lit" : false,
+      "name" : "DarkBase",
+      "orbit" : 0,
+      "position" : [0, 0, 0],
+      "prewarm" : 3,
+      "randomStartFrame" : false,
+      "rate" : 8,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "sphere",
+      "shapeSize" : [0.35, 0.05, 0.35],
+      "size" : [0.4, 0.5],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 0.6
+        },
+        {
+          "time" : 1,
+          "value" : 1.4
+        }
+      ],
+      "softness" : 0.3,
+      "speed" : [0.4, 0.7],
+      "spin" : 0.4,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.3,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "VFXPack/Textures/Puff.png",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    }
+  ],
+  "ground" : false
+}

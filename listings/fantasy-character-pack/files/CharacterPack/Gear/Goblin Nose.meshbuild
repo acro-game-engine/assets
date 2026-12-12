@@ -1,0 +1,25 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.4, 0.58, 0.24],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Nose",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0.035],
+      "rotation" : [75, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 8,
+      "shape" : "cone",
+      "size" : [0.045, 0.09, 0.045],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

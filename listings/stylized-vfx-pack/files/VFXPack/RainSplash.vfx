@@ -1,0 +1,144 @@
+{
+  "background" : [0.03, 0.035, 0.06],
+  "duration" : 3,
+  "emitters" : [
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 1024,
+      "collidesWithGround" : true,
+      "color" : [
+        {
+          "color" : [0.55, 0.75, 1, 0.6],
+          "time" : 0
+        },
+        {
+          "color" : [0.55, 0.75, 1, 0.6],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, -1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0.3, -4, 0],
+      "groundHeight" : 0,
+      "intensity" : 0.9,
+      "killOnCollision" : true,
+      "lifetime" : [1, 1],
+      "lit" : false,
+      "name" : "Drops",
+      "orbit" : 0,
+      "position" : [0, 5, 0],
+      "prewarm" : 1.5,
+      "randomStartFrame" : false,
+      "rate" : 260,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "box",
+      "shapeSize" : [2.5, 0.1, 2.5],
+      "size" : [0.007, 0.01],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0,
+      "speed" : [9, 10],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.02,
+      "spriteTag" : "",
+      "stretch" : 0.035,
+      "stretchMode" : "streak",
+      "subEmitters" : [
+        {
+          "count" : 5,
+          "emitter" : "Splash",
+          "inheritVelocity" : 0,
+          "trigger" : "collision"
+        }
+      ],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 4096,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.7, 0.88, 1, 0.9],
+          "time" : 0
+        },
+        {
+          "color" : [0.5, 0.75, 1, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, -7, 0],
+      "groundHeight" : 0,
+      "intensity" : 1.1,
+      "killOnCollision" : false,
+      "lifetime" : [0.18, 0.32],
+      "lit" : false,
+      "name" : "Splash",
+      "orbit" : 0,
+      "position" : [0, 0, 0],
+      "prewarm" : 0,
+      "randomStartFrame" : false,
+      "rate" : 0,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "point",
+      "shapeSize" : [0.5, 0.5, 0.5],
+      "size" : [0.01, 0.015],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0,
+      "speed" : [0.7, 1.4],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.9,
+      "spriteTag" : "",
+      "stretch" : 0.03,
+      "stretchMode" : "streak",
+      "subEmitters" : [],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    }
+  ],
+  "ground" : false
+}

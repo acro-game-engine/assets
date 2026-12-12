@@ -1,0 +1,154 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [2, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "ring",
+        "texture" : "MaterialPack/Textures/Wood_Polished.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:90f0ad1a94b9691e04cbff880f48110e#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "pt",
+        "scale" : [1, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "pores",
+        "texture" : "MaterialPack/Textures/Brushed.proctex",
+        "type" : "texture",
+        "uv" : "pt"
+      },
+      {
+        "id" : "fiber",
+        "inMax" : 0.8,
+        "inMin" : 0.3,
+        "outMax" : 1,
+        "outMin" : 0,
+        "type" : "remap",
+        "value" : "pores.x"
+      },
+      {
+        "id" : "s",
+        "texture" : "MaterialPack/Textures/Smudge.proctex",
+        "type" : "texture",
+        "uv" : "uv"
+      },
+      {
+        "id" : "ringAmt",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.9,
+        "outMin" : 0.35,
+        "type" : "remap",
+        "value" : "s.x"
+      },
+      {
+        "a" : "ring.x",
+        "b" : "ringAmt",
+        "c" : 0,
+        "id" : "r",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "light",
+        "type" : "color",
+        "value" : [0.33, 0.15, 0.05, 1]
+      },
+      {
+        "id" : "dark",
+        "type" : "color",
+        "value" : [0.13, 0.05, 0.015, 1]
+      },
+      {
+        "a" : "light",
+        "b" : "dark",
+        "c" : "r",
+        "id" : "c0",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "fshade",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1.06,
+        "outMin" : 0.82,
+        "type" : "remap",
+        "value" : "fiber"
+      },
+      {
+        "a" : "c0",
+        "b" : "fshade",
+        "c" : 0,
+        "id" : "c1",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "tone",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1.12,
+        "outMin" : 0.85,
+        "type" : "remap",
+        "value" : "s.x"
+      },
+      {
+        "a" : "c1",
+        "b" : "tone",
+        "c" : 0,
+        "id" : "wc",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "rough",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.32,
+        "outMin" : 0.18,
+        "type" : "remap",
+        "value" : "s.x"
+      }
+    ],
+    "output" : {
+      "baseColor" : "wc.rgb",
+      "normal" : "nm.xyz",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

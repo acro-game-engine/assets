@@ -1,0 +1,143 @@
+{
+  "blackboard" : {
+    "alerted" : false,
+    "health" : 100,
+    "home" : [0, 0, 0]
+  },
+  "nodes" : [
+    {
+      "children" : [
+        "fightInReach",
+        "chaseIntruder",
+        "returnToPost",
+        "patrolRoute"
+      ],
+      "id" : "guard",
+      "name" : "Guard",
+      "type" : "selector"
+    },
+    {
+      "children" : [
+        "inReach",
+        "strike"
+      ],
+      "id" : "fightInReach",
+      "memory" : false,
+      "name" : "Fight in reach",
+      "type" : "sequence"
+    },
+    {
+      "id" : "inReach",
+      "name" : "Target within 2 m",
+      "range" : 2,
+      "type" : "withinRange"
+    },
+    {
+      "cooldown" : 1.2,
+      "damage" : 12,
+      "id" : "strike",
+      "name" : "Sword strike",
+      "range" : 2.2,
+      "type" : "attack"
+    },
+    {
+      "children" : [
+        "spotPlayer",
+        "raiseAlarm",
+        "noticeBeat",
+        "chaseTarget"
+      ],
+      "id" : "chaseIntruder",
+      "name" : "Notice & chase",
+      "type" : "sequence"
+    },
+    {
+      "fov" : 120,
+      "id" : "spotPlayer",
+      "lineOfSight" : true,
+      "name" : "Sees player",
+      "range" : 14,
+      "type" : "canSeeTarget"
+    },
+    {
+      "id" : "raiseAlarm",
+      "key" : "alerted",
+      "name" : "Set alerted",
+      "type" : "setBlackboard",
+      "value" : true
+    },
+    {
+      "id" : "noticeBeat",
+      "name" : "React 0.4 s",
+      "seconds" : 0.4,
+      "type" : "wait"
+    },
+    {
+      "giveUpDistance" : 22,
+      "id" : "chaseTarget",
+      "name" : "Chase intruder",
+      "speed" : 4.2,
+      "stopDistance" : 1.6,
+      "type" : "chase"
+    },
+    {
+      "children" : [
+        "wasAlerted",
+        "searchArea",
+        "walkHome",
+        "calmDown"
+      ],
+      "id" : "returnToPost",
+      "name" : "Return to post",
+      "type" : "sequence"
+    },
+    {
+      "id" : "wasAlerted",
+      "key" : "alerted",
+      "name" : "Was alerted?",
+      "op" : "==",
+      "type" : "checkBlackboard",
+      "value" : true
+    },
+    {
+      "id" : "searchArea",
+      "name" : "Search the area",
+      "randomness" : 1,
+      "seconds" : 2.5,
+      "type" : "wait"
+    },
+    {
+      "id" : "walkHome",
+      "key" : "home",
+      "name" : "Walk to post",
+      "speed" : 2.2,
+      "type" : "moveTo"
+    },
+    {
+      "id" : "calmDown",
+      "key" : "alerted",
+      "name" : "Clear alerted",
+      "type" : "setBlackboard",
+      "value" : false
+    },
+    {
+      "id" : "patrolRoute",
+      "loop" : true,
+      "name" : "Patrol waypoints",
+      "points" : [
+        [0, 0, 0],
+        [8, 0, 0],
+        [8, 0, -8],
+        [0, 0, -8]
+      ],
+      "relative" : true,
+      "speed" : 2.2,
+      "type" : "patrol",
+      "wait" : 2
+    }
+  ],
+  "root" : "guard",
+  "speed" : 2.2,
+  "tickRate" : 0,
+  "turnSpeed" : 8
+}

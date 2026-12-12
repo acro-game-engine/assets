@@ -1,0 +1,6225 @@
+{
+  "entities" : [
+    {
+      "components" : {
+        "Camera" : {
+          "clearColor" : [0.55, 0.62, 0.74, 1],
+          "far" : 1000,
+          "fovY" : 0.92399776,
+          "isActive" : true,
+          "near" : 0.1,
+          "postFX" : "asset:c4cef888bb5543034a809ecbc4ae9159",
+          "reversedZ" : false
+        },
+        "Name" : {
+          "value" : "Main Camera"
+        },
+        "Transform" : {
+          "position" : [0, 1.8, 8.5],
+          "rotation" : [-0.052335955, 0, 0, 0.9986295],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 0,
+      "uid" : "861cf2eba51abdab20cc7dbb19972881"
+    },
+    {
+      "components" : {
+        "DirectionalLight" : {
+          "cascadeBlend" : 0.1,
+          "cascadeSplitLambda" : 0.9,
+          "castsShadows" : true,
+          "color" : [1, 1, 1],
+          "contactShadowLength" : 0.05,
+          "intensity" : 1.3,
+          "shadowBias" : 0.0005,
+          "shadowDistance" : 60,
+          "shadowExtent" : 14,
+          "shadowNormalOffset" : 1
+        },
+        "Name" : {
+          "value" : "Sun"
+        },
+        "Transform" : {
+          "position" : [0, -30, 60],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 1,
+      "uid" : "3ee16becc9bf9f1b13bbd2abb9297de1"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Environment"
+        },
+        "SceneEnvironment" : {
+          "ambientIntensity" : 0.3,
+          "environmentIntensity" : 1,
+          "environmentRotation" : 0,
+          "fogBaseHeight" : 0,
+          "fogColor" : [0.55, 0.62, 0.74],
+          "fogDensity" : 0.002,
+          "fogHeightFalloff" : 0,
+          "groundColor" : [0.12, 0.1, 0.09],
+          "imageBasedLighting" : true,
+          "proceduralSky" : {
+            "groundColor" : [0.13, 0.12, 0.11],
+            "horizonColor" : [0.55, 0.62, 0.74],
+            "sunGlow" : 0.5,
+            "sunIntensity" : 40,
+            "sunSize" : 0.012,
+            "zenithColor" : [0.12, 0.26, 0.62]
+          },
+          "sky" : "atmosphere",
+          "skyColor" : [0.55, 0.65, 0.85],
+          "skyProfile" : "preset:earth",
+          "volumetricFog" : {
+            "anisotropy" : 0.5,
+            "enabled" : false,
+            "intensity" : 1,
+            "localLights" : true,
+            "maxDistance" : 100,
+            "steps" : 32
+          },
+          "wind" : {
+            "direction" : [1, 0, 0.35],
+            "gustiness" : 0.5,
+            "strength" : 0.5
+          }
+        },
+        "TimeOfDay" : {
+          "day" : 0,
+          "dayLength" : 1440,
+          "dayOfYear" : 172,
+          "drivesLight" : true,
+          "latitude" : 35,
+          "moonCycleDays" : 29.5,
+          "moonPhase" : 0.5,
+          "northAngle" : 0,
+          "speed" : 0,
+          "startTime" : -1,
+          "time" : 16.5
+        }
+      },
+      "id" : 2,
+      "uid" : "19bb2d25493dfba9974c27ff45d4c829"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Look Test Plaza"
+        },
+        "PrefabInstance" : {
+          "entities" : {
+            "00957b1005220f0568a61f4ae692c619" : {
+              "$ref" : "f500b5b4c34c19d217a3ae9620bedd8e"
+            },
+            "00a3b660c2439659b67d34622a26b03b" : {
+              "$ref" : "0326d90b7636348cfe59a59cdccd2c8f"
+            },
+            "028395f40a9496376d08a1c3e26144b4" : {
+              "$ref" : "e67671127ea99b00342448bd85141eaf"
+            },
+            "041dc198a473040e2132725f459c1c4c" : {
+              "$ref" : "476b3d1624c90a3d07f0a7792b5e1b69"
+            },
+            "0569a963e45b7fcc2ce23d295378c6ee" : {
+              "$ref" : "74c4dcd562cedeb4a250dca57c90fc87"
+            },
+            "0601143ce98ba32775996661d8273a1e" : {
+              "$ref" : "d07b5bd77223d4ed6dd12ebbea1f4db1"
+            },
+            "070d068a0ad6c41bed814a616e1df0f2" : {
+              "$ref" : "06fe7659a1fc38186b276a4d42e9d2cb"
+            },
+            "081b0c37e2c83e02edc8ac1dc3353406" : {
+              "$ref" : "5e2bc1ddb0be498227fbe83b01fabe1e"
+            },
+            "085a24ce72dc1c58d5143af224a016c5" : {
+              "$ref" : "f3e32767e4e6e938b02d096425243296"
+            },
+            "09171deb03b307b821fdfcac86522a27" : {
+              "$ref" : "ab3d30e9149c739a64274ed98dd31616"
+            },
+            "09465a6a4ed082171af09373480f954e" : {
+              "$ref" : "7accf801dff009c2b897c9778c2598e2"
+            },
+            "096c1dc3213624f9d56c97f8f8efc46e" : {
+              "$ref" : "21188b44860ae10f0719d5259faca813"
+            },
+            "0ad7dc27a70b4d2a8c4d3e9f9cf1c170" : {
+              "$ref" : "bbc503bd588c659e5433b1a50f774554"
+            },
+            "0b4a684a3533c3022935f1ecc1841f28" : {
+              "$ref" : "e355fe4ec750fec477890cf229450097"
+            },
+            "0bc53455ed414a0d886955acd0fdcb44" : {
+              "$ref" : "0fbbb916d79baf082e087172bc561784"
+            },
+            "0cf9bce6466da3a04a38df0957df2ab0" : {
+              "$ref" : "5ce1c781e3f9be3951cc82e8de9a8ca6"
+            },
+            "0dd8f7db2c640b758c999c0a020eb1ad" : {
+              "$ref" : "94ba9a1c93b767cd517c8834641e634d"
+            },
+            "0e2b9784b24a55f6aad123975ab43204" : {
+              "$ref" : "92ffe342ca330ef04b53e6223e9f2fb2"
+            },
+            "10c54567c1d5291d0d7c9be393b7c9b6" : {
+              "$ref" : "9027c752f064578520c1bfe7756c32cf"
+            },
+            "1243ff283dd6c7b16cbe633156e3d7d9" : {
+              "$ref" : "0dc28f0a23657d4a8f05919a9fc5cb69"
+            },
+            "1249844bac37b98af16582c394823936" : {
+              "$ref" : "64b1852e156a9952c0cbcb049ab90884"
+            },
+            "13211da254ba5734f7301bc870cacaa3" : {
+              "$ref" : "ce3bd30b04b9a93d91883f882571bd0c"
+            },
+            "1359111d977f42cf9947f08c3173ce76" : {
+              "$ref" : "912938a6a7f10150ecf66b41466edc84"
+            },
+            "13969d6917212b5da500ea0d914b2e51" : {
+              "$ref" : "3ab7b1bbf40f4290ef475b964c28001d"
+            },
+            "13d1084ecae56a4599ea198433322faa" : {
+              "$ref" : "2ada42aca2786632d7ed7d992afcbfcb"
+            },
+            "140c41eac077522bc48212ea2cc3247e" : {
+              "$ref" : "350951ba942bd30340552272d92bd572"
+            },
+            "15019c74b0ff6ba2aec3c3446ea093b3" : {
+              "$ref" : "d9fafe6dd4907e246174497e3202cdeb"
+            },
+            "1ab3910e62c43e84ba15740c25665dc5" : {
+              "$ref" : "96ed8d32e0768b5841fdf2b230548c09"
+            },
+            "1b5053e7d8e3e22e4c907463707ef073" : {
+              "$ref" : "39bcace31dd3f95f6b97ec0015327e43"
+            },
+            "1bc6d433ec11ac9ff46eb3d589057e6e" : {
+              "$ref" : "1a4d7ac946c5d1951e4f40f33debfaed"
+            },
+            "1c426a4ef2b18fcba22917f7284bb517" : {
+              "$ref" : "e74c4a42856992615f2b9c0808a0b8ab"
+            },
+            "1e930723b4081f0d9df4d8692d2cb973" : {
+              "$ref" : "3e6745aefcabf40f78f7c21bb19e54a6"
+            },
+            "1ebd7e0c3118e1e258fd2ff6801c2153" : {
+              "$ref" : "115d54ae80de594d1e976c35f3eaba45"
+            },
+            "20687700a2a8c22c6cd6818b42dbb472" : {
+              "$ref" : "2830d31e8c97dad9a34458e2369dc6e2"
+            },
+            "21de1891d321f9e49983000f6e58bc60" : {
+              "$ref" : "1574513d0d83324646f175da8db78105"
+            },
+            "251ae130b0dd9035b613684526248924" : {
+              "$ref" : "d3c570bc0740e0e1c4663d8c3701a02d"
+            },
+            "284f165b1baa6952a41c81d8bcdb348b" : {
+              "$ref" : "d6ab3c4b1521769f43942a276a8436b2"
+            },
+            "2940ba00cdc1da5aba2c5faaf58e68d1" : {
+              "$ref" : "a3e2e852546612007669a4aed6a5d77c"
+            },
+            "2aa913a7094eb9c7d47f382f41d19ad7" : {
+              "$ref" : "c864642a30947165b5829f99d08b2cdc"
+            },
+            "2bc5158608158e937384c67252fd23fa" : {
+              "$ref" : "ba082a565e094f1e048320cd3377f9dc"
+            },
+            "2c578c25baa00d0cdd04f942dec50dfc" : {
+              "$ref" : "7703d7acebe5b94f0d18831a824e4774"
+            },
+            "2c66cd420232f46cca7290ae4813163a" : {
+              "$ref" : "c96ea8723a7d4b17e184e3803a064603"
+            },
+            "2d3576d0af21650e65914268bd3a4b40" : {
+              "$ref" : "5f354da540a4b26c143127e09596b20e"
+            },
+            "2d908c7f3429c887b88b508a56586193" : {
+              "$ref" : "110cd8daa3c67603236b73d637f8a625"
+            },
+            "2f8843b93380a4171986ae784709f188" : {
+              "$ref" : "3dfa4769931a5d272e88df1edb00a3f4"
+            },
+            "313602d8758c87d1030a09e250a60a32" : {
+              "$ref" : "00a9a1269bf30114ff141f98aa283b44"
+            },
+            "3224634aec2b26f321c867f45461532f" : {
+              "$ref" : "a1e42d651ea3ee7eec54e4c5e4281735"
+            },
+            "350a4e9e4e1de22d2add85b0f6c42fb5" : {
+              "$ref" : "3ab8a4910ca1219d7c1e875499e71673"
+            },
+            "38fffc88dae8e2aadeb429b30c3d5b84" : {
+              "$ref" : "a181167f58b4d3b3e6ce33bc06a965a6"
+            },
+            "391239d5d9c90197a42befe3aa898282" : {
+              "$ref" : "b151a73f3a14bc76ad4b40c007d4ca1b"
+            },
+            "3aa74a6b69c0f349825b05c2ef835c0d" : {
+              "$ref" : "9ec8f30a191adfef8172a81a8ba00ecc"
+            },
+            "3b2be5eba6a56bff53223f0b85c3d0b0" : {
+              "$ref" : "f19fc672dfbb744e50ca521b6a750f88"
+            },
+            "3c81adb44073daf7ff3b0c15eaeda8e4" : {
+              "$ref" : "b238eb2df4997b5f52793c3c964e7752"
+            },
+            "3dc527faff4bf07324296d73455752d1" : {
+              "$ref" : "4178fadc19bb181ffd629389f86779ab"
+            },
+            "3f36f43bfb85683e288c30ea51ad6300" : {
+              "$ref" : "42d0fc035af6e00d63320a2f9bf76fbc"
+            },
+            "402a4545e0191d5acb463e5bb8737974" : {
+              "$ref" : "2550d8ffd5322c2d70a395bfdb0d87c4"
+            },
+            "426eede81c84ed56e8b45a1e425dc42d" : {
+              "$ref" : "58458b7c23b5522d5bc6bfe5880b0e5a"
+            },
+            "42de6d199a433b6763e08548e602408e" : {
+              "$ref" : "42361e9a0b8004878d6ec587b0b0ee4b"
+            },
+            "4312ecc09b874b68f4efa3a702611744" : {
+              "$ref" : "be5e5bcee9fdec77e9a6eed1eab1ee99"
+            },
+            "433433bdcb2891d1a563cd8d97311d7f" : {
+              "$ref" : "ba4c125edfc01ab9c7d6b4c0083ff710"
+            },
+            "44009fdfbf9d8b5e89f0837272b00599" : {
+              "$ref" : "33488fe024ec758292af1badeaa42491"
+            },
+            "447fee892ad58e4d8a4c09ac7a214824" : {
+              "$ref" : "7a584d33c8115fb6679acd8195af3e1e"
+            },
+            "45025f659d0947ec8b4b7d95d54879ad" : {
+              "$ref" : "d440db70fe751672efcab4996373d6b0"
+            },
+            "4568d4989c923a2e59d72c93c5c102df" : {
+              "$ref" : "4f3d969679c19fa5a1c9e8a0115a23a0"
+            },
+            "45e20674a55af97f4e734e48d7d512d8" : {
+              "$ref" : "7fe0c73a56623a2da0d074c4adcaf9e8"
+            },
+            "476473b6486a6a47b745c9a760ecbcbc" : {
+              "$ref" : "ec96fc2be7f0cc3c66759b573dbf5682"
+            },
+            "477edab2975a8e435bb3baab54a69ad7" : {
+              "$ref" : "1b12a34de0d7294f2e8639e4e5834eb6"
+            },
+            "5305d362c6c5b7e057724e57e54d6cf7" : {
+              "$ref" : "ba2da8a761c6bd8575a5aad6fa591eb5"
+            },
+            "56146c7cfd30610056dc44f276fd65e4" : {
+              "$ref" : "15e2bf6f8dd412f41c59dbeff73ec9dd"
+            },
+            "5629f735f7ab723cf71a0509cd8c4735" : {
+              "$ref" : "c92617e9c178a84a22f7994802dbe227"
+            },
+            "5790fe497acc0ad8f886959fb9c4f373" : {
+              "$ref" : "4bea0ecc419692ec5d45bd2e5e68c37c"
+            },
+            "57ba0947a8153db6fb770ab547a9362e" : {
+              "$ref" : "023eeb330f61a0a0a3ae175b4adc279c"
+            },
+            "58b5e0978efa6c92254618e89ac821bd" : {
+              "$ref" : "a60f2eb92d16e165e32e7881afe00940"
+            },
+            "5a1eb54feab391b0ff67c4f4b75659a0" : {
+              "$ref" : "9948296b41e1eb9262c1e1982b5aceb0"
+            },
+            "5b9cc701c03d9598750ee5f6bf1f39f9" : {
+              "$ref" : "b5be268baab974ccd61f3e551944c9ef"
+            },
+            "5bb735a2999756974da468d41d87bbd2" : {
+              "$ref" : "8bcd25511e6c58e52bf8a70c04039a53"
+            },
+            "5c480886faa2116cef2b092f82e3886b" : {
+              "$ref" : "c9d58719b93681ea3b93daa82d46190a"
+            },
+            "5c98a435fb96b1e49549990b8bff079b" : {
+              "$ref" : "a7e75bbdd0d9e1fdd4c759b09a0d402c"
+            },
+            "5caa03e099cebb73756b93650dc335ae" : {
+              "$ref" : "067fb0ac04325160681fe52076e86a46"
+            },
+            "5ea9346db150529c86ea2dca93b8364d" : {
+              "$ref" : "6ad90e4d63f767ab2bb687f4b8918d08"
+            },
+            "6293dc7f085968d75c71e11f665baa41" : {
+              "$ref" : "c53e2cfb10edf26b272261eac34d65fa"
+            },
+            "63143baac4fce1b05890a5391c2438f6" : {
+              "$ref" : "c4039fcf1d2d93e053c3551b45abc875"
+            },
+            "66eb32f1af27a1883d97724f02b4b4ed" : {
+              "$ref" : "c5224aa126178f1f48883c98f28482c4"
+            },
+            "67d2fddb3af3a493baab2d1cd71ccaa4" : {
+              "$ref" : "7d5e3ce8a0aa0be0f7a74f68851e0f53"
+            },
+            "68338a5c3a89948d6be40f63af4c394b" : {
+              "$ref" : "f29d23283dc7dd40dff84fbd9b4f2cd4"
+            },
+            "68ef2b27c712705bf5f87fb685917a09" : {
+              "$ref" : "5afcecc9dc2de95fddfdccbf6571f8e9"
+            },
+            "6a6ba9cf984a4a75c3e243e58d04a2b4" : {
+              "$ref" : "c4d4e5a55b677865d3c62867416ba5ad"
+            },
+            "6afe8370ded251d34e51149f4cf98ae7" : {
+              "$ref" : "8bd77ea6e935664eec5e17a3e6d0dfa4"
+            },
+            "6cd340780a7ef450a07156a1320616d5" : {
+              "$ref" : "6aa60d269a04cff0783ffc8da95a30e5"
+            },
+            "6dd123ef606a3a436550072eced3a620" : {
+              "$ref" : "4747f2ad4b0ecee45d99c91eab27006f"
+            },
+            "6e0c84b2f04a17bae761b6bace4c1738" : {
+              "$ref" : "a0c45af905e5bf1b403f47214030790d"
+            },
+            "6ebb87ce2e0b55160a1cba08cefa5feb" : {
+              "$ref" : "d4406494ca042d05b0da7a103241383a"
+            },
+            "717cc16451757f4e56b6c3abab2049da" : {
+              "$ref" : "6c06fb5d131096a113f77164f5f7d11d"
+            },
+            "72197de9e4db649cd8a622f14cb120a7" : {
+              "$ref" : "9fda592d3225933c99c3b2ff716d23e1"
+            },
+            "7291c7f1ad903b5ee60eec09453c0086" : {
+              "$ref" : "0ae5e81a239153f36ff0f30a22d93bf1"
+            },
+            "73f4ed2b900c517736bac91baf5de829" : {
+              "$ref" : "1fd2c925778abeff8cd7d34ded916fe5"
+            },
+            "74981327ce73eba077d9cb96b5bb6498" : {
+              "$ref" : "8ffd21ed13fdfc5698eca5659f4cd42c"
+            },
+            "774559360ebc284301b2e4d2e2444f67" : {
+              "$ref" : "49d715b8ad1118703a9f02043c05ad9d"
+            },
+            "7d46aba39f527c012dfdedf2cad12aed" : {
+              "$ref" : "e9729a52661e1929f78093aa865406a6"
+            },
+            "7e95ef2aa283e1c7881e64a1939f74a3" : {
+              "$ref" : "78aafad9c7b192ea171e1ea15a6b3d64"
+            },
+            "7f0534eb3739d298f72f26b0deb3c0de" : {
+              "$ref" : "d1d04a96e8ee56a91bba7c61d82584e0"
+            },
+            "81c8d197e31f1318161a7856e7c56bdd" : {
+              "$ref" : "f96b2ff9cd6920eb98a23e317f29db18"
+            },
+            "8259ffe7b71df14a9d6d4f14636949bc" : {
+              "$ref" : "e09bedea87c6388caebe1ffb7c0d61bb"
+            },
+            "830ef76f9a2b080cd10490b4a0b6d0af" : {
+              "$ref" : "f347fce5aa3117a32fcac5d6dbbe46b9"
+            },
+            "8335431a9a6e2f4556367a4d57db9294" : {
+              "$ref" : "2d41c0a1e3230e602117f48cb607594f"
+            },
+            "83a39606790db5fb4a9271871e492147" : {
+              "$ref" : "abaa6836f2b8535dd77b9a947a9b15ef"
+            },
+            "83c6e4a4f28d21666697edf298d37371" : {
+              "$ref" : "4678bf38d5a72c5c2bfc0b9e92896947"
+            },
+            "850e8483da94af2b68d15673d639258a" : {
+              "$ref" : "afa32296707170c1a7d154ac6b36fc97"
+            },
+            "851d986bbe792cb7cc3abdceed77d44c" : {
+              "$ref" : "7e46cddd8d01a73106e6f0422ba03619"
+            },
+            "86b96190fff0e755377beb10cccd2b17" : {
+              "$ref" : "f3d14de15a1c5b678d764631a5f94720"
+            },
+            "87b28c4dd49bd77151a5bbfd3173c03d" : {
+              "$ref" : "ea0b4b15653e81ad46c903c5f15b4ed4"
+            },
+            "87b7e68b488de5ff7089b40da8d50b91" : {
+              "$ref" : "82394b899529367ecd75854471b0e2eb"
+            },
+            "88a3882da5fe33f08bbea1e313b353f7" : {
+              "$ref" : "ab31369896be15975b56b24f493c7a4d"
+            },
+            "8945914f5e3cb849c64ee41fb870047d" : {
+              "$ref" : "e862c783a3d7822099e5b24956e202a8"
+            },
+            "8a02f9f590814ef40b814f727855ddb6" : {
+              "$ref" : "9d89617d2a7fc6e651a4192a257efd9e"
+            },
+            "8e9964f1bce3267448629e3f09cfa554" : {
+              "$ref" : "8f78f1c026f6bb999292ce041261e80d"
+            },
+            "8e9b88c3ba4a77cc4f442338a746b9f6" : {
+              "$ref" : "af7d7a0ad7474e2fa4a2d52443f77daf"
+            },
+            "9005f5688f3470c63c8d3e869d71fbfa" : {
+              "$ref" : "2a79571867137fac2564548e74dcbd3b"
+            },
+            "90a625a5d023f4cd32608b909e53994e" : {
+              "$ref" : "d91f70af07aee85dd63f008ba9adf244"
+            },
+            "957ba68f5ede7e1745f38c16b79d2d2d" : {
+              "$ref" : "62d81cdc52f2d5027ac96b0ba684796a"
+            },
+            "976adbadb47bb88dceff3847e7e1954c" : {
+              "$ref" : "532047339a07c5388b11a942b0213508"
+            },
+            "97fcb463e381a65ad7adae87cefdc65c" : {
+              "$ref" : "bfb6ad7a2ad019a7f6cc6a34c6676fa1"
+            },
+            "98db5b8ef0c3c8eecf0d37f9a0abdad2" : {
+              "$ref" : "02afb08b6d084c61f26daa4fb845507b"
+            },
+            "993a88e4f97adf1ecf2337809e5489ec" : {
+              "$ref" : "83d2b89a10851a609b2c76bc1d8d356b"
+            },
+            "9972c20a96bee3ad1dacecd18c6cb479" : {
+              "$ref" : "85680a6cd15ae669c5b675068eabd590"
+            },
+            "99b9663b4115b0dccbc12fd46a277682" : {
+              "$ref" : "9c77a53e1ebe012c4fbbcf725c53c2a4"
+            },
+            "9a96aa7b23c62b936b38db3c68b57389" : {
+              "$ref" : "9a53ce23f185af6d802e356b80722e55"
+            },
+            "9baac1841e021519aaae3d22dd1de7d1" : {
+              "$ref" : "e0a07f075e5b7121c3dc9916246cdea4"
+            },
+            "9ce115a757e46e4bcb1ced675c187d3e" : {
+              "$ref" : "053c41adbbfb65ad0e0a4a829bc2d400"
+            },
+            "9dc0aa9636a8b190e3545f8010ec6880" : {
+              "$ref" : "506fbb21d1320bf59c13b2529d2221e4"
+            },
+            "a04f408cc415708077dbc65c0530c197" : {
+              "$ref" : "bec3fdb070e9acbc54c9e41ac97837b6"
+            },
+            "a0a7c7b193fdc13417faecd9f086dc5e" : {
+              "$ref" : "f0bad4137d36b2808e93db8105669381"
+            },
+            "a0ca5c64709f2e76c64bcde9547b4966" : {
+              "$ref" : "829a0a3c18692abe0e646a597c86dcb1"
+            },
+            "a243d5471766139677ffc7c0d860b4de" : {
+              "$ref" : "11743c08606ecbe2933323cac25632d9"
+            },
+            "a24627a148cad21ebd1a96b79f0640fb" : {
+              "$ref" : "a5076324f8f7b7fc935053baf46ce63b"
+            },
+            "a2d5440b821f0cd7eed02202f05c273a" : {
+              "$ref" : "8b13051332c31311e7784bee42d8e1c9"
+            },
+            "a33d5b97dd99b3feab8bba798221dd85" : {
+              "$ref" : "0860c23773683e09d2f93ac1be8758e4"
+            },
+            "a34eb6fb0204a5e241b4d5362eccd18f" : {
+              "$ref" : "4ecb40ff8351ef9fb839a1a93f5dc52b"
+            },
+            "a94670a34e3a4bd281e95d39779c35b9" : {
+              "$ref" : "38eda51483ab04ff400d6a2a861b6234"
+            },
+            "aa054d99de015f470041fcdc7eb920b5" : {
+              "$ref" : "02fbe993d413664511f453973828ce0b"
+            },
+            "ac3d95b0c09332d3fbcada3841143e11" : {
+              "$ref" : "bed8169d9e9fdc0c7974dd698806106f"
+            },
+            "ac465dcf97ee074a8cabf1a9389d3e2d" : {
+              "$ref" : "c10dafb91290fe2e97fee2bfb6f0f603"
+            },
+            "ad5774e6931586759d72d47025024d27" : {
+              "$ref" : "def222875169d9324624bb4b9104c02d"
+            },
+            "ad98c8e81804596f19f69f5701255f55" : {
+              "$ref" : "0ca008fc0416359ada2c77daae164c2f"
+            },
+            "b075888be10c870976ddcfdc641cc9cd" : {
+              "$ref" : "3924693e3309ec356561fba13a807e4e"
+            },
+            "b3c0b9ccad8821ffd77e9682a714456b" : {
+              "$ref" : "33f8afee82b079d10e2d9c997891dd64"
+            },
+            "b3f9020e32bae6e6b4f2e296775a4619" : {
+              "$ref" : "2271af18b3253ffe3163d9ac2eb7a99d"
+            },
+            "b6601ed8b8e31120f294bcd3af62c4e3" : {
+              "$ref" : "4032d447b08e39e1045670bf031b6caf"
+            },
+            "b9006676e9d42c41cd4a939dcab042b3" : {
+              "$ref" : "8d2d2aea12fe365db2af8e7192f7a53f"
+            },
+            "b9299bb150a5288ee03293a807755813" : {
+              "$ref" : "be7f25f75b0e494c43f9621966baed5f"
+            },
+            "ba719ca22fc6d12b177a10ed8829cdca" : {
+              "$ref" : "7d89b0e0c8b2c77c2a3de9e137e95a0d"
+            },
+            "bb947395e7e110da1d05f55d6e4c469f" : {
+              "$ref" : "d3190b604593a630c43fb56d5c876e4d"
+            },
+            "bb9b50ea3e962802cc44304634622ab5" : {
+              "$ref" : "0a17176329b1fd75de8e821d63b90fce"
+            },
+            "bdaf26e46158ac58e1c23519709166b2" : {
+              "$ref" : "f26333601a78d31ac574c2b864539b87"
+            },
+            "be67d3f26f023ac7f33d21930d61dd94" : {
+              "$ref" : "5bfed667ef3b9abc3f5c24fdc9af3ab3"
+            },
+            "bed051972432647b3f88fcb4a07d0572" : {
+              "$ref" : "5bd1ba9996b41e7f14ac7a3108673451"
+            },
+            "bf59d374e16e64bd4a3609119d33289b" : {
+              "$ref" : "badabab5fac5ee27420eb638bbe43301"
+            },
+            "c07a1c04f64fd981bc6ea38860ef513e" : {
+              "$ref" : "7432d7f98d4b8e1436fe52f77bd844e5"
+            },
+            "c197a95b941134d29ef930c47ad0dc23" : {
+              "$ref" : "9098f5c575ae35b3ca9c0a88b3b4b898"
+            },
+            "c1afcf409fd744e23641891043d2d801" : {
+              "$ref" : "df01d302a2a40600b305344aad918b82"
+            },
+            "c233e6f507241fe0a8d4640dbf479aaa" : {
+              "$ref" : "088ea928102e31db4a5b9a6fcfba0149"
+            },
+            "c48c358439df349f29dcff28fe5ffed8" : {
+              "$ref" : "bffed6ce05dba2d10639df01a5162a03"
+            },
+            "c4c12fbc86dfcd1ab4490c35c1e587d6" : {
+              "$ref" : "92f7b54d0390aedadd9b397f766d56ee"
+            },
+            "c5313276847433a892f3944bf44e19a8" : {
+              "$ref" : "ff47b95931262242dd1f3b0fe22f2cc7"
+            },
+            "c6f3b9138f689d70cb2d198f1ba7c1ee" : {
+              "$ref" : "a632e536ed7422b05763b56d8276879b"
+            },
+            "c95984cd29e0f04a6b64865bfa45bb23" : {
+              "$ref" : "d10ff119b206a9f329bfb5a80f9082a6"
+            },
+            "c9651aab73da7225bde9a6f6c80e0d97" : {
+              "$ref" : "f5d4933eb6817b5958a7fa88eed2808a"
+            },
+            "ca7df4bbdd0465a449bd3e79f9ba742d" : {
+              "$ref" : "4fbf2bb1ef42f176503d0076ecd02270"
+            },
+            "cdfa139524cdaa831129ec917d62563c" : {
+              "$ref" : "f89f8a4a38bd84b6e57e3317423d3d34"
+            },
+            "cf03a03d0b43ee1531c6aaf07175d3f0" : {
+              "$ref" : "ac7626f71916500ba5b292db8b8da1e0"
+            },
+            "cf692764185658c09d9e815f5edca665" : {
+              "$ref" : "2aa54a4d8b073db3aee4c8f90af03318"
+            },
+            "cfb87abd4ef97078d73f746b0879596e" : {
+              "$ref" : "c45e5326a49582aca762c2efba12010c"
+            },
+            "cfdf473cb4440c51a240e3c7eafda219" : {
+              "$ref" : "c32b0177fef860e11bcda61dcf580c93"
+            },
+            "cff22bd8b1d9cd59e04c580966467c63" : {
+              "$ref" : "7d5e4d7604fd3849baeaad7ecab7874e"
+            },
+            "d19198b905355a4ff76277dcb4cb07b5" : {
+              "$ref" : "5ef494c385a91aed536be756e6744bdc"
+            },
+            "d1c7120c378ee92b91595eda3498b42c" : {
+              "$ref" : "a2423859017e9e3f749298a5b94fe14b"
+            },
+            "d2f094d2010a4fdfada85e58bba56f10" : {
+              "$ref" : "05f6bdf5fa6c25220cc332bbc1265b26"
+            },
+            "d2f58661a640168d37d705d745f5eee2" : {
+              "$ref" : "39d9275e1356519fedd10417d3661de9"
+            },
+            "d32b9749b9dd05299a3e53504fe5a13f" : {
+              "$ref" : "7cbdd034f73fdbd97508d542bc4f1358"
+            },
+            "d68f9cdf1721ed5b425eb7995d3e09c1" : {
+              "$ref" : "2eadec0da5872c0a9891bb994f661d47"
+            },
+            "d6d6ea496b4f018c9452510e0d71a9c5" : {
+              "$ref" : "f36452668af55d568b328bcc93f396b1"
+            },
+            "d825985028802da98f77ea46cccb3e44" : {
+              "$ref" : "eb8711ff276ed2e9082df6603a2e9704"
+            },
+            "d84d5e4bb8066f8fee5455dfadf68435" : {
+              "$ref" : "ded6eac4fbedcb03b7fe12092334c73d"
+            },
+            "d986e3091fc81e873dfa22ede123589b" : {
+              "$ref" : "5a83127b2a2fe09a31ddae31c8faac61"
+            },
+            "d9e7f39c9dc76b1e79a2bac8997522fe" : {
+              "$ref" : "0809df83f9a7417443f3ed1c33cf9c3d"
+            },
+            "dbd998f232e451e803f9b6dbc1df7b37" : {
+              "$ref" : "17047e7d1f138108c7b552d314794387"
+            },
+            "dd4988a8aed842620b3fa2cb878c6397" : {
+              "$ref" : "a6c317c937f23e9747ce7bc94ee0efb3"
+            },
+            "dda3d0acb89299dcd048b03dbcd07425" : {
+              "$ref" : "411dd3874461de7490f80177900a6dbf"
+            },
+            "e2d63617af4e405e2a59fcdd3ef104fc" : {
+              "$ref" : "6f52b12c9d0cdce652fd570648e9bfe9"
+            },
+            "e3c051acce0dbe81e986e3587456ae5b" : {
+              "$ref" : "16ea0cd933f7ab46abfef153663721c8"
+            },
+            "e4d7123fd55dc39a89bb5bb756f55c98" : {
+              "$ref" : "67a2dfad97b5de7b95001135eba4cf67"
+            },
+            "e9791595c25da812335bd22908b0e875" : {
+              "$ref" : "a4de134ec3bb331d6e1346f0ca3cae7f"
+            },
+            "e9b51ee48e8a5a86362b00828c0d4bf9" : {
+              "$ref" : "b14f9379376baefcdafeff6591dbee80"
+            },
+            "e9fa2ed5fae64e4a72b95792a700ac9f" : {
+              "$ref" : "7c0276cc072db105fcf4478a36ab354a"
+            },
+            "ea7caa1a4285e9f3336fbf43f8cd151c" : {
+              "$ref" : "0feb7c7822c1e828c9dadb56ac4f778c"
+            },
+            "eb6100325822d3ed803fd459f3681f2f" : {
+              "$ref" : "024e2bc4792f93eac00bce9bf4f4adb7"
+            },
+            "ed3cbfd9b6729bc098fe2caa0cff5edf" : {
+              "$ref" : "4e6d0298130c1781d3c81e1319c8eff7"
+            },
+            "efd6634c5efe73a798fb88d8af978e09" : {
+              "$ref" : "495dbc63de42caba3c7d3e41fef28478"
+            },
+            "f0400ee29261b193d82d3e4ed36a8569" : {
+              "$ref" : "d2b1f0007f760265d3618ec97855b2d7"
+            },
+            "f08ef399154b5a5c9e4bc2882da79c26" : {
+              "$ref" : "29159b57b326d9a3170ab8a784991eec"
+            },
+            "f1184bf26d8c12900b6fa84bcfa69d16" : {
+              "$ref" : "31f210717492c2666ac6e61ddcc12a76"
+            },
+            "f23a3bb9a2c7c44136302fcfaaf5d01f" : {
+              "$ref" : "d75c44cd87ee9777353183acd413dfed"
+            },
+            "f49e987f23242df0f9db89a75ecc264a" : {
+              "$ref" : "951b3ae0c33c6518fd1738ac70d170ee"
+            },
+            "f6938429ff5511b124d383ff10108223" : {
+              "$ref" : "231da6de625d05caadf457086cdaf970"
+            },
+            "f864b30ee8b9ecf72a0449c14263db52" : {
+              "$ref" : "b8cb81c5d44d1a88998f4c9f26d9487e"
+            },
+            "f9a1678fbd1d43969e24c18d5502b47b" : {
+              "$ref" : "2551d99c2564ed4da74ced1ea5ea3aec"
+            },
+            "f9c127d59937e0c8fbdb225b220b80a2" : {
+              "$ref" : "3ac0a87a7ba6729292e858b5f1f3ee74"
+            },
+            "fb4d2545188833443426a398fbc74810" : {
+              "$ref" : "dd38bf569179773f9db2b142d0224508"
+            },
+            "fd84b5637768e2f76ad8cc0e674f9632" : {
+              "$ref" : "5ee39842dc7555649a4aa6aa6adba22b"
+            },
+            "fdcb92faff8619218120ff20a7d78f6d" : {
+              "$ref" : "12cd238e885bc7efafd0647ad4768604"
+            },
+            "ff7a0bea1b6d960701a84f0f634b46fa" : {
+              "$ref" : "bbd08839a289cb32d991ebd5d1c64b4d"
+            }
+          },
+          "overrides" : [],
+          "prefab" : "asset:b2ca7404a1d042549fc2e161fabc21df"
+        },
+        "Transform" : {
+          "position" : [0, 0.06, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 3,
+      "uid" : "02afb08b6d084c61f26daa4fb845507b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ground",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ground",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ground"
+        },
+        "Transform" : {
+          "position" : [0, -0.1, -20],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 4,
+      "parent" : 3,
+      "uid" : "7c0276cc072db105fcf4478a36ab354a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Path",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Path",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Path"
+        },
+        "Transform" : {
+          "position" : [0, 0.03, -12],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 5,
+      "parent" : 3,
+      "uid" : "be7f25f75b0e494c43f9621966baed5f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Red",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Red",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Red"
+        },
+        "Transform" : {
+          "position" : [-2.6, 0.45, 1.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 6,
+      "parent" : 3,
+      "uid" : "4f3d969679c19fa5a1c9e8a0115a23a0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Red",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Red",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Red"
+        },
+        "Transform" : {
+          "position" : [-2.6, 1.3, 1.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 7,
+      "parent" : 3,
+      "uid" : "42361e9a0b8004878d6ec587b0b0ee4b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Orange",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Orange",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Orange"
+        },
+        "Transform" : {
+          "position" : [2.6, 0.45, -1.1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 8,
+      "parent" : 3,
+      "uid" : "1574513d0d83324646f175da8db78105"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Orange",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Orange",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Orange"
+        },
+        "Transform" : {
+          "position" : [2.6, 1.3, -1.1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 9,
+      "parent" : 3,
+      "uid" : "4e6d0298130c1781d3c81e1319c8eff7"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Yellow",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Yellow",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Yellow"
+        },
+        "Transform" : {
+          "position" : [-2.6, 0.45, -3.7],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 10,
+      "parent" : 3,
+      "uid" : "c45e5326a49582aca762c2efba12010c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Yellow",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Yellow",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Yellow"
+        },
+        "Transform" : {
+          "position" : [-2.6, 1.3, -3.7],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 11,
+      "parent" : 3,
+      "uid" : "c4039fcf1d2d93e053c3551b45abc875"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Green",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Green",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Green"
+        },
+        "Transform" : {
+          "position" : [2.6, 0.45, -6.3],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 12,
+      "parent" : 3,
+      "uid" : "2a79571867137fac2564548e74dcbd3b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Green",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Green",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Green"
+        },
+        "Transform" : {
+          "position" : [2.6, 1.3, -6.3],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 13,
+      "parent" : 3,
+      "uid" : "4178fadc19bb181ffd629389f86779ab"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Cyan",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Cyan",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Cyan"
+        },
+        "Transform" : {
+          "position" : [-2.6, 0.45, -8.9],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 14,
+      "parent" : 3,
+      "uid" : "16ea0cd933f7ab46abfef153663721c8"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Cyan",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Cyan",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Cyan"
+        },
+        "Transform" : {
+          "position" : [-2.6, 1.3, -8.9],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 15,
+      "parent" : 3,
+      "uid" : "e862c783a3d7822099e5b24956e202a8"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Blue",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Blue",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Blue"
+        },
+        "Transform" : {
+          "position" : [2.6, 0.45, -11.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 16,
+      "parent" : 3,
+      "uid" : "74c4dcd562cedeb4a250dca57c90fc87"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Blue",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Blue",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Blue"
+        },
+        "Transform" : {
+          "position" : [2.6, 1.3, -11.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 17,
+      "parent" : 3,
+      "uid" : "eb8711ff276ed2e9082df6603a2e9704"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Pedestal Magenta",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Pedestal Magenta",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pedestal Magenta"
+        },
+        "Transform" : {
+          "position" : [-2.6, 0.45, -14.1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 18,
+      "parent" : 3,
+      "uid" : "85680a6cd15ae669c5b675068eabd590"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Ball Magenta",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Ball Magenta",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Ball Magenta"
+        },
+        "Transform" : {
+          "position" : [-2.6, 1.3, -14.1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 19,
+      "parent" : 3,
+      "uid" : "3e6745aefcabf40f78f7c21bb19e54a6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 0-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 0-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 0-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 1.1, 2.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 20,
+      "parent" : 3,
+      "uid" : "1fd2c925778abeff8cd7d34ded916fe5"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 0-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 0-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 0-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 2.3, 2.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 21,
+      "parent" : 3,
+      "uid" : "350951ba942bd30340552272d92bd572"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 01",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 01",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 01"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.1, 2.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 22,
+      "parent" : 3,
+      "uid" : "78aafad9c7b192ea171e1ea15a6b3d64"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 01",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 01",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 01"
+        },
+        "Transform" : {
+          "position" : [1.6, 2.3, 2.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 23,
+      "parent" : 3,
+      "uid" : "8d2d2aea12fe365db2af8e7192f7a53f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 1-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 1-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 1-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 1.1, -3.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 24,
+      "parent" : 3,
+      "uid" : "9ec8f30a191adfef8172a81a8ba00ecc"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 1-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 1-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 1-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 2.3, -3.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 25,
+      "parent" : 3,
+      "uid" : "9c77a53e1ebe012c4fbbcf725c53c2a4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 11",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 11",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 11"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.1, -3.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 26,
+      "parent" : 3,
+      "uid" : "ba4c125edfc01ab9c7d6b4c0083ff710"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 11",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 11",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 11"
+        },
+        "Transform" : {
+          "position" : [1.6, 2.3, -3.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 27,
+      "parent" : 3,
+      "uid" : "29159b57b326d9a3170ab8a784991eec"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 2-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 2-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 2-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 1.1, -9.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 28,
+      "parent" : 3,
+      "uid" : "7d89b0e0c8b2c77c2a3de9e137e95a0d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 2-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 2-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 2-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 2.3, -9.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 29,
+      "parent" : 3,
+      "uid" : "05f6bdf5fa6c25220cc332bbc1265b26"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 21",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 21",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 21"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.1, -9.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 30,
+      "parent" : 3,
+      "uid" : "7a584d33c8115fb6679acd8195af3e1e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 21",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 21",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 21"
+        },
+        "Transform" : {
+          "position" : [1.6, 2.3, -9.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 31,
+      "parent" : 3,
+      "uid" : "c96ea8723a7d4b17e184e3803a064603"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 3-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 3-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 3-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 1.1, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 32,
+      "parent" : 3,
+      "uid" : "bfb6ad7a2ad019a7f6cc6a34c6676fa1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 3-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 3-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 3-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 2.3, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 33,
+      "parent" : 3,
+      "uid" : "951b3ae0c33c6518fd1738ac70d170ee"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 31",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 31",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 31"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.1, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 34,
+      "parent" : 3,
+      "uid" : "e74c4a42856992615f2b9c0808a0b8ab"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 31",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 31",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 31"
+        },
+        "Transform" : {
+          "position" : [1.6, 2.3, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 35,
+      "parent" : 3,
+      "uid" : "c5224aa126178f1f48883c98f28482c4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 4-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 4-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 4-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 1.1, -21.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 36,
+      "parent" : 3,
+      "uid" : "d4406494ca042d05b0da7a103241383a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 4-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 4-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 4-1"
+        },
+        "Transform" : {
+          "position" : [-1.6, 2.3, -21.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 37,
+      "parent" : 3,
+      "uid" : "ce3bd30b04b9a93d91883f882571bd0c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp Post 41",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp Post 41",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp Post 41"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.1, -21.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 38,
+      "parent" : 3,
+      "uid" : "7703d7acebe5b94f0d18831a824e4774"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lamp 41",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lamp 41",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lamp 41"
+        },
+        "Transform" : {
+          "position" : [1.6, 2.3, -21.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 39,
+      "parent" : 3,
+      "uid" : "7fe0c73a56623a2da0d074c4adcaf9e8"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Neon Ring",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Neon Ring",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Neon Ring"
+        },
+        "Transform" : {
+          "position" : [0, 2.4, -24],
+          "rotation" : [0.70710677, 0, 0, 0.70710677],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 40,
+      "parent" : 3,
+      "uid" : "d6ab3c4b1521769f43942a276a8436b2"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Neon Bar",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Neon Bar",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Neon Bar"
+        },
+        "Transform" : {
+          "position" : [0, 0.9, -23.8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 41,
+      "parent" : 3,
+      "uid" : "ba082a565e094f1e048320cd3377f9dc"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Tower 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Tower 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tower 0"
+        },
+        "Transform" : {
+          "position" : [-11, 4.5, -32],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 42,
+      "parent" : 3,
+      "uid" : "8b13051332c31311e7784bee42d8e1c9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 0-0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 0-0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 0-0"
+        },
+        "Transform" : {
+          "position" : [-11, 1.6, -29.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 43,
+      "parent" : 3,
+      "uid" : "be5e5bcee9fdec77e9a6eed1eab1ee99"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 0-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 0-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 0-1"
+        },
+        "Transform" : {
+          "position" : [-11, 4, -29.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 44,
+      "parent" : 3,
+      "uid" : "110cd8daa3c67603236b73d637f8a625"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 0-2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 0-2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 0-2"
+        },
+        "Transform" : {
+          "position" : [-11, 6.4, -29.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 45,
+      "parent" : 3,
+      "uid" : "053c41adbbfb65ad0e0a4a829bc2d400"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Tower 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Tower 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tower 1"
+        },
+        "Transform" : {
+          "position" : [-5.5, 7, -38],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 46,
+      "parent" : 3,
+      "uid" : "dd38bf569179773f9db2b142d0224508"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 1-0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 1-0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 1-0"
+        },
+        "Transform" : {
+          "position" : [-5.5, 1.6, -35.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 47,
+      "parent" : 3,
+      "uid" : "231da6de625d05caadf457086cdaf970"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 1-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 1-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 1-1"
+        },
+        "Transform" : {
+          "position" : [-5.5, 4, -35.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 48,
+      "parent" : 3,
+      "uid" : "11743c08606ecbe2933323cac25632d9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 1-2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 1-2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 1-2"
+        },
+        "Transform" : {
+          "position" : [-5.5, 6.4, -35.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 49,
+      "parent" : 3,
+      "uid" : "58458b7c23b5522d5bc6bfe5880b0e5a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 1-3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 1-3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 1-3"
+        },
+        "Transform" : {
+          "position" : [-5.5, 8.8, -35.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 50,
+      "parent" : 3,
+      "uid" : "afa32296707170c1a7d154ac6b36fc97"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 1-4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 1-4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 1-4"
+        },
+        "Transform" : {
+          "position" : [-5.5, 11.2, -35.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 51,
+      "parent" : 3,
+      "uid" : "f36452668af55d568b328bcc93f396b1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Tower 2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Tower 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tower 2"
+        },
+        "Transform" : {
+          "position" : [6, 5.5, -34],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 52,
+      "parent" : 3,
+      "uid" : "3ab8a4910ca1219d7c1e875499e71673"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 2-0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 2-0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 2-0"
+        },
+        "Transform" : {
+          "position" : [6, 1.6, -31.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 53,
+      "parent" : 3,
+      "uid" : "0fbbb916d79baf082e087172bc561784"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 2-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 2-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 2-1"
+        },
+        "Transform" : {
+          "position" : [6, 4, -31.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 54,
+      "parent" : 3,
+      "uid" : "2551d99c2564ed4da74ced1ea5ea3aec"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 2-2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 2-2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 2-2"
+        },
+        "Transform" : {
+          "position" : [6, 6.4, -31.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 55,
+      "parent" : 3,
+      "uid" : "5afcecc9dc2de95fddfdccbf6571f8e9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 2-3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 2-3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 2-3"
+        },
+        "Transform" : {
+          "position" : [6, 8.8, -31.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 56,
+      "parent" : 3,
+      "uid" : "f96b2ff9cd6920eb98a23e317f29db18"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Tower 3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Tower 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tower 3"
+        },
+        "Transform" : {
+          "position" : [12, 3.5, -30],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 57,
+      "parent" : 3,
+      "uid" : "83d2b89a10851a609b2c76bc1d8d356b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 3-0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 3-0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 3-0"
+        },
+        "Transform" : {
+          "position" : [12, 1.6, -27.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 58,
+      "parent" : 3,
+      "uid" : "bffed6ce05dba2d10639df01a5162a03"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 3-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 3-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 3-1"
+        },
+        "Transform" : {
+          "position" : [12, 4, -27.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 59,
+      "parent" : 3,
+      "uid" : "b8cb81c5d44d1a88998f4c9f26d9487e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Tower 4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Tower 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tower 4"
+        },
+        "Transform" : {
+          "position" : [1, 9, -46],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 60,
+      "parent" : 3,
+      "uid" : "39d9275e1356519fedd10417d3661de9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-0"
+        },
+        "Transform" : {
+          "position" : [1, 1.6, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 61,
+      "parent" : 3,
+      "uid" : "bed8169d9e9fdc0c7974dd698806106f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-1"
+        },
+        "Transform" : {
+          "position" : [1, 4, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 62,
+      "parent" : 3,
+      "uid" : "5f354da540a4b26c143127e09596b20e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-2"
+        },
+        "Transform" : {
+          "position" : [1, 6.4, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 63,
+      "parent" : 3,
+      "uid" : "7accf801dff009c2b897c9778c2598e2"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-3"
+        },
+        "Transform" : {
+          "position" : [1, 8.8, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 64,
+      "parent" : 3,
+      "uid" : "495dbc63de42caba3c7d3e41fef28478"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-4"
+        },
+        "Transform" : {
+          "position" : [1, 11.2, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 65,
+      "parent" : 3,
+      "uid" : "15e2bf6f8dd412f41c59dbeff73ec9dd"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-5",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-5",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-5"
+        },
+        "Transform" : {
+          "position" : [1, 13.6, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 66,
+      "parent" : 3,
+      "uid" : "5e2bc1ddb0be498227fbe83b01fabe1e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Window 4-6",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Window 4-6",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Window 4-6"
+        },
+        "Transform" : {
+          "position" : [1, 16, -43.74],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 67,
+      "parent" : 3,
+      "uid" : "067fb0ac04325160681fe52076e86a46"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 0"
+        },
+        "Transform" : {
+          "position" : [-6, 0.6, -2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 68,
+      "parent" : 3,
+      "uid" : "ded6eac4fbedcb03b7fe12092334c73d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 0"
+        },
+        "Transform" : {
+          "position" : [-6, 2.8, -2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 69,
+      "parent" : 3,
+      "uid" : "e0a07f075e5b7121c3dc9916246cdea4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 1"
+        },
+        "Transform" : {
+          "position" : [6.5, 0.6, -5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 70,
+      "parent" : 3,
+      "uid" : "3ab7b1bbf40f4290ef475b964c28001d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 1"
+        },
+        "Transform" : {
+          "position" : [6.5, 2.8, -5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 71,
+      "parent" : 3,
+      "uid" : "a181167f58b4d3b3e6ce33bc06a965a6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 2"
+        },
+        "Transform" : {
+          "position" : [-7, 0.6, -11],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 72,
+      "parent" : 3,
+      "uid" : "e9729a52661e1929f78093aa865406a6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 2"
+        },
+        "Transform" : {
+          "position" : [-7, 2.8, -11],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 73,
+      "parent" : 3,
+      "uid" : "088ea928102e31db4a5b9a6fcfba0149"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 3"
+        },
+        "Transform" : {
+          "position" : [7, 0.6, -14],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 74,
+      "parent" : 3,
+      "uid" : "0ca008fc0416359ada2c77daae164c2f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 3"
+        },
+        "Transform" : {
+          "position" : [7, 2.8, -14],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 75,
+      "parent" : 3,
+      "uid" : "badabab5fac5ee27420eb638bbe43301"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 4"
+        },
+        "Transform" : {
+          "position" : [-5.5, 0.6, -19],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 76,
+      "parent" : 3,
+      "uid" : "d2b1f0007f760265d3618ec97855b2d7"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 4"
+        },
+        "Transform" : {
+          "position" : [-5.5, 2.8, -19],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 77,
+      "parent" : 3,
+      "uid" : "39bcace31dd3f95f6b97ec0015327e43"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 5",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 5",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 5"
+        },
+        "Transform" : {
+          "position" : [5, 0.6, -22],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 78,
+      "parent" : 3,
+      "uid" : "ab3d30e9149c739a64274ed98dd31616"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 5",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 5",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 5"
+        },
+        "Transform" : {
+          "position" : [5, 2.8, -22],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 79,
+      "parent" : 3,
+      "uid" : "8ffd21ed13fdfc5698eca5659f4cd42c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 6",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 6",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 6"
+        },
+        "Transform" : {
+          "position" : [-9, 0.6, -6],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 80,
+      "parent" : 3,
+      "uid" : "5a83127b2a2fe09a31ddae31c8faac61"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 6",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 6",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 6"
+        },
+        "Transform" : {
+          "position" : [-9, 2.8, -6],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 81,
+      "parent" : 3,
+      "uid" : "0dc28f0a23657d4a8f05919a9fc5cb69"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Trunk 7",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Trunk 7",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Trunk 7"
+        },
+        "Transform" : {
+          "position" : [9.5, 0.6, -9],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 82,
+      "parent" : 3,
+      "uid" : "f347fce5aa3117a32fcac5d6dbbe46b9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Crown 7",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Crown 7",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crown 7"
+        },
+        "Transform" : {
+          "position" : [9.5, 2.8, -9],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 83,
+      "parent" : 3,
+      "uid" : "33f8afee82b079d10e2d9c997891dd64"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Near Crate",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Near Crate",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Near Crate"
+        },
+        "Transform" : {
+          "position" : [-1.1, 0.35, 5.6],
+          "rotation" : [0, 0.21643962, 0, 0.976296],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 84,
+      "parent" : 3,
+      "uid" : "0809df83f9a7417443f3ed1c33cf9c3d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Chrome Ball",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Chrome Ball",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Chrome Ball"
+        },
+        "Transform" : {
+          "position" : [-1.1, 0.95, 5.6],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 85,
+      "parent" : 3,
+      "uid" : "d9fafe6dd4907e246174497e3202cdeb"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/White Block",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/White Block",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "White Block"
+        },
+        "Transform" : {
+          "position" : [1, 0.3, 3.6],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 86,
+      "parent" : 3,
+      "uid" : "2830d31e8c97dad9a34458e2369dc6e2"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Black Block",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Black Block",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Black Block"
+        },
+        "Transform" : {
+          "position" : [1, 0.9, 3.6],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 87,
+      "parent" : 3,
+      "uid" : "96ed8d32e0768b5841fdf2b230548c09"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 0"
+        },
+        "Transform" : {
+          "position" : [-11.979372, 4.5867434, -41.055943],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 88,
+      "parent" : 3,
+      "uid" : "023eeb330f61a0a0a3ae175b4adc279c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 0"
+        },
+        "Transform" : {
+          "position" : [-11.979372, 0.4, -41.055943],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 89,
+      "parent" : 3,
+      "uid" : "024e2bc4792f93eac00bce9bf4f4adb7"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 1"
+        },
+        "Transform" : {
+          "position" : [10.263544, 4.8869095, -40.507053],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 90,
+      "parent" : 3,
+      "uid" : "8bd77ea6e935664eec5e17a3e6d0dfa4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 1"
+        },
+        "Transform" : {
+          "position" : [10.263544, 0.4, -40.507053],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 91,
+      "parent" : 3,
+      "uid" : "a7e75bbdd0d9e1fdd4c759b09a0d402c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 2"
+        },
+        "Transform" : {
+          "position" : [-30.056072, 4.4006996, -43.55205],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 92,
+      "parent" : 3,
+      "uid" : "9948296b41e1eb9262c1e1982b5aceb0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 2",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 2"
+        },
+        "Transform" : {
+          "position" : [-30.056072, 0.4, -43.55205],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 93,
+      "parent" : 3,
+      "uid" : "5ee39842dc7555649a4aa6aa6adba22b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 3"
+        },
+        "Transform" : {
+          "position" : [-31.450294, 5.49083, -43.03552],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 94,
+      "parent" : 3,
+      "uid" : "92ffe342ca330ef04b53e6223e9f2fb2"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 3",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 3"
+        },
+        "Transform" : {
+          "position" : [-31.450294, 0.4, -43.03552],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 95,
+      "parent" : 3,
+      "uid" : "3924693e3309ec356561fba13a807e4e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 4"
+        },
+        "Transform" : {
+          "position" : [-29.24983, 6.242207, -40.63499],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 96,
+      "parent" : 3,
+      "uid" : "b238eb2df4997b5f52793c3c964e7752"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 4",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 4"
+        },
+        "Transform" : {
+          "position" : [-29.24983, 0.4, -40.63499],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 97,
+      "parent" : 3,
+      "uid" : "2d41c0a1e3230e602117f48cb607594f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 5",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 5",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 5"
+        },
+        "Transform" : {
+          "position" : [-5.132695, 5.4421687, -45.787964],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 98,
+      "parent" : 3,
+      "uid" : "2271af18b3253ffe3163d9ac2eb7a99d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 5",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 5",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 5"
+        },
+        "Transform" : {
+          "position" : [-5.132695, 0.4, -45.787964],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 99,
+      "parent" : 3,
+      "uid" : "829a0a3c18692abe0e646a597c86dcb1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 6",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 6",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 6"
+        },
+        "Transform" : {
+          "position" : [-25.581467, 6.9468107, -41.56267],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 100,
+      "parent" : 3,
+      "uid" : "7cbdd034f73fdbd97508d542bc4f1358"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 6",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 6",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 6"
+        },
+        "Transform" : {
+          "position" : [-25.581467, 0.4, -41.56267],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 101,
+      "parent" : 3,
+      "uid" : "7432d7f98d4b8e1436fe52f77bd844e5"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 7",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 7",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 7"
+        },
+        "Transform" : {
+          "position" : [8.665459, 5.851504, -46.63396],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 102,
+      "parent" : 3,
+      "uid" : "12cd238e885bc7efafd0647ad4768604"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 7",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 7",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 7"
+        },
+        "Transform" : {
+          "position" : [8.665459, 0.4, -46.63396],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 103,
+      "parent" : 3,
+      "uid" : "0326d90b7636348cfe59a59cdccd2c8f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 8",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 8",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 8"
+        },
+        "Transform" : {
+          "position" : [5.2430005, 5.4279075, -42.776764],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 104,
+      "parent" : 3,
+      "uid" : "f19fc672dfbb744e50ca521b6a750f88"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 8",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 8",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 8"
+        },
+        "Transform" : {
+          "position" : [5.2430005, 0.4, -42.776764],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 105,
+      "parent" : 3,
+      "uid" : "c32b0177fef860e11bcda61dcf580c93"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 9",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 9",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 9"
+        },
+        "Transform" : {
+          "position" : [32.385345, 4.884316, -40.32608],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 106,
+      "parent" : 3,
+      "uid" : "5ce1c781e3f9be3951cc82e8de9a8ca6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 9",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 9",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 9"
+        },
+        "Transform" : {
+          "position" : [32.385345, 0.4, -40.32608],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 107,
+      "parent" : 3,
+      "uid" : "def222875169d9324624bb4b9104c02d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 10",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 10",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 10"
+        },
+        "Transform" : {
+          "position" : [24.375854, 5.984772, -42.027264],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 108,
+      "parent" : 3,
+      "uid" : "c53e2cfb10edf26b272261eac34d65fa"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 10",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 10",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 10"
+        },
+        "Transform" : {
+          "position" : [24.375854, 0.4, -42.027264],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 109,
+      "parent" : 3,
+      "uid" : "f89f8a4a38bd84b6e57e3317423d3d34"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 11",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 11",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 11"
+        },
+        "Transform" : {
+          "position" : [-24.190655, 4.4811273, -40.824547],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 110,
+      "parent" : 3,
+      "uid" : "9fda592d3225933c99c3b2ff716d23e1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 11",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 11",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 11"
+        },
+        "Transform" : {
+          "position" : [-24.190655, 0.4, -40.824547],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 111,
+      "parent" : 3,
+      "uid" : "8bcd25511e6c58e52bf8a70c04039a53"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 12",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 12",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 12"
+        },
+        "Transform" : {
+          "position" : [-13.023236, 6.989975, -45.712883],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 112,
+      "parent" : 3,
+      "uid" : "f500b5b4c34c19d217a3ae9620bedd8e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 12",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 12",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 12"
+        },
+        "Transform" : {
+          "position" : [-13.023236, 0.4, -45.712883],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 113,
+      "parent" : 3,
+      "uid" : "4bea0ecc419692ec5d45bd2e5e68c37c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 13",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 13",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 13"
+        },
+        "Transform" : {
+          "position" : [-21.710606, 5.500099, -44.0712],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 114,
+      "parent" : 3,
+      "uid" : "4fbf2bb1ef42f176503d0076ecd02270"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 13",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 13",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 13"
+        },
+        "Transform" : {
+          "position" : [-21.710606, 0.4, -44.0712],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 115,
+      "parent" : 3,
+      "uid" : "4747f2ad4b0ecee45d99c91eab27006f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 14",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 14",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 14"
+        },
+        "Transform" : {
+          "position" : [9.4461155, 5.997777, -42.60678],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 116,
+      "parent" : 3,
+      "uid" : "5ef494c385a91aed536be756e6744bdc"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 14",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 14",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 14"
+        },
+        "Transform" : {
+          "position" : [9.4461155, 0.4, -42.60678],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 117,
+      "parent" : 3,
+      "uid" : "a632e536ed7422b05763b56d8276879b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 15",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 15",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 15"
+        },
+        "Transform" : {
+          "position" : [3.2466238, 5.069125, -40.43952],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 118,
+      "parent" : 3,
+      "uid" : "2eadec0da5872c0a9891bb994f661d47"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 15",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 15",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 15"
+        },
+        "Transform" : {
+          "position" : [3.2466238, 0.4, -40.43952],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 119,
+      "parent" : 3,
+      "uid" : "a60f2eb92d16e165e32e7881afe00940"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 16",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 16",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 16"
+        },
+        "Transform" : {
+          "position" : [-29.94712, 6.957886, -41.44171],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 120,
+      "parent" : 3,
+      "uid" : "f29d23283dc7dd40dff84fbd9b4f2cd4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 16",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 16",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 16"
+        },
+        "Transform" : {
+          "position" : [-29.94712, 0.4, -41.44171],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 121,
+      "parent" : 3,
+      "uid" : "31f210717492c2666ac6e61ddcc12a76"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 17",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 17",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 17"
+        },
+        "Transform" : {
+          "position" : [12.267199, 6.619619, -42.993145],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 122,
+      "parent" : 3,
+      "uid" : "17047e7d1f138108c7b552d314794387"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 17",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 17",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 17"
+        },
+        "Transform" : {
+          "position" : [12.267199, 0.4, -42.993145],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 123,
+      "parent" : 3,
+      "uid" : "33488fe024ec758292af1badeaa42491"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 18",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 18",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 18"
+        },
+        "Transform" : {
+          "position" : [-12.637993, 5.4666877, -44.098934],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 124,
+      "parent" : 3,
+      "uid" : "82394b899529367ecd75854471b0e2eb"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 18",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 18",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 18"
+        },
+        "Transform" : {
+          "position" : [-12.637993, 0.4, -44.098934],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 125,
+      "parent" : 3,
+      "uid" : "d3190b604593a630c43fb56d5c876e4d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 19",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 19",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 19"
+        },
+        "Transform" : {
+          "position" : [-3.1834624, 5.2382555, -42.09837],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 126,
+      "parent" : 3,
+      "uid" : "c10dafb91290fe2e97fee2bfb6f0f603"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 19",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 19",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 19"
+        },
+        "Transform" : {
+          "position" : [-3.1834624, 0.4, -42.09837],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 127,
+      "parent" : 3,
+      "uid" : "ba2da8a761c6bd8575a5aad6fa591eb5"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 20",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 20",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 20"
+        },
+        "Transform" : {
+          "position" : [20.017805, 7.269545, -44.89296],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 128,
+      "parent" : 3,
+      "uid" : "9a53ce23f185af6d802e356b80722e55"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 20",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 20",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 20"
+        },
+        "Transform" : {
+          "position" : [20.017805, 0.4, -44.89296],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 129,
+      "parent" : 3,
+      "uid" : "ff47b95931262242dd1f3b0fe22f2cc7"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 21",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 21",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 21"
+        },
+        "Transform" : {
+          "position" : [-17.401438, 7.3641143, -44.020966],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 130,
+      "parent" : 3,
+      "uid" : "3dfa4769931a5d272e88df1edb00a3f4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 21",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 21",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 21"
+        },
+        "Transform" : {
+          "position" : [-17.401438, 0.4, -44.020966],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 131,
+      "parent" : 3,
+      "uid" : "4032d447b08e39e1045670bf031b6caf"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 22",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 22",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 22"
+        },
+        "Transform" : {
+          "position" : [15.60228, 5.061387, -42.015564],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 132,
+      "parent" : 3,
+      "uid" : "1b12a34de0d7294f2e8639e4e5834eb6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 22",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 22",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 22"
+        },
+        "Transform" : {
+          "position" : [15.60228, 0.4, -42.015564],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 133,
+      "parent" : 3,
+      "uid" : "62d81cdc52f2d5027ac96b0ba684796a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 23",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 23",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 23"
+        },
+        "Transform" : {
+          "position" : [32.65189, 5.01312, -40.82646],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 134,
+      "parent" : 3,
+      "uid" : "2ada42aca2786632d7ed7d992afcbfcb"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 23",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 23",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 23"
+        },
+        "Transform" : {
+          "position" : [32.65189, 0.4, -40.82646],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 135,
+      "parent" : 3,
+      "uid" : "e355fe4ec750fec477890cf229450097"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 24",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 24",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 24"
+        },
+        "Transform" : {
+          "position" : [-5.567648, 6.9213066, -45.299988],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 136,
+      "parent" : 3,
+      "uid" : "2aa54a4d8b073db3aee4c8f90af03318"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 24",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 24",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 24"
+        },
+        "Transform" : {
+          "position" : [-5.567648, 0.4, -45.299988],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 137,
+      "parent" : 3,
+      "uid" : "6ad90e4d63f767ab2bb687f4b8918d08"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 25",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 25",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 25"
+        },
+        "Transform" : {
+          "position" : [-23.665052, 6.798931, -43.42274],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 138,
+      "parent" : 3,
+      "uid" : "c92617e9c178a84a22f7994802dbe227"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 25",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 25",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 25"
+        },
+        "Transform" : {
+          "position" : [-23.665052, 0.4, -43.42274],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 139,
+      "parent" : 3,
+      "uid" : "b151a73f3a14bc76ad4b40c007d4ca1b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 26",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 26",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 26"
+        },
+        "Transform" : {
+          "position" : [-31.333906, 7.1293316, -44.67751],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 140,
+      "parent" : 3,
+      "uid" : "5bd1ba9996b41e7f14ac7a3108673451"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 26",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 26",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 26"
+        },
+        "Transform" : {
+          "position" : [-31.333906, 0.4, -44.67751],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 141,
+      "parent" : 3,
+      "uid" : "d07b5bd77223d4ed6dd12ebbea1f4db1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 27",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 27",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 27"
+        },
+        "Transform" : {
+          "position" : [17.990818, 5.8340983, -44.01118],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 142,
+      "parent" : 3,
+      "uid" : "0860c23773683e09d2f93ac1be8758e4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 27",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 27",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 27"
+        },
+        "Transform" : {
+          "position" : [17.990818, 0.4, -44.01118],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 143,
+      "parent" : 3,
+      "uid" : "c864642a30947165b5829f99d08b2cdc"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 28",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 28",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 28"
+        },
+        "Transform" : {
+          "position" : [25.532492, 5.3975515, -42.19623],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 144,
+      "parent" : 3,
+      "uid" : "ea0b4b15653e81ad46c903c5f15b4ed4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 28",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 28",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 28"
+        },
+        "Transform" : {
+          "position" : [25.532492, 0.4, -42.19623],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 145,
+      "parent" : 3,
+      "uid" : "f3d14de15a1c5b678d764631a5f94720"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 29",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 29",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 29"
+        },
+        "Transform" : {
+          "position" : [13.280085, 5.5875154, -44.160587],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 146,
+      "parent" : 3,
+      "uid" : "0feb7c7822c1e828c9dadb56ac4f778c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 29",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 29",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 29"
+        },
+        "Transform" : {
+          "position" : [13.280085, 0.4, -44.160587],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 147,
+      "parent" : 3,
+      "uid" : "4ecb40ff8351ef9fb839a1a93f5dc52b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 30",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 30",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 30"
+        },
+        "Transform" : {
+          "position" : [5.4328737, 6.574396, -43.193436],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 148,
+      "parent" : 3,
+      "uid" : "0a17176329b1fd75de8e821d63b90fce"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 30",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 30",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 30"
+        },
+        "Transform" : {
+          "position" : [5.4328737, 0.4, -43.193436],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 149,
+      "parent" : 3,
+      "uid" : "d1d04a96e8ee56a91bba7c61d82584e0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 31",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 31",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 31"
+        },
+        "Transform" : {
+          "position" : [23.11781, 4.853452, -46.612766],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 150,
+      "parent" : 3,
+      "uid" : "b5be268baab974ccd61f3e551944c9ef"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 31",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 31",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 31"
+        },
+        "Transform" : {
+          "position" : [23.11781, 0.4, -46.612766],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 151,
+      "parent" : 3,
+      "uid" : "5bfed667ef3b9abc3f5c24fdc9af3ab3"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 32",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 32",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 32"
+        },
+        "Transform" : {
+          "position" : [-26.740984, 4.838523, -9.433911],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 152,
+      "parent" : 3,
+      "uid" : "8f78f1c026f6bb999292ce041261e80d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 32",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 32",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 32"
+        },
+        "Transform" : {
+          "position" : [-26.740984, 0.4, -9.433911],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 153,
+      "parent" : 3,
+      "uid" : "d440db70fe751672efcab4996373d6b0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 33",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 33",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 33"
+        },
+        "Transform" : {
+          "position" : [-22.606695, 6.3718047, -7.940319],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 154,
+      "parent" : 3,
+      "uid" : "912938a6a7f10150ecf66b41466edc84"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 33",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 33",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 33"
+        },
+        "Transform" : {
+          "position" : [-22.606695, 0.4, -7.940319],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 155,
+      "parent" : 3,
+      "uid" : "f5d4933eb6817b5958a7fa88eed2808a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 34",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 34",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 34"
+        },
+        "Transform" : {
+          "position" : [-28.471289, 4.7929516, 3.7238376],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 156,
+      "parent" : 3,
+      "uid" : "42d0fc035af6e00d63320a2f9bf76fbc"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 34",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 34",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 34"
+        },
+        "Transform" : {
+          "position" : [-28.471289, 0.4, 3.7238376],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 157,
+      "parent" : 3,
+      "uid" : "e09bedea87c6388caebe1ffb7c0d61bb"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 35",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 35",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 35"
+        },
+        "Transform" : {
+          "position" : [-30.219248, 6.349024, -24.616179],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 158,
+      "parent" : 3,
+      "uid" : "a5076324f8f7b7fc935053baf46ce63b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 35",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 35",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 35"
+        },
+        "Transform" : {
+          "position" : [-30.219248, 0.4, -24.616179],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 159,
+      "parent" : 3,
+      "uid" : "06fe7659a1fc38186b276a4d42e9d2cb"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 36",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 36",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 36"
+        },
+        "Transform" : {
+          "position" : [-25.857914, 5.7014284, -9.253891],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 160,
+      "parent" : 3,
+      "uid" : "6aa60d269a04cff0783ffc8da95a30e5"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 36",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 36",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 36"
+        },
+        "Transform" : {
+          "position" : [-25.857914, 0.4, -9.253891],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 161,
+      "parent" : 3,
+      "uid" : "476b3d1624c90a3d07f0a7792b5e1b69"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 37",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 37",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 37"
+        },
+        "Transform" : {
+          "position" : [-22.22563, 5.033127, -17.532188],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 162,
+      "parent" : 3,
+      "uid" : "bec3fdb070e9acbc54c9e41ac97837b6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 37",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 37",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 37"
+        },
+        "Transform" : {
+          "position" : [-22.22563, 0.4, -17.532188],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 163,
+      "parent" : 3,
+      "uid" : "a6c317c937f23e9747ce7bc94ee0efb3"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 38",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 38",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 38"
+        },
+        "Transform" : {
+          "position" : [-23.680483, 5.1216183, -31.316168],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 164,
+      "parent" : 3,
+      "uid" : "94ba9a1c93b767cd517c8834641e634d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 38",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 38",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 38"
+        },
+        "Transform" : {
+          "position" : [-23.680483, 0.4, -31.316168],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 165,
+      "parent" : 3,
+      "uid" : "f0bad4137d36b2808e93db8105669381"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 39",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 39",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 39"
+        },
+        "Transform" : {
+          "position" : [-22.589544, 5.6570377, -5.2706804],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 166,
+      "parent" : 3,
+      "uid" : "9098f5c575ae35b3ca9c0a88b3b4b898"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 39",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 39",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 39"
+        },
+        "Transform" : {
+          "position" : [-22.589544, 0.4, -5.2706804],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 167,
+      "parent" : 3,
+      "uid" : "d3c570bc0740e0e1c4663d8c3701a02d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 40",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 40",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 40"
+        },
+        "Transform" : {
+          "position" : [-23.293402, 5.461352, -26.095407],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 168,
+      "parent" : 3,
+      "uid" : "abaa6836f2b8535dd77b9a947a9b15ef"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 40",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 40",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 40"
+        },
+        "Transform" : {
+          "position" : [-23.293402, 0.4, -26.095407],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 169,
+      "parent" : 3,
+      "uid" : "6c06fb5d131096a113f77164f5f7d11d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 41",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 41",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 41"
+        },
+        "Transform" : {
+          "position" : [-25.909496, 7.1128902, -1.143121],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 170,
+      "parent" : 3,
+      "uid" : "2550d8ffd5322c2d70a395bfdb0d87c4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 41",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 41",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 41"
+        },
+        "Transform" : {
+          "position" : [-25.909496, 0.4, -1.143121],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 171,
+      "parent" : 3,
+      "uid" : "411dd3874461de7490f80177900a6dbf"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 42",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 42",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 42"
+        },
+        "Transform" : {
+          "position" : [-22.805813, 5.904947, -18.032503],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 172,
+      "parent" : 3,
+      "uid" : "7d5e4d7604fd3849baeaad7ecab7874e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 42",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 42",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 42"
+        },
+        "Transform" : {
+          "position" : [-22.805813, 0.4, -18.032503],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 173,
+      "parent" : 3,
+      "uid" : "bbc503bd588c659e5433b1a50f774554"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 43",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 43",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 43"
+        },
+        "Transform" : {
+          "position" : [-27.4944, 4.456115, -0.6646469],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 174,
+      "parent" : 3,
+      "uid" : "af7d7a0ad7474e2fa4a2d52443f77daf"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 43",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 43",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 43"
+        },
+        "Transform" : {
+          "position" : [-27.4944, 0.4, -0.6646469],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 175,
+      "parent" : 3,
+      "uid" : "d75c44cd87ee9777353183acd413dfed"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 44",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 44",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 44"
+        },
+        "Transform" : {
+          "position" : [-30.192799, 4.4117975, -1.4406213],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 176,
+      "parent" : 3,
+      "uid" : "115d54ae80de594d1e976c35f3eaba45"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 44",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 44",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 44"
+        },
+        "Transform" : {
+          "position" : [-30.192799, 0.4, -1.4406213],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 177,
+      "parent" : 3,
+      "uid" : "f26333601a78d31ac574c2b864539b87"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 45",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 45",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 45"
+        },
+        "Transform" : {
+          "position" : [-24.78421, 5.820479, -19.38814],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 178,
+      "parent" : 3,
+      "uid" : "a4de134ec3bb331d6e1346f0ca3cae7f"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 45",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 45",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 45"
+        },
+        "Transform" : {
+          "position" : [-24.78421, 0.4, -19.38814],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 179,
+      "parent" : 3,
+      "uid" : "67a2dfad97b5de7b95001135eba4cf67"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 46",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 46",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 46"
+        },
+        "Transform" : {
+          "position" : [25.587711, 5.3779464, -0.6322869],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 180,
+      "parent" : 3,
+      "uid" : "1a4d7ac946c5d1951e4f40f33debfaed"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 46",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 46",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 46"
+        },
+        "Transform" : {
+          "position" : [25.587711, 0.4, -0.6322869],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 181,
+      "parent" : 3,
+      "uid" : "49d715b8ad1118703a9f02043c05ad9d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 47",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 47",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 47"
+        },
+        "Transform" : {
+          "position" : [31.577312, 6.7528176, -29.963163],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 182,
+      "parent" : 3,
+      "uid" : "7d5e3ce8a0aa0be0f7a74f68851e0f53"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 47",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 47",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 47"
+        },
+        "Transform" : {
+          "position" : [31.577312, 0.4, -29.963163],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 183,
+      "parent" : 3,
+      "uid" : "ab31369896be15975b56b24f493c7a4d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 48",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 48",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 48"
+        },
+        "Transform" : {
+          "position" : [23.762177, 5.145483, -26.721725],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 184,
+      "parent" : 3,
+      "uid" : "df01d302a2a40600b305344aad918b82"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 48",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 48",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 48"
+        },
+        "Transform" : {
+          "position" : [23.762177, 0.4, -26.721725],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 185,
+      "parent" : 3,
+      "uid" : "a2423859017e9e3f749298a5b94fe14b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 49",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 49",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 49"
+        },
+        "Transform" : {
+          "position" : [24.33336, 5.923142, -16.60149],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 186,
+      "parent" : 3,
+      "uid" : "d91f70af07aee85dd63f008ba9adf244"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 49",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 49",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 49"
+        },
+        "Transform" : {
+          "position" : [24.33336, 0.4, -16.60149],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 187,
+      "parent" : 3,
+      "uid" : "6f52b12c9d0cdce652fd570648e9bfe9"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 50",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 50",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 50"
+        },
+        "Transform" : {
+          "position" : [27.891235, 7.137464, -25.490135],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 188,
+      "parent" : 3,
+      "uid" : "3ac0a87a7ba6729292e858b5f1f3ee74"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 50",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 50",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 50"
+        },
+        "Transform" : {
+          "position" : [27.891235, 0.4, -25.490135],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 189,
+      "parent" : 3,
+      "uid" : "a0c45af905e5bf1b403f47214030790d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 51",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 51",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 51"
+        },
+        "Transform" : {
+          "position" : [22.040936, 5.9166594, -19.24214],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 190,
+      "parent" : 3,
+      "uid" : "e67671127ea99b00342448bd85141eaf"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 51",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 51",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 51"
+        },
+        "Transform" : {
+          "position" : [22.040936, 0.4, -19.24214],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 191,
+      "parent" : 3,
+      "uid" : "ec96fc2be7f0cc3c66759b573dbf5682"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 52",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 52",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 52"
+        },
+        "Transform" : {
+          "position" : [25.692535, 5.757037, -13.346351],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 192,
+      "parent" : 3,
+      "uid" : "c9d58719b93681ea3b93daa82d46190a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 52",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 52",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 52"
+        },
+        "Transform" : {
+          "position" : [25.692535, 0.4, -13.346351],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 193,
+      "parent" : 3,
+      "uid" : "c4d4e5a55b677865d3c62867416ba5ad"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 53",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 53",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 53"
+        },
+        "Transform" : {
+          "position" : [31.53098, 7.2245035, -8.380254],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 194,
+      "parent" : 3,
+      "uid" : "f3e32767e4e6e938b02d096425243296"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 53",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 53",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 53"
+        },
+        "Transform" : {
+          "position" : [31.53098, 0.4, -8.380254],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 195,
+      "parent" : 3,
+      "uid" : "a3e2e852546612007669a4aed6a5d77c"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 54",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 54",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 54"
+        },
+        "Transform" : {
+          "position" : [27.154915, 7.226542, -11.29629],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 196,
+      "parent" : 3,
+      "uid" : "4678bf38d5a72c5c2bfc0b9e92896947"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 54",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 54",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 54"
+        },
+        "Transform" : {
+          "position" : [27.154915, 0.4, -11.29629],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 197,
+      "parent" : 3,
+      "uid" : "532047339a07c5388b11a942b0213508"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 55",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 55",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 55"
+        },
+        "Transform" : {
+          "position" : [28.762001, 7.229801, -33.840282],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 198,
+      "parent" : 3,
+      "uid" : "bbd08839a289cb32d991ebd5d1c64b4d"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 55",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 55",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 55"
+        },
+        "Transform" : {
+          "position" : [28.762001, 0.4, -33.840282],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 199,
+      "parent" : 3,
+      "uid" : "a1e42d651ea3ee7eec54e4c5e4281735"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 56",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 56",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 56"
+        },
+        "Transform" : {
+          "position" : [30.99533, 4.764866, -4.8012204],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 200,
+      "parent" : 3,
+      "uid" : "64b1852e156a9952c0cbcb049ab90884"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 56",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 56",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 56"
+        },
+        "Transform" : {
+          "position" : [30.99533, 0.4, -4.8012204],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 201,
+      "parent" : 3,
+      "uid" : "38eda51483ab04ff400d6a2a861b6234"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 57",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 57",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 57"
+        },
+        "Transform" : {
+          "position" : [30.745132, 5.1219163, -4.0850754],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 202,
+      "parent" : 3,
+      "uid" : "9d89617d2a7fc6e651a4192a257efd9e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 57",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 57",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 57"
+        },
+        "Transform" : {
+          "position" : [30.745132, 0.4, -4.0850754],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 203,
+      "parent" : 3,
+      "uid" : "0ae5e81a239153f36ff0f30a22d93bf1"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 58",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 58",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 58"
+        },
+        "Transform" : {
+          "position" : [25.92379, 6.751808, -20.040846],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 204,
+      "parent" : 3,
+      "uid" : "b14f9379376baefcdafeff6591dbee80"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 58",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 58",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 58"
+        },
+        "Transform" : {
+          "position" : [25.92379, 0.4, -20.040846],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 205,
+      "parent" : 3,
+      "uid" : "9027c752f064578520c1bfe7756c32cf"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Tree 59",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Tree 59",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Tree 59"
+        },
+        "Transform" : {
+          "position" : [23.035372, 6.54836, -10.628417],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 206,
+      "parent" : 3,
+      "uid" : "d10ff119b206a9f329bfb5a80f9082a6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Far Trunk 59",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Far Trunk 59",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Far Trunk 59"
+        },
+        "Transform" : {
+          "position" : [23.035372, 0.4, -10.628417],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 207,
+      "parent" : 3,
+      "uid" : "ac7626f71916500ba5b292db8b8da1e0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Base 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Base 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Base 0"
+        },
+        "Transform" : {
+          "position" : [-1, 0.04, 4.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 208,
+      "parent" : 3,
+      "uid" : "506fbb21d1320bf59c13b2529d2221e4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Glow 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Glow 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Glow 0"
+        },
+        "Transform" : {
+          "position" : [-1, 0.28, 4.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 209,
+      "parent" : 3,
+      "uid" : "00a9a1269bf30114ff141f98aa283b44"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Cap 0",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Cap 0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Cap 0"
+        },
+        "Transform" : {
+          "position" : [-1, 0.57, 4.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 210,
+      "parent" : 3,
+      "uid" : "92f7b54d0390aedadd9b397f766d56ee"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Base 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Base 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Base 1"
+        },
+        "Transform" : {
+          "position" : [1.9, 0.04, 1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 211,
+      "parent" : 3,
+      "uid" : "02fbe993d413664511f453973828ce0b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Glow 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Glow 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Glow 1"
+        },
+        "Transform" : {
+          "position" : [1.9, 0.28, 1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 212,
+      "parent" : 3,
+      "uid" : "7e46cddd8d01a73106e6f0422ba03619"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:b2ca7404a1d042549fc2e161fabc21df#material/Lantern Cap 1",
+          "mesh" : "asset:b2ca7404a1d042549fc2e161fabc21df#mesh/Lantern Cap 1",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Lantern Cap 1"
+        },
+        "Transform" : {
+          "position" : [1.9, 0.57, 1],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 213,
+      "parent" : 3,
+      "uid" : "21188b44860ae10f0719d5259faca813"
+    }
+  ],
+  "format" : "Acro.Scene",
+  "version" : 2
+}

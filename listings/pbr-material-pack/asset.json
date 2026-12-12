@@ -1,0 +1,30 @@
+{
+  "name": "PBR Material Pack",
+  "summary": "16 node-graph PBR materials: stone, brick, wood, metals, ground, snow, ice, lava, water and glass.",
+  "description": "Sixteen `.material` files made in the Material Builder. Each one is a node graph fed by procedural textures (`.proctex`), so there are no image files: the 20 textures, and the normal maps made from their height, are generated when the editor imports them. Colors are linear and metallic and roughness are set per material.\n\n## Materials\n\n- **RoughStone**: grey weathered rock with ridges and warm patches. Cliffs, boulders, ruins. Color, roughness and occlusion are triplanar.\n- **Cobblestone**: irregular stones with dark grout gaps and bevelled edges. Streets, courtyards, old walls.\n- **RedBrick**: running-bond red brick with light mortar, per-brick color variation and grime. Walls and chimneys.\n- **WeatheredPlanks**: grey, sun-bleached boards with staggered joints and raised grain. Docks, fences, shacks, floors.\n- **PolishedWood**: varnished warm-brown wood with fine grain and low roughness. Furniture, floors, counters.\n- **BrushedMetal**: satin steel (metallic 1) with faint streaks in color and roughness. Panels, appliances, machinery.\n- **RustedMetal**: dull steel with rough, bumpy orange-brown rust patches that are non-metallic. Wrecks, pipes, barrels.\n- **Gold**: satin gold (metallic 1, roughness 0.28 to 0.42). Coins, trims, treasure.\n- **Grass**: fine green turf with drier yellowish patches. Lawns and ground cover seen from a distance. Color is triplanar.\n- **Dirt**: brown soil with darker damp patches that are less rough. Paths and ground. Color is triplanar.\n- **Sand**: fine-grained beige sand with soft undulation. Beaches and deserts. Color is triplanar.\n- **Snow**: bright snow with soft lumps and bluish hollows. Snowfields and rooftops.\n- **Ice**: translucent blue ice with white frosted cracks, glossy with a fresnel rim (blend).\n- **Lava**: black crust plates over glowing cracks. The heat slowly drifts over time, so the cracks pulse (emissive, animated).\n- **Water**: deep teal water with two scrolling wave normal maps, near-mirror roughness and fresnel opacity (blend, animated).\n- **Glass**: clear, slightly green-tinted glass that becomes more reflective at grazing angles (blend).\n\n## Using it\n\nUnzip into your project's `Assets/` folder so you get `Assets/MaterialPack/Materials` and `Assets/MaterialPack/Textures`. Keep the `.meta` files: the materials find their textures' normal maps by asset ID.\n\n- Drag a material onto a mesh in the Scene view, or pick it in a MeshRenderer's `material` field in the inspector.\n- From an MCP client, run `materialGraph.assign {\"entity\": \"<id>\", \"path\": \"MaterialPack/Materials/RedBrick.material\"}`. Add `\"children\": true` for a placed model or prefab.\n- In a Mesh Builder file, set a part's `material` key to the path, e.g. `\"material\": \"MaterialPack/Materials/Gold.material\"`.\n\nDouble-click a `.material` to open it in the Material Builder tab, where you can see and edit the graph.\n\n## Tiling\n\nEvery material has a `uv` node named `tiling` that sets how many times the pattern repeats per UV unit. The defaults are tuned for Acro's 1 m sphere, whose UVs wrap twice as far around as from pole to pole (for example `[3, 1.5]` for bricks). On your own meshes, change `tiling` in the Material Builder or with `materialGraph.edit {\"params\": {\"tiling\": {\"scale\": [4, 4]}}}`.\n\nRoughStone, Grass, Dirt and Sand project their color in world space (triplanar nodes with a `scale` setting), so their color stays the same size on any mesh scale with no UV seams. Their normal detail still follows the mesh UVs. All the other materials are UV-mapped. Lava and Water use the time input, so they move in play mode and with the Material Builder's Animate switch on.\n\n## Notes\n\n- Each graph uses five textures or fewer (Acro's limit). Lava, PolishedWood, RedBrick, RustedMetal, Sand and WeatheredPlanks use four or five, so they don't receive planar reflections.\n- There is no anisotropic shading node, so BrushedMetal reads as satin steel with streaks rather than showing a stretched highlight.\n- On a UV sphere the patterns pinch at the poles, as any UV-mapped material does.\n\nThe previews were rendered in Acro with a sun light and the `earth` sky preset.",
+  "category": "materials",
+  "tags": [
+    "pbr",
+    "materials",
+    "procedural",
+    "node-graph",
+    "triplanar",
+    "terrain"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg",
+    "preview-5.jpg"
+  ]
+}

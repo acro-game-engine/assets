@@ -1,0 +1,112 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "g",
+        "scale" : 0.5,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Sand_Grain.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "a",
+        "type" : "color",
+        "value" : [0.46, 0.34, 0.19, 1]
+      },
+      {
+        "id" : "b",
+        "type" : "color",
+        "value" : [0.56, 0.43, 0.26, 1]
+      },
+      {
+        "a" : "a",
+        "b" : "b",
+        "c" : "g.x",
+        "id" : "base",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "tiling",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "r",
+        "texture" : "MaterialPack/Textures/Snow.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "rn",
+        "normalMap" : true,
+        "texture" : "asset:3304ff262284320bce0dcac83c2ca068#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "gt",
+        "scale" : [6, 3],
+        "type" : "uv"
+      },
+      {
+        "id" : "gn",
+        "normalMap" : true,
+        "texture" : "asset:0bc215bce9cc0b25bde56bb3d03bda66#normal",
+        "type" : "texture",
+        "uv" : "gt"
+      },
+      {
+        "a" : "rn.xyz",
+        "b" : "gn.xyz",
+        "c" : 0,
+        "id" : "nm",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "shade",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1.05,
+        "outMin" : 0.9,
+        "type" : "remap",
+        "value" : "r.x"
+      },
+      {
+        "a" : "base",
+        "b" : "shade",
+        "c" : 0,
+        "id" : "col",
+        "op" : "multiply",
+        "type" : "math"
+      }
+    ],
+    "output" : {
+      "baseColor" : "col.rgb",
+      "normal" : "nm.xyz",
+      "roughness" : 0.95
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

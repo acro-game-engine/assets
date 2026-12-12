@@ -1,0 +1,173 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "mask",
+        "texture" : "MaterialPack/Textures/Rust_Mask.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "ft",
+        "scale" : [6, 3],
+        "type" : "uv"
+      },
+      {
+        "id" : "fine",
+        "texture" : "MaterialPack/Textures/Grime.proctex",
+        "type" : "texture",
+        "uv" : "ft"
+      },
+      {
+        "id" : "jit",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.12,
+        "outMin" : -0.12,
+        "type" : "remap",
+        "value" : "fine.x"
+      },
+      {
+        "a" : "mask.x",
+        "b" : "jit",
+        "c" : 0,
+        "id" : "mj",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "a" : 0.14,
+        "b" : 0.28,
+        "c" : "mj",
+        "id" : "rust",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "id" : "rustDark",
+        "type" : "color",
+        "value" : [0.045, 0.018, 0.008, 1]
+      },
+      {
+        "id" : "rustLight",
+        "type" : "color",
+        "value" : [0.17, 0.06, 0.02, 1]
+      },
+      {
+        "a" : "rustDark",
+        "b" : "rustLight",
+        "c" : "fine.x",
+        "id" : "rustCol",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "steel",
+        "type" : "color",
+        "value" : [0.24, 0.24, 0.25, 1]
+      },
+      {
+        "a" : "steel",
+        "b" : "rustCol",
+        "factor" : "rust",
+        "id" : "base",
+        "mode" : "mix",
+        "type" : "blend"
+      },
+      {
+        "a" : "rust",
+        "b" : 0,
+        "c" : 0,
+        "id" : "metal",
+        "op" : "oneMinus",
+        "type" : "math"
+      },
+      {
+        "id" : "steelR",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.85,
+        "outMin" : 0.68,
+        "type" : "remap",
+        "value" : "fine.x"
+      },
+      {
+        "a" : "steelR",
+        "b" : 0.92,
+        "c" : "rust",
+        "id" : "rough",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:b4ff14d330047a0758316ad36fdab462#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "fn",
+        "normalMap" : true,
+        "texture" : "asset:d13fd16264077cc6b5abbbdc1e5c1e95#normal",
+        "type" : "texture",
+        "uv" : "ft"
+      },
+      {
+        "a" : "nm.xyz",
+        "b" : "fn.xyz",
+        "c" : 0,
+        "id" : "nsum0",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "nk",
+        "type" : "combine",
+        "x" : "rust",
+        "y" : "rust",
+        "z" : 1
+      },
+      {
+        "a" : "nsum0",
+        "b" : "nk.xyz",
+        "c" : 0,
+        "id" : "nsum",
+        "op" : "multiply",
+        "type" : "math"
+      }
+    ],
+    "output" : {
+      "baseColor" : "base.rgb",
+      "metallic" : "metal",
+      "normal" : "nsum.xyz",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

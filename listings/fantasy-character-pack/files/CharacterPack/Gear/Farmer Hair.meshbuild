@@ -1,0 +1,25 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.75, 0.55, 0.3],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Hair",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.15, -0.03],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 8,
+      "shape" : "sphere",
+      "size" : [0.25, 0.14, 0.27],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Fantasy Character Pack",
+  "summary": "8 rigged, animated low-poly fantasy characters (heroes, townsfolk and enemies) with weapons, hats and gear, made in the Character Builder.",
+  "description": "Eight rigged, animated fantasy characters made with Acro's Character Builder: four heroes and townsfolk, a merchant and three enemies. They use the builder's faceted **toy** body style (8 segments) with plain colors, so they sit well next to the Low-poly Prop Kit. Each one wears its own clothes, hats and weapons, built as Mesh Builder models attached to bones. They move with the body in every clip.\n\n## Characters\n\nHeights are approximate, in meters.\n\n- **Adventurer** (1.8): teal tunic with a belt and pouch, brown hair, short sword (right hand), backpack with a bedroll, leather bracer\n- **Mage** (1.83): purple robe with a gold sash and collar, pointed hat with a star, white beard, staff with a glowing crystal\n- **Knight** (1.85): steel helmet with a red crest and plume, breastplate with a red tabard, pauldrons, mail skirt with tassets, red kite shield (left forearm), spear\n- **Farmer** (1.74): straw hat, cream shirt, blue overalls bib, pitchfork\n- **Merchant** (1.73): wide build, burgundy coat with gold trim, green feathered cap, mustache, coin pouch, a trade pack of goods with a small glowing lantern\n- **Goblin** (1.1): short, big head, pointed ears and nose, yellow eyes, loincloth, cleaver\n- **Skeleton Warrior** (1.77): bone-white body, skull with red eyes, ribcage, horned rusty helm, rusty sword, wooden buckler\n- **Orc Brute** (2.0): broad build, tusks and heavy brow, topknot, spiked shoulder pad, studded bracers, belt with a skull charm, spiked club\n\n## Clips\n\nEvery character has the six stock clips the Character Builder makes for the humanoid template: `idle` (2.4 s, loops), `walk` (1 s, loops), `run` (0.64 s, loops), `jump` (1 s), `attack` (0.7 s, a right-hand swing) and `die` (1.2 s, ends lying on the ground). The builder has no separate hit or hurt clip, so the pack has none. Clips fire events: `footstep` (walk, run), `takeoff` and `land` (jump), `hit` (attack) and `down` (die).\n\n## Using them in Acro\n\nUnzip into your project's `Assets/` folder so you get `Assets/CharacterPack/`. The eight `.character` files are at the top. Their attachments (39 `.meshbuild` models) are in `CharacterPack/Gear/`, and the characters find them by that path, so keep the folders as they are.\n\n- **Place one:** drag a `.character` file from the asset browser into the Scene view. It comes in as a prefab with an `Animator` on the root and the bones as child entities, with the attachments under their bones. It plays `idle` in play mode. Turn on **View > Animate in Scene View** to see it move while editing.\n- **Animate it:** the Animator has a state per clip plus `locomotion`, which blends idle, walk and run on the float parameter `speed` (meters per second). The triggers `attack`, `jump` and `die` play those clips from any state, and attack and jump return to locomotion. From a script: `animator.setFloat(\"speed\", velocity.length)` and `animator.setTrigger(\"attack\")`.\n- **Edit one:** double-click a `.character` file, or use **Open in Character Builder** in the inspector, to open the **Character Builder** tab. There you can preview each clip and change the proportions, the region colors (skin, body, legs, accent, eyes) and the attachments: their bone, placement, scale and per-part colors. The gear models open in the Mesh Builder tab, and every character using a model updates when you edit it.\n- **Reuse the gear:** any attachment fits other humanoid characters. Weapons have the grip at the model's origin, and hats and hair are placed for the head bone.\n\nThe `.meta` files keep each asset's ID, so scenes that use the characters still find them after you reinstall or update the pack.\n\nThe preview renders put the characters among props from the Low-poly Prop Kit listing (not included here). The action shot is frame 14 of the Adventurer's `attack` clip, taken in play mode.\n\n\n## Limitations\n\n- The bodies use the Character Builder's segmented **toy** style, so the characters read as stylized, mannequin-like figures rather than finished hero models. They suit prototypes and low-poly games.\n- Each has the builder's six stock clips (idle, walk, run, jump, attack, die). There is no hit/hurt clip.\n- Clothing is rigid on the hips bone, so legs poke through the robe and coat hems a little when walking and running.",
+  "category": "3d-models",
+  "tags": [
+    "characters",
+    "fantasy",
+    "low-poly",
+    "animated",
+    "character-builder",
+    "rpg"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg",
+    "preview-5.jpg"
+  ]
+}

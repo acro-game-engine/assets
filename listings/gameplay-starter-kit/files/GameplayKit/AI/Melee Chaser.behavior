@@ -1,0 +1,76 @@
+{
+  "blackboard" : {
+    "health" : 100
+  },
+  "nodes" : [
+    {
+      "children" : [
+        "attackInReach",
+        "chaseTarget",
+        "idle"
+      ],
+      "id" : "chaser",
+      "name" : "Melee chaser",
+      "type" : "selector"
+    },
+    {
+      "children" : [
+        "inReach",
+        "swing"
+      ],
+      "id" : "attackInReach",
+      "memory" : false,
+      "name" : "Attack in reach",
+      "type" : "sequence"
+    },
+    {
+      "id" : "inReach",
+      "name" : "Target within 1.8 m",
+      "range" : 1.8,
+      "type" : "withinRange"
+    },
+    {
+      "cooldown" : 0.9,
+      "damage" : 8,
+      "id" : "swing",
+      "name" : "Claw swipe",
+      "range" : 2,
+      "type" : "attack"
+    },
+    {
+      "children" : [
+        "inAggro",
+        "runAtTarget"
+      ],
+      "id" : "chaseTarget",
+      "memory" : false,
+      "name" : "Hunt target",
+      "type" : "sequence"
+    },
+    {
+      "id" : "inAggro",
+      "name" : "Target within 25 m",
+      "range" : 25,
+      "type" : "withinRange"
+    },
+    {
+      "giveUpDistance" : 30,
+      "id" : "runAtTarget",
+      "name" : "Run at target",
+      "speed" : 4.8,
+      "stopDistance" : 1.4,
+      "type" : "chase"
+    },
+    {
+      "id" : "idle",
+      "name" : "Idle",
+      "randomness" : 0.5,
+      "seconds" : 1,
+      "type" : "wait"
+    }
+  ],
+  "root" : "chaser",
+  "speed" : 4,
+  "tickRate" : 0,
+  "turnSpeed" : 10
+}

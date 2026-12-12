@@ -1,0 +1,626 @@
+{
+  "colors" : {
+    "accent" : "#E8B04A",
+    "accentText" : "#1A1206",
+    "barBackground" : "#0B0F15CC",
+    "control" : "#26303DEE",
+    "controlHover" : "#34414FEE",
+    "health" : "#C9473D",
+    "hudText" : "#F3F0E8",
+    "panel" : "#121820E8",
+    "panelBorder" : "#3C4A5C",
+    "secondaryText" : "#9AA6B5",
+    "text" : "#EEF1F5"
+  },
+  "safeArea" : 16,
+  "scaleMode" : "fit",
+  "show" : {
+    "duration" : 0.3,
+    "kind" : "fade"
+  },
+  "size" : [1280, 720],
+  "theme" : "game",
+  "values" : {
+    "actionBar1" : [
+      {
+        "ability" : "Frost Bolt",
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "name" : "Frost Bolt",
+        "usable" : true
+      },
+      {
+        "ability" : "Fire Blast",
+        "cooldown" : 5.2,
+        "cooldownDuration" : 8,
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "name" : "Fire Blast",
+        "usable" : true
+      },
+      {
+        "ability" : "Frost Nova",
+        "cooldown" : 17,
+        "cooldownDuration" : 25,
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "name" : "Frost Nova",
+        "usable" : true
+      },
+      {
+        "ability" : "Counterspell",
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "name" : "Counterspell",
+        "usable" : true
+      },
+      {
+        "ability" : "Blink",
+        "charges" : 1,
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "maxCharges" : 2,
+        "name" : "Blink",
+        "usable" : true
+      },
+      {
+        "ability" : "Arcane Missiles",
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : false,
+        "name" : "Arcane Missiles",
+        "usable" : true
+      },
+      {
+        "ability" : "Ice Block",
+        "enoughResource" : false,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "name" : "Ice Block",
+        "usable" : true
+      },
+      {
+        "count" : 4,
+        "enoughResource" : true,
+        "gcd" : 0.6,
+        "gcdDuration" : 1.5,
+        "inRange" : true,
+        "item" : "healingPotion",
+        "name" : "Healing Potion",
+        "usable" : true
+      }
+    ],
+    "combatText" : [],
+    "minimap" : {
+      "markers" : [
+        {
+          "kind" : "questGiver",
+          "label" : "Captain Hale\nWolf Cull",
+          "state" : "active",
+          "x" : -24,
+          "z" : -30
+        },
+        {
+          "kind" : "questTurnIn",
+          "label" : "Captain Hale\nWolf Cull",
+          "state" : "active",
+          "x" : -24,
+          "z" : -30
+        },
+        {
+          "kind" : "vendor",
+          "label" : "Mira's General Store",
+          "x" : 14,
+          "z" : 26
+        },
+        {
+          "kind" : "questArea",
+          "label" : "Wolf Cull\nWolf den",
+          "radius" : 26,
+          "state" : "active",
+          "x" : 55,
+          "z" : 40
+        },
+        {
+          "kind" : "poi",
+          "label" : "Old Ruins",
+          "x" : -40,
+          "z" : 70
+        }
+      ],
+      "player" : {
+        "heading" : 0.6,
+        "x" : 0,
+        "z" : 0
+      },
+      "zoneName" : "Millbrook"
+    },
+    "nameplates" : [],
+    "player" : {
+      "auras" : [
+        {
+          "dispelType" : "",
+          "duration" : 1800,
+          "harmful" : false,
+          "key" : "Arcane Intellect",
+          "mine" : true,
+          "name" : "Arcane Intellect",
+          "remaining" : 1440,
+          "stacks" : 1,
+          "tooltip" : [
+            {
+              "color" : "#7FD4FF",
+              "text" : "Arcane Intellect"
+            },
+            "1440 seconds remaining"
+          ]
+        },
+        {
+          "dispelType" : "",
+          "duration" : 1800,
+          "harmful" : false,
+          "key" : "Frost Armor",
+          "mine" : true,
+          "name" : "Frost Armor",
+          "remaining" : 912,
+          "stacks" : 1,
+          "tooltip" : [
+            {
+              "color" : "#7FD4FF",
+              "text" : "Frost Armor"
+            },
+            "912 seconds remaining"
+          ]
+        },
+        {
+          "dispelType" : "",
+          "duration" : 15,
+          "harmful" : false,
+          "key" : "Renew",
+          "mine" : true,
+          "name" : "Renew",
+          "remaining" : 9,
+          "stacks" : 1,
+          "tooltip" : [
+            {
+              "color" : "#7FD4FF",
+              "text" : "Renew"
+            },
+            "9 seconds remaining"
+          ]
+        },
+        {
+          "dispelType" : "magic",
+          "duration" : 8,
+          "harmful" : true,
+          "key" : "Chilled",
+          "mine" : true,
+          "name" : "Chilled",
+          "remaining" : 3,
+          "stacks" : 1,
+          "tooltip" : [
+            {
+              "color" : "#FF5A4A",
+              "text" : "Chilled"
+            },
+            "3 seconds remaining"
+          ]
+        }
+      ],
+      "dead" : false,
+      "exists" : true,
+      "health" : 412,
+      "healthMax" : 560,
+      "inCombat" : true,
+      "isPlayer" : true,
+      "level" : 7,
+      "name" : "Rowan",
+      "power" : 230,
+      "powerMax" : 300,
+      "powerType" : "mana",
+      "reaction" : "friendly",
+      "threat" : 0
+    },
+    "questTracker" : [
+      {
+        "text" : "Wolf Cull"
+      },
+      {
+        "text" : "  Wolf pelts: 2/6"
+      },
+      {
+        "text" : "Rumors of the Ruins"
+      },
+      {
+        "text" : "  Find the old chest north of town"
+      }
+    ],
+    "stamina" : 68,
+    "staminaMax" : 100,
+    "target" : {
+      "auras" : [
+        {
+          "dispelType" : "",
+          "duration" : 18,
+          "harmful" : true,
+          "key" : "Corruption",
+          "mine" : true,
+          "name" : "Corruption",
+          "remaining" : 14,
+          "stacks" : 1,
+          "tooltip" : [
+            {
+              "color" : "#FF5A4A",
+              "text" : "Corruption"
+            },
+            "14 seconds remaining"
+          ]
+        },
+        {
+          "dispelType" : "",
+          "duration" : 8,
+          "harmful" : true,
+          "key" : "Chilled",
+          "mine" : true,
+          "name" : "Chilled",
+          "remaining" : 5,
+          "stacks" : 2,
+          "tooltip" : [
+            {
+              "color" : "#FF5A4A",
+              "text" : "Chilled"
+            },
+            "5 seconds remaining"
+          ]
+        }
+      ],
+      "cast" : {
+        "duration" : 2,
+        "interruptible" : true,
+        "name" : "Ground Slam",
+        "progress" : 0.35,
+        "remaining" : 1.3,
+        "state" : "casting"
+      },
+      "dead" : false,
+      "exists" : true,
+      "health" : 3100,
+      "healthMax" : 5000,
+      "inCombat" : true,
+      "isPlayer" : false,
+      "level" : 13,
+      "name" : "Ogre Brute",
+      "power" : 0,
+      "powerMax" : 0,
+      "powerType" : "mana",
+      "reaction" : "hostile",
+      "threat" : 3
+    }
+  },
+  "widgets" : [
+    {
+      "anchor" : "fill",
+      "bind" : "nameplates",
+      "cellSize" : 120,
+      "id" : "nameplates",
+      "type" : "nameplates"
+    },
+    {
+      "anchor" : "fill",
+      "bind" : "combatText",
+      "id" : "combatText",
+      "type" : "combatText"
+    },
+    {
+      "align" : "stretch",
+      "anchor" : "bottomLeft",
+      "background" : "panel",
+      "borderColor" : "panelBorder",
+      "cornerRadius" : 10,
+      "id" : "vitals",
+      "padding" : 12,
+      "spacing" : 6,
+      "type" : "vstack",
+      "width" : 300
+    },
+    {
+      "fontSize" : 15,
+      "id" : "playerName",
+      "parent" : "vitals",
+      "shadow" : true,
+      "text" : "{player.name}   Lv {player.level}",
+      "type" : "label"
+    },
+    {
+      "align" : "center",
+      "id" : "healthRow",
+      "parent" : "vitals",
+      "type" : "hstack"
+    },
+    {
+      "color" : "secondaryText",
+      "fontSize" : 11,
+      "id" : "healthTag",
+      "parent" : "healthRow",
+      "text" : "HP",
+      "type" : "label",
+      "width" : 26
+    },
+    {
+      "bind" : "player.health",
+      "cornerRadius" : 4,
+      "grow" : 1,
+      "height" : 16,
+      "id" : "healthBar",
+      "kind" : "health",
+      "max" : 100,
+      "maxBind" : "player.healthMax",
+      "parent" : "healthRow",
+      "tween" : 0.25,
+      "type" : "bar"
+    },
+    {
+      "fontSize" : 11,
+      "id" : "healthText",
+      "parent" : "healthRow",
+      "text" : "{player.health}/{player.healthMax}",
+      "textAlign" : "right",
+      "type" : "label",
+      "width" : 64
+    },
+    {
+      "align" : "center",
+      "id" : "manaRow",
+      "parent" : "vitals",
+      "type" : "hstack"
+    },
+    {
+      "color" : "secondaryText",
+      "fontSize" : 11,
+      "id" : "manaTag",
+      "parent" : "manaRow",
+      "text" : "MP",
+      "type" : "label",
+      "width" : 26
+    },
+    {
+      "bind" : "player.power",
+      "color" : "#3E7FE0",
+      "cornerRadius" : 4,
+      "grow" : 1,
+      "height" : 12,
+      "id" : "manaBar",
+      "max" : 100,
+      "maxBind" : "player.powerMax",
+      "parent" : "manaRow",
+      "tween" : 0.25,
+      "type" : "bar"
+    },
+    {
+      "fontSize" : 11,
+      "id" : "manaText",
+      "parent" : "manaRow",
+      "text" : "{player.power}/{player.powerMax}",
+      "textAlign" : "right",
+      "type" : "label",
+      "width" : 64
+    },
+    {
+      "align" : "center",
+      "id" : "staminaRow",
+      "parent" : "vitals",
+      "type" : "hstack"
+    },
+    {
+      "color" : "secondaryText",
+      "fontSize" : 11,
+      "id" : "staminaTag",
+      "parent" : "staminaRow",
+      "text" : "SP",
+      "type" : "label",
+      "width" : 26
+    },
+    {
+      "bind" : "stamina",
+      "color" : "#E2B347",
+      "cornerRadius" : 4,
+      "grow" : 1,
+      "height" : 8,
+      "id" : "staminaBar",
+      "max" : 100,
+      "maxBind" : "staminaMax",
+      "parent" : "staminaRow",
+      "tween" : 0.15,
+      "type" : "bar"
+    },
+    {
+      "fontSize" : 11,
+      "id" : "staminaText",
+      "parent" : "staminaRow",
+      "text" : "{stamina}",
+      "textAlign" : "right",
+      "type" : "label",
+      "width" : 64
+    },
+    {
+      "anchor" : "bottomLeft",
+      "bind" : "player.auras",
+      "cellSize" : 30,
+      "columns" : 8,
+      "filter" : "all",
+      "id" : "playerBuffs",
+      "offset" : [0, 128],
+      "slots" : 8,
+      "type" : "auraRow"
+    },
+    {
+      "anchor" : "bottom",
+      "bind" : "actionBar1",
+      "cellSize" : 44,
+      "event" : "action",
+      "id" : "hotbar",
+      "keybinds" : "1 2 3 4 5 6 7 8 9 0",
+      "slots" : 10,
+      "type" : "actionBar"
+    },
+    {
+      "anchor" : "bottom",
+      "bind" : "player.cast",
+      "height" : 22,
+      "id" : "playerCast",
+      "offset" : [0, 64],
+      "type" : "castBar",
+      "visibleWhen" : "player.cast",
+      "width" : 300
+    },
+    {
+      "anchor" : "top",
+      "bind" : "target",
+      "event" : "unit",
+      "id" : "targetFrame",
+      "type" : "unitFrame",
+      "variant" : "target",
+      "visibleWhen" : "target.exists",
+      "width" : 280
+    },
+    {
+      "anchor" : "top",
+      "bind" : "target.cast",
+      "height" : 20,
+      "id" : "targetCast",
+      "offset" : [0, 112],
+      "type" : "castBar",
+      "visibleWhen" : "target.cast",
+      "width" : 280
+    },
+    {
+      "anchor" : "top",
+      "bind" : "errorText",
+      "color" : "danger",
+      "id" : "errorText",
+      "offset" : [0, 150],
+      "shadow" : true,
+      "type" : "label",
+      "visibleWhen" : "errorText"
+    },
+    {
+      "anchor" : "topRight",
+      "bind" : "minimap",
+      "cellSize" : 14,
+      "cornerRadius" : 88,
+      "event" : "minimap",
+      "height" : 176,
+      "id" : "minimap",
+      "mapRadius" : 90,
+      "type" : "minimap",
+      "variant" : "north",
+      "width" : 176
+    },
+    {
+      "align" : "stretch",
+      "anchor" : "topRight",
+      "background" : "#0B0F1599",
+      "cornerRadius" : 8,
+      "id" : "questPanel",
+      "offset" : [0, 196],
+      "padding" : 10,
+      "spacing" : 4,
+      "type" : "vstack",
+      "width" : 230
+    },
+    {
+      "color" : "accent",
+      "fontSize" : 12,
+      "id" : "questHeader",
+      "parent" : "questPanel",
+      "text" : "QUESTS",
+      "type" : "label"
+    },
+    {
+      "bind" : "questTracker",
+      "cellSize" : 20,
+      "event" : "quest",
+      "height" : 96,
+      "id" : "questTracker",
+      "parent" : "questPanel",
+      "tableColumns" : [
+        {
+          "key" : "text"
+        }
+      ],
+      "type" : "list"
+    },
+    {
+      "anchor" : "bottomRight",
+      "id" : "menuButtons",
+      "spacing" : 4,
+      "type" : "hstack"
+    },
+    {
+      "event" : "toggleBags",
+      "fontSize" : 12,
+      "height" : 28,
+      "id" : "bagsButton",
+      "parent" : "menuButtons",
+      "text" : "Bags",
+      "type" : "button"
+    },
+    {
+      "event" : "toggleQuestLog",
+      "fontSize" : 12,
+      "height" : 28,
+      "id" : "questLogButton",
+      "parent" : "menuButtons",
+      "text" : "Quests",
+      "type" : "button"
+    },
+    {
+      "event" : "toggleMap",
+      "fontSize" : 12,
+      "height" : 28,
+      "id" : "mapButton",
+      "parent" : "menuButtons",
+      "text" : "Map",
+      "type" : "button"
+    },
+    {
+      "event" : "pause",
+      "fontSize" : 12,
+      "height" : 28,
+      "id" : "pauseButton",
+      "parent" : "menuButtons",
+      "primary" : true,
+      "text" : "Menu",
+      "type" : "button"
+    },
+    {
+      "anchor" : "top",
+      "bind" : "rolls",
+      "cellSize" : 40,
+      "event" : "roll",
+      "id" : "rolls",
+      "offset" : [0, 190],
+      "type" : "rollFrame"
+    },
+    {
+      "anchor" : "fill",
+      "bind" : "dialog",
+      "event" : "dialog",
+      "id" : "dialog",
+      "type" : "dialog",
+      "visibleWhen" : "dialog"
+    }
+  ]
+}

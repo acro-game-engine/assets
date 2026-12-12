@@ -1,0 +1,109 @@
+{
+  "blackboard" : {
+    "health" : 100
+  },
+  "nodes" : [
+    {
+      "children" : [
+        "backOff",
+        "shoot",
+        "closeGap",
+        "idle"
+      ],
+      "id" : "kiter",
+      "name" : "Ranged kiter",
+      "type" : "selector"
+    },
+    {
+      "children" : [
+        "tooClose",
+        "retreat"
+      ],
+      "id" : "backOff",
+      "memory" : false,
+      "name" : "Too close: back off",
+      "type" : "sequence"
+    },
+    {
+      "id" : "tooClose",
+      "name" : "Target within 6 m",
+      "range" : 6,
+      "type" : "withinRange"
+    },
+    {
+      "id" : "retreat",
+      "name" : "Back off to 10 m",
+      "safeDistance" : 10,
+      "speed" : 4,
+      "type" : "flee"
+    },
+    {
+      "children" : [
+        "inBowRange",
+        "hasShot",
+        "fire"
+      ],
+      "id" : "shoot",
+      "memory" : false,
+      "name" : "Shoot from range",
+      "type" : "sequence"
+    },
+    {
+      "id" : "inBowRange",
+      "name" : "Target within 16 m",
+      "range" : 16,
+      "type" : "withinRange"
+    },
+    {
+      "fov" : 200,
+      "id" : "hasShot",
+      "lineOfSight" : true,
+      "name" : "Clear line of fire",
+      "range" : 16,
+      "type" : "canSeeTarget"
+    },
+    {
+      "cooldown" : 1.6,
+      "damage" : 6,
+      "id" : "fire",
+      "name" : "Fire arrow",
+      "range" : 16,
+      "type" : "attack"
+    },
+    {
+      "children" : [
+        "inAggro",
+        "approach"
+      ],
+      "id" : "closeGap",
+      "memory" : false,
+      "name" : "Close to bow range",
+      "type" : "sequence"
+    },
+    {
+      "id" : "inAggro",
+      "name" : "Target within 30 m",
+      "range" : 30,
+      "type" : "withinRange"
+    },
+    {
+      "giveUpDistance" : 35,
+      "id" : "approach",
+      "name" : "Approach to 12 m",
+      "speed" : 3.5,
+      "stopDistance" : 12,
+      "type" : "chase"
+    },
+    {
+      "id" : "idle",
+      "name" : "Idle",
+      "randomness" : 0.5,
+      "seconds" : 1,
+      "type" : "wait"
+    }
+  ],
+  "root" : "kiter",
+  "speed" : 3.5,
+  "tickRate" : 0,
+  "turnSpeed" : 10
+}

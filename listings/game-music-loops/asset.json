@@ -1,0 +1,29 @@
+{
+  "name": "Game Music Loops",
+  "summary": "Five seamless music loops and a victory jingle as editable Music Builder songs, with WAV and MIDI exports.",
+  "description": "Six pieces of game music made in Acro's Music Builder: five loops for common game moments and a short victory jingle. Each is a `.music` song you can play and edit in Acro, and each also comes rendered as a WAV and exported as MIDI.\n\n## Tracks\n\n- **TitleTheme**: title or menu screen. Calm and inviting: grand piano arpeggios, string pad, cello and a flute melody, with a quieter clarinet passage. D major, 81 BPM, 4/4, 71.1 s, loops.\n- **Exploration**: overworld or field. Light and moving: acoustic guitar, upright bass, pizzicato strings, marimba, hand percussion and a clarinet melody. G major, 108 BPM, 4/4, 71.1 s, loops.\n- **Village**: town or shop. A warm waltz: accordion melody, nylon guitar, upright bass, glockenspiel, a soft waltz beat on an orchestral drum kit, and a solo violin in the evening section. F major, 112.5 BPM, 3/4, 76.8 s, loops.\n- **Battle**: regular fights. Driving and minor: a brass melody doubled by trumpet, string ostinato, electric bass, distorted guitar stabs, rock kit and epic percussion. E harmonic minor, 147 BPM, 4/4, 58.8 s, loops.\n- **BossBattle**: boss fights. Intense: brass and trumpet over a Neapolitan (bII) progression, church organ, choir, fast string arpeggios, a synth sub bass, epic percussion and a detuned saw lead doubling the last section. C harmonic minor, 175 BPM, 4/4, 54.9 s, loops.\n- **VictoryJingle**: a short fanfare for winning a fight or finishing a level. Trumpet, brass chords, strings, glockenspiel and timpani-style percussion. B-flat major, 144 BPM, 3 bars (5 s, 6.2 s with the ring-out in the WAV), does not loop.\n\nEach loop has three to five sections that change instrumentation and chords, and ends on a dominant chord that leads back to its start. The pieces are mixed to -16 LUFS (measured -15.8 to -16.1 on the WAVs) with peaks at or below -1 dBFS, so you can switch between them without changing the volume. Each loop's length is a whole number of the renderer's 256-frame blocks, so the `.music` files also loop without a click when Acro streams them.\n\n## What's in the zip\n\n- `MusicLoops/*.music`: the six songs (Music Builder files) with their `.meta` files.\n- `MusicLoops/Instruments/`: the sampled instruments the songs play (Ogg Vorbis, 13 MB), copied from Acro's built-in instruments. The songs find them at this path, so keep the folder where it is.\n- `MusicLoops/WAV/`: every song rendered to 16-bit, 44.1 kHz stereo WAV. A loop's WAV is exactly one pass of the loop, cut from the middle of a longer render, so the notes and reverb that ring past the end are already at its start: it loops with no gap or click in any player. The jingle's WAV includes its ring-out.\n- `MusicLoops/MIDI/`: Standard MIDI Files of every song (tempo, key, section markers, General MIDI instruments) for use in a DAW.\n\n## Using them in Acro\n\nUnzip into your project's `Assets/` folder. The `.meta` files keep the asset IDs.\n\n- **Play a loop**: give an entity an `AudioEmitter`, set its `clip` to a `.music` file (or a WAV), its `bus` to `music` and turn `loop` on. From code, `assets.play(id, on: audio)` streams a `.music` or long WAV on the music bus, looping by default. A `.music` file is synthesized as it streams, so it takes far less space than the WAV.\n- **Play the jingle once**: an `AudioEmitter` with `loop` off, or `assets.play(id, on: audio, loop: false)`.\n- **Edit**: double-click a `.music` file to open it in the **Music Builder** tab: change the key, tempo, chords, sections or instruments, rewrite the melody in the piano roll, or export new WAV or MIDI files. The WAVs and MIDI files in the pack don't update when you edit the songs; export them again. If you change a loop's tempo or length, pick values that keep it a whole number of 256-sample blocks (see above), or the loop point may click.\n\n## Credits\n\nThe songs are CC0. The instrument samples are Acro's built-in instruments, edited excerpts of CC0 libraries: the Versilian Community Sample Library and VS Chamber Orchestra 2 Community Edition (Versilian Studios), Virtuosity Drums (Versilian Studios and Karoryfer Samples), the Karoryfer Shinyguitar, Swagbass, x bigcat Cello and Hadzi-Fia vocal libraries, and FreePats (Spanish classical guitar, electric guitar, button accordion, world percussion). VSCO 2 CE's authors ask that its samples not be sold on their own.",
+  "category": "audio",
+  "tags": [
+    "music",
+    "loops",
+    "soundtrack",
+    "orchestral",
+    "midi",
+    "rpg"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg"
+  ]
+}

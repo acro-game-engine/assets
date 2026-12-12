@@ -1,0 +1,18 @@
+{
+  "angle" : 0,
+  "colorA" : [0.58, 0.52, 0.44],
+  "colorB" : [0.38, 0.33, 0.27],
+  "colorC" : [0.02, 0.03, 0.05],
+  "columns" : 8,
+  "fraction" : 0.5,
+  "generator" : "woodRings",
+  "height" : 1024,
+  "margin" : 0.2,
+  "normalStrength" : 2,
+  "octaves" : 4,
+  "rows" : 56,
+  "scale" : 4,
+  "seed" : 13,
+  "variation" : 0.8,
+  "width" : 1024
+}

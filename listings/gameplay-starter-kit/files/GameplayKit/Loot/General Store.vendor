@@ -1,0 +1,55 @@
+{
+  "greeting" : "Welcome! Potions, provisions and a few things for the road.",
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "items" : [
+    {
+      "count" : 5,
+      "item" : "healingPotion",
+      "price" : 25
+    },
+    {
+      "count" : 5,
+      "item" : "manaPotion",
+      "price" : 25
+    },
+    {
+      "count" : 5,
+      "item" : "staminaDraught",
+      "price" : 15
+    },
+    {
+      "count" : 5,
+      "item" : "rations",
+      "price" : 10
+    },
+    {
+      "item" : "torch",
+      "price" : 3
+    },
+    {
+      "count" : 50,
+      "item" : "arrows",
+      "price" : 10
+    },
+    {
+      "item" : "lockpick",
+      "price" : 12
+    },
+    {
+      "item" : "bedroll",
+      "price" : 20
+    },
+    {
+      "item" : "smallBag",
+      "price" : 40
+    },
+    {
+      "item" : "travelersPack",
+      "price" : 400,
+      "restock" : 600,
+      "stock" : 2
+    }
+  ],
+  "name" : "General Store",
+  "repairs" : true
+}

@@ -1,0 +1,119 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "d",
+        "scale" : 0.8,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Dirt.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "wet",
+        "scale" : 0.3,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Stone_Tint.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "dark",
+        "type" : "color",
+        "value" : [0.06, 0.04, 0.025, 1]
+      },
+      {
+        "id" : "light",
+        "type" : "color",
+        "value" : [0.17, 0.11, 0.065, 1]
+      },
+      {
+        "a" : "dark",
+        "b" : "light",
+        "c" : "d.x",
+        "id" : "base",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : 0.55,
+        "b" : 0.8,
+        "c" : "wet.x",
+        "id" : "wetAmt",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "id" : "wetShade",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.6,
+        "outMin" : 1,
+        "type" : "remap",
+        "value" : "wetAmt"
+      },
+      {
+        "a" : "base",
+        "b" : "wetShade",
+        "c" : 0,
+        "id" : "col",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : 0.95,
+        "b" : 0.7,
+        "c" : "wetAmt",
+        "id" : "rough",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "tiling",
+        "scale" : [4, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:70f815601255cb08c48c01881bc18a54#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "ao",
+        "inMax" : 0.5,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.6,
+        "type" : "remap",
+        "value" : "d.x"
+      }
+    ],
+    "output" : {
+      "baseColor" : "col.rgb",
+      "normal" : "nm.xyz",
+      "occlusion" : "ao",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

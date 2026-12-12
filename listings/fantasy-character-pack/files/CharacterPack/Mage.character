@@ -1,0 +1,74 @@
+{
+  "attachments" : [
+    {
+      "asset" : "CharacterPack/Gear/Wizard Hat.meshbuild",
+      "bone" : "head",
+      "name" : "Hat",
+      "position" : [0, 0.22, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1.1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Wizard Beard.meshbuild",
+      "bone" : "head",
+      "name" : "Beard",
+      "position" : [0, 0.06, 0.1],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Mage Robe.meshbuild",
+      "bone" : "hips",
+      "name" : "Robe",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Mage Collar.meshbuild",
+      "bone" : "chest",
+      "name" : "Collar",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Crystal Staff.meshbuild",
+      "bone" : "hand.R",
+      "name" : "Staff",
+      "position" : [0, -0.085, 0.02],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    }
+  ],
+  "clips" : [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+  ],
+  "colors" : {
+    "accent" : [0.85, 0.66, 0.3],
+    "body" : [0.32, 0.22, 0.56],
+    "eyes" : [0.2, 0.3, 0.6],
+    "legs" : [0.25, 0.18, 0.45],
+    "skin" : [0.92, 0.76, 0.66]
+  },
+  "defaultClip" : "idle",
+  "proportions" : {
+    "arms" : 1,
+    "head" : 1.1,
+    "height" : 1.02,
+    "legs" : 1,
+    "neck" : 1,
+    "tail" : 1,
+    "torso" : 1,
+    "width" : 0.9
+  },
+  "segments" : 8,
+  "smooth" : true,
+  "style" : "toy",
+  "template" : "humanoid"
+}

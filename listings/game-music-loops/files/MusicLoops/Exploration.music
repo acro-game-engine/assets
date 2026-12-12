@@ -1,0 +1,1240 @@
+{
+  "arrangement": [
+    "walk",
+    "hills",
+    "walk",
+    "vista"
+  ],
+  "genre": "pop",
+  "key": "G",
+  "master": {
+    "reverbMix": 0.2,
+    "reverbSize": 0.5,
+    "volume": 0.9
+  },
+  "mood": "happy",
+  "sampleRate": 44100,
+  "scale": "major",
+  "sections": [
+    {
+      "bars": 8,
+      "name": "walk",
+      "progression": "I V vi IV",
+      "tracks": {
+        "Clarinet": {
+          "notes": [
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 0,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.475,
+              "pitch": "B4",
+              "start": 0.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 1,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 2,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 3,
+              "velocity": 0.8
+            },
+            {
+              "length": 1.425,
+              "pitch": "A4",
+              "start": 4,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.475,
+              "pitch": "F#4",
+              "start": 5.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 6,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 7,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 8,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.475,
+              "pitch": "G4",
+              "start": 9,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "A4",
+              "start": 9.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 10,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 11,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 12,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 13,
+              "velocity": 0.8
+            },
+            {
+              "length": 1.9,
+              "pitch": "G4",
+              "start": 14,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 16,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.475,
+              "pitch": "B4",
+              "start": 16.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 17,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 18,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 19,
+              "velocity": 0.8
+            },
+            {
+              "length": 1.425,
+              "pitch": "F#5",
+              "start": 20,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.475,
+              "pitch": "E5",
+              "start": 21.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 22,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 23,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 24,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 25,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 26,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "B4",
+              "start": 26.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 27,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 28,
+              "velocity": 0.88
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 29,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "C5",
+              "start": 30,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.475,
+              "pitch": "B4",
+              "start": 30.5,
+              "velocity": 0.8
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 31,
+              "velocity": 0.8
+            }
+          ]
+        },
+        "Marimba": {
+          "mute": true
+        }
+      }
+    },
+    {
+      "bars": 8,
+      "name": "hills",
+      "progression": "vi IV I V vi IV ii V",
+      "tracks": {
+        "Clarinet": {
+          "mute": true
+        },
+        "Perc": {
+          "pattern": {
+            "fill": true,
+            "kind": "drums",
+            "style": "halfTime"
+          }
+        },
+        "Pizz": {
+          "mute": true
+        }
+      }
+    },
+    {
+      "bars": 8,
+      "name": "vista",
+      "progression": "IV V iii vi IV I ii V7",
+      "tracks": {
+        "Clarinet": {
+          "notes": [
+            {
+              "length": 1.9,
+              "pitch": "E5",
+              "start": 0,
+              "velocity": 0.9
+            },
+            {
+              "length": 1.9,
+              "pitch": "G5",
+              "start": 2,
+              "velocity": 0.82
+            },
+            {
+              "length": 1.9,
+              "pitch": "F#5",
+              "start": 4,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 6,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "F#5",
+              "start": 7,
+              "velocity": 0.82
+            },
+            {
+              "length": 2.85,
+              "pitch": "D5",
+              "start": 8,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 11,
+              "velocity": 0.82
+            },
+            {
+              "length": 1.9,
+              "pitch": "E5",
+              "start": 12,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 14,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "B5",
+              "start": 15,
+              "velocity": 0.82
+            },
+            {
+              "length": 1.9,
+              "pitch": "A5",
+              "start": 16,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 18,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 19,
+              "velocity": 0.82
+            },
+            {
+              "length": 1.9,
+              "pitch": "D5",
+              "start": 20,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "B4",
+              "start": 22,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 23,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 24,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 25,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 26,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 27,
+              "velocity": 0.82
+            },
+            {
+              "length": 1.9,
+              "pitch": "F#5",
+              "start": 28,
+              "velocity": 0.9
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 30,
+              "velocity": 0.82
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 31,
+              "velocity": 0.82
+            }
+          ]
+        },
+        "Marimba": {
+          "pattern": {
+            "kind": "arpeggio",
+            "octave": 4,
+            "rate": 0.5,
+            "style": "up"
+          }
+        }
+      }
+    }
+  ],
+  "seed": 202,
+  "swing": 0.1,
+  "tempo": 108,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "tracks": [
+    {
+      "instrument": "pluck",
+      "name": "Guitar",
+      "pan": -0.3,
+      "pattern": {
+        "kind": "chords",
+        "rate": 1,
+        "style": "strum"
+      },
+      "reverb": 0.25,
+      "samples": {
+        "preset": "Acoustic Guitar (Karoryfer Shinyguitar)",
+        "program": 25,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "F#2",
+            "release": 0.3,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar E2 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#2",
+            "low": "G2",
+            "release": 0.3,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A2 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E3",
+            "low": "B2",
+            "release": 0.3,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C3 v1.ogg",
+            "tune": 7,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#3",
+            "low": "F3",
+            "release": 0.3,
+            "root": "A3",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A3 v1.ogg",
+            "tune": 3,
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E4",
+            "low": "B3",
+            "release": 0.3,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C4 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#4",
+            "low": "F4",
+            "release": 0.3,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A4 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "E5",
+            "low": "B4",
+            "release": 0.3,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "A#5",
+            "low": "F5",
+            "release": 0.3,
+            "root": "A5",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A5 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "low": "B5",
+            "release": 0.3,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C6 v1.ogg",
+            "velocityHigh": 84
+          },
+          {
+            "gain": 4,
+            "high": "F#2",
+            "release": 0.3,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar E2 v2.ogg",
+            "tune": -6,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#2",
+            "low": "G2",
+            "release": 0.3,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A2 v2.ogg",
+            "tune": -4,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E3",
+            "low": "B2",
+            "release": 0.3,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C3 v2.ogg",
+            "tune": 4,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#3",
+            "low": "F3",
+            "release": 0.3,
+            "root": "A3",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A3 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E4",
+            "low": "B3",
+            "release": 0.3,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C4 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#4",
+            "low": "F4",
+            "release": 0.3,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A4 v2.ogg",
+            "tune": -4,
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "E5",
+            "low": "B4",
+            "release": 0.3,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "high": "A#5",
+            "low": "F5",
+            "release": 0.3,
+            "root": "A5",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar A5 v2.ogg",
+            "velocityLow": 85
+          },
+          {
+            "gain": 4,
+            "low": "B5",
+            "release": 0.3,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Acoustic Guitar/AcousticGuitar C6 v2.ogg",
+            "velocityLow": 85
+          }
+        ]
+      },
+      "volume": 0.616
+    },
+    {
+      "instrument": "bass",
+      "name": "Bass",
+      "pattern": {
+        "kind": "bass",
+        "octave": 2,
+        "rate": 1,
+        "style": "rootFifth"
+      },
+      "samples": {
+        "preset": "Upright Bass (VSCO 2 CE)",
+        "program": 32,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "F1",
+            "release": 0.25,
+            "root": "E1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass E1.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "G#1",
+            "low": "F#1",
+            "release": 0.25,
+            "root": "G1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass G1.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "C2",
+            "low": "A1",
+            "release": 0.25,
+            "root": "A#1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass As1.ogg",
+            "tune": -7
+          },
+          {
+            "gain": 4,
+            "high": "E2",
+            "low": "C#2",
+            "release": 0.25,
+            "root": "D2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass D2.ogg",
+            "tune": -16
+          },
+          {
+            "gain": 4,
+            "high": "G2",
+            "low": "F2",
+            "release": 0.25,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Fs2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "B2",
+            "low": "G#2",
+            "release": 0.25,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass A2.ogg",
+            "tune": -9
+          },
+          {
+            "gain": 4,
+            "high": "D3",
+            "low": "C3",
+            "release": 0.25,
+            "root": "C#3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Cs3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F#3",
+            "low": "D#3",
+            "release": 0.25,
+            "root": "E3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass E3.ogg",
+            "tune": 3
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G3",
+            "release": 0.25,
+            "root": "G#3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Gs3.ogg"
+          },
+          {
+            "gain": 4,
+            "low": "A#3",
+            "release": 0.25,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass B3.ogg"
+          }
+        ]
+      },
+      "volume": 0.764
+    },
+    {
+      "instrument": "bell",
+      "name": "Marimba",
+      "pan": 0.3,
+      "pattern": {
+        "kind": "arpeggio",
+        "octave": 4,
+        "rate": 0.5,
+        "style": "upDown"
+      },
+      "reverb": 0.3,
+      "samples": {
+        "preset": "Marimba (VSCO 2 CE)",
+        "program": 12,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "G#2",
+            "release": 0.4,
+            "root": "F2",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba F2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "D#3",
+            "low": "A2",
+            "release": 0.4,
+            "root": "C3",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba C3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "E3",
+            "release": 0.4,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba G3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "D4",
+            "low": "A#3",
+            "release": 0.4,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba B3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "G#4",
+            "low": "D#4",
+            "release": 0.4,
+            "root": "F4",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba F4.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "D#5",
+            "low": "A4",
+            "release": 0.4,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba C5.ogg",
+            "tune": -4
+          },
+          {
+            "gain": 4,
+            "high": "A5",
+            "low": "E5",
+            "release": 0.4,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba G5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "D6",
+            "low": "A#5",
+            "release": 0.4,
+            "root": "B5",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba B5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "G#6",
+            "low": "D#6",
+            "release": 0.4,
+            "root": "F6",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba F6.ogg"
+          },
+          {
+            "gain": 4,
+            "low": "A6",
+            "release": 0.4,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Marimba/Marimba C7.ogg"
+          }
+        ]
+      },
+      "volume": 0.517
+    },
+    {
+      "instrument": "pluck",
+      "name": "Pizz",
+      "pan": 0.25,
+      "pattern": {
+        "kind": "arpeggio",
+        "octave": 4,
+        "rate": 1,
+        "style": "up"
+      },
+      "samples": {
+        "preset": "Pizzicato Strings (VSCO 2 CE)",
+        "program": 45,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "D2",
+            "release": 0.25,
+            "root": "C2",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings C2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F2",
+            "low": "D#2",
+            "release": 0.25,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings E2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A2",
+            "low": "F#2",
+            "release": 0.25,
+            "root": "G2",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings G2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "C3",
+            "low": "A#2",
+            "release": 0.25,
+            "root": "B2",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings B2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "D#3",
+            "low": "C#3",
+            "release": 0.25,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings D3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F#3",
+            "low": "E3",
+            "release": 0.25,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings F3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G3",
+            "release": 0.25,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings G3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "C4",
+            "low": "A#3",
+            "release": 0.25,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings B3.ogg",
+            "tune": 7
+          },
+          {
+            "gain": 4,
+            "high": "E4",
+            "low": "C#4",
+            "release": 0.25,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings D4.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "G4",
+            "low": "F4",
+            "release": 0.25,
+            "root": "F#4",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings Fs4.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A#4",
+            "low": "G#4",
+            "release": 0.25,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings A4.ogg",
+            "tune": 8
+          },
+          {
+            "gain": 4,
+            "high": "D5",
+            "low": "B4",
+            "release": 0.25,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings C5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F5",
+            "low": "D#5",
+            "release": 0.25,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings E5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A5",
+            "low": "F#5",
+            "release": 0.25,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings G5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "C6",
+            "low": "A#5",
+            "release": 0.25,
+            "root": "B5",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings B5.ogg"
+          },
+          {
+            "gain": 4,
+            "low": "C#6",
+            "release": 0.25,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Pizzicato Strings/PizzicatoStrings D6.ogg"
+          }
+        ]
+      },
+      "volume": 0.493
+    },
+    {
+      "instrument": "softLead",
+      "name": "Clarinet",
+      "pattern": {
+        "kind": "none"
+      },
+      "reverb": 0.3,
+      "samples": {
+        "preset": "Clarinet (VSCO 2 CE)",
+        "program": 71,
+        "zones": [
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#3",
+            "loop": true,
+            "loopEnd": 100411,
+            "loopStart": 68278,
+            "release": 0.25,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D3.ogg",
+            "tune": -3
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G3",
+            "loop": true,
+            "loopEnd": 73682,
+            "loopStart": 26480,
+            "low": "E3",
+            "release": 0.25,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F3.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C4",
+            "loop": true,
+            "loopEnd": 65796,
+            "loopStart": 31753,
+            "low": "G#3",
+            "release": 0.25,
+            "root": "A#3",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As3.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#4",
+            "loop": true,
+            "loopEnd": 77207,
+            "loopStart": 41172,
+            "low": "C#4",
+            "release": 0.25,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D4.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G4",
+            "loop": true,
+            "loopEnd": 63576,
+            "loopStart": 31850,
+            "low": "E4",
+            "release": 0.25,
+            "root": "F4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F4.ogg",
+            "tune": -6
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C5",
+            "loop": true,
+            "loopEnd": 65765,
+            "loopStart": 34482,
+            "low": "G#4",
+            "release": 0.25,
+            "root": "A#4",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As4.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#5",
+            "loop": true,
+            "loopEnd": 57884,
+            "loopStart": 26465,
+            "low": "C#5",
+            "release": 0.25,
+            "root": "D5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D5.ogg"
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "G5",
+            "loop": true,
+            "loopEnd": 83142,
+            "loopStart": 51863,
+            "low": "E5",
+            "release": 0.25,
+            "root": "F5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F5.ogg",
+            "tune": -5
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "C6",
+            "loop": true,
+            "loopEnd": 92117,
+            "loopStart": 39693,
+            "low": "G#5",
+            "release": 0.25,
+            "root": "A#5",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet As5.ogg",
+            "tune": -4
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "high": "D#6",
+            "loop": true,
+            "loopEnd": 79700,
+            "loopStart": 31772,
+            "low": "C#6",
+            "release": 0.25,
+            "root": "D6",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet D6.ogg",
+            "tune": -6
+          },
+          {
+            "attack": 0.015,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 71271,
+            "loopStart": 31758,
+            "low": "E6",
+            "release": 0.25,
+            "root": "F6",
+            "sample": "MusicLoops/Instruments/Clarinet/Clarinet F6.ogg"
+          }
+        ]
+      },
+      "volume": 0.764
+    },
+    {
+      "instrument": "drums",
+      "name": "Perc",
+      "pattern": {
+        "kind": "drums",
+        "style": "sparse"
+      },
+      "samples": {
+        "drums": {
+          "clap": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/clap 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/clap 1.ogg"
+          },
+          "closedHat": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/closedHat 2.ogg"
+              },
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/closedHat 3.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/closedHat 1.ogg"
+          },
+          "crash": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/crash 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/crash 1.ogg"
+          },
+          "highTom": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/highTom 2.ogg"
+              },
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/highTom 3.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/highTom 1.ogg"
+          },
+          "kick": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/kick 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/kick 1.ogg"
+          },
+          "lowTom": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/lowTom 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/lowTom 1.ogg"
+          },
+          "midTom": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/midTom 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/midTom 1.ogg"
+          },
+          "openHat": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/openHat 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/openHat 1.ogg"
+          },
+          "pedalHat": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/pedalHat 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/pedalHat 1.ogg"
+          },
+          "ride": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/ride 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/ride 1.ogg"
+          },
+          "rim": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/rim 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/rim 1.ogg"
+          },
+          "snare": {
+            "gain": 4,
+            "roundRobin": [
+              {
+                "sample": "MusicLoops/Instruments/Hand Percussion/snare 2.ogg"
+              }
+            ],
+            "sample": "MusicLoops/Instruments/Hand Percussion/snare 1.ogg"
+          }
+        },
+        "preset": "Hand Percussion (FreePats World Percussion + VCSL)",
+        "program": 0
+      },
+      "volume": 0.677
+    }
+  ]
+}

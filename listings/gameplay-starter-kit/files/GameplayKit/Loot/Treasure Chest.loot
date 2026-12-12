@@ -1,0 +1,70 @@
+{
+  "description" : "A chest in the world: guaranteed coin, two rolls of supplies, a gem or two, a chance at gear and a rare bag. Roll it with world.rollLootTable(path, for: player) when it is opened.",
+  "entries" : [
+    {
+      "entries" : [
+        {
+          "count" : "1-3",
+          "item" : "healingPotion",
+          "weight" : 4
+        },
+        {
+          "count" : "1-2",
+          "item" : "manaPotion",
+          "weight" : 3
+        },
+        {
+          "count" : "1-2",
+          "item" : "staminaDraught",
+          "weight" : 3
+        },
+        {
+          "count" : "2-4",
+          "item" : "torch",
+          "weight" : 2
+        },
+        {
+          "count" : "1-3",
+          "item" : "lockpick",
+          "weight" : 2
+        },
+        {
+          "count" : "10-30",
+          "item" : "arrows",
+          "weight" : 2
+        }
+      ],
+      "pick" : 2
+    },
+    {
+      "chance" : 60,
+      "count" : "1-2",
+      "item" : "roughGem"
+    },
+    {
+      "chance" : 25,
+      "entries" : [
+        {
+          "item" : "leatherCap"
+        },
+        {
+          "item" : "buckler"
+        },
+        {
+          "item" : "copperSword"
+        },
+        {
+          "item" : "huntersBow"
+        }
+      ],
+      "pick" : 1
+    },
+    {
+      "chance" : 5,
+      "item" : "travelersPack"
+    }
+  ],
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "money" : "25-60",
+  "name" : "Treasure Chest"
+}

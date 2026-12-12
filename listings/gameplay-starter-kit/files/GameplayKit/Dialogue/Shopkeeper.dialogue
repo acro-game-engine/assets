@@ -1,0 +1,205 @@
+{
+  "nodes" : [
+    {
+      "condition" : "visitedShop",
+      "else" : "greetFirst",
+      "id" : "greetCheck",
+      "next" : "greetReturning",
+      "position" : [0, 0],
+      "type" : "condition"
+    },
+    {
+      "id" : "greetFirst",
+      "next" : "markVisited",
+      "position" : [260, 0],
+      "speaker" : "mira",
+      "text" : "Oh! A new face. Welcome to my little shop, {playerName}. Potions, provisions, the odd bit of gear.",
+      "type" : "line"
+    },
+    {
+      "changes" : [
+        {
+          "value" : true,
+          "variable" : "visitedShop"
+        }
+      ],
+      "id" : "markVisited",
+      "next" : "menu",
+      "position" : [520, 0],
+      "type" : "set"
+    },
+    {
+      "id" : "greetReturning",
+      "next" : "menu",
+      "position" : [260, 120],
+      "speaker" : "mira",
+      "text" : "Back again, {playerName}? Good. I've restocked since you were last here.",
+      "type" : "line"
+    },
+    {
+      "choices" : [
+        {
+          "next" : "buyLine",
+          "text" : "Show me your wares."
+        },
+        {
+          "next" : "sellLine",
+          "text" : "I have some things to sell."
+        },
+        {
+          "next" : "rumorCheck",
+          "text" : "Heard any rumors lately?"
+        },
+        {
+          "next" : "goodbye",
+          "text" : "Goodbye."
+        }
+      ],
+      "id" : "menu",
+      "position" : [520, 120],
+      "speaker" : "mira",
+      "text" : "What can I do for you?",
+      "type" : "choice"
+    },
+    {
+      "id" : "buyLine",
+      "next" : "openBuy",
+      "position" : [780, 0],
+      "speaker" : "mira",
+      "text" : "Take your time. Prices are fair, mostly.",
+      "type" : "line"
+    },
+    {
+      "args" : {
+        "tab" : "buy",
+        "vendor" : "GameplayKit/Loot/General Store.vendor"
+      },
+      "event" : "openVendor",
+      "id" : "openBuy",
+      "position" : [1040, 0],
+      "type" : "event"
+    },
+    {
+      "id" : "sellLine",
+      "next" : "openSell",
+      "position" : [780, 120],
+      "speaker" : "mira",
+      "text" : "Let's see what you've dragged in. No cursed things, please.",
+      "type" : "line"
+    },
+    {
+      "args" : {
+        "tab" : "sell",
+        "vendor" : "GameplayKit/Loot/General Store.vendor"
+      },
+      "event" : "openVendor",
+      "id" : "openSell",
+      "position" : [1040, 120],
+      "type" : "event"
+    },
+    {
+      "condition" : "rumorsHeard == 0",
+      "else" : "rumorCheck2",
+      "id" : "rumorCheck",
+      "next" : "rumor1",
+      "position" : [780, 240],
+      "type" : "condition"
+    },
+    {
+      "condition" : "rumorsHeard == 1",
+      "else" : "rumor3",
+      "id" : "rumorCheck2",
+      "next" : "rumor2",
+      "position" : [1040, 240],
+      "type" : "condition"
+    },
+    {
+      "id" : "rumor1",
+      "next" : "countRumor",
+      "position" : [1040, 360],
+      "speaker" : "mira",
+      "text" : "Wolves have been bold this season. Captain Hale at the gate is paying for pelts.",
+      "type" : "line"
+    },
+    {
+      "id" : "rumor2",
+      "next" : "countRumor",
+      "position" : [1300, 0],
+      "speaker" : "mira",
+      "text" : "They say there's an old chest in the ruins to the north. Bring a lockpick, and a torch.",
+      "type" : "line"
+    },
+    {
+      "id" : "rumor3",
+      "next" : "menu",
+      "position" : [1300, 120],
+      "speaker" : "mira",
+      "text" : "That's all the gossip I have. Buy something and maybe I'll hear more.",
+      "type" : "line"
+    },
+    {
+      "changes" : [
+        {
+          "op" : "add",
+          "value" : 1,
+          "variable" : "rumorsHeard"
+        }
+      ],
+      "id" : "countRumor",
+      "next" : "anythingElse",
+      "position" : [1300, 240],
+      "type" : "set"
+    },
+    {
+      "id" : "anythingElse",
+      "next" : "menu",
+      "position" : [1560, 0],
+      "speaker" : "mira",
+      "text" : "Anything else?",
+      "type" : "line"
+    },
+    {
+      "id" : "goodbye",
+      "next" : "done",
+      "position" : [780, 360],
+      "speaker" : "mira",
+      "text" : "Safe roads, {playerName}. Come back with coin!",
+      "type" : "line"
+    },
+    {
+      "id" : "done",
+      "position" : [1040, 480],
+      "type" : "end"
+    }
+  ],
+  "speakers" : [
+    {
+      "color" : "#E8B04A",
+      "id" : "mira",
+      "name" : "Mira the Merchant"
+    },
+    {
+      "color" : "#8FC1FF",
+      "id" : "player",
+      "name" : "You"
+    }
+  ],
+  "start" : "greetCheck",
+  "variables" : [
+    {
+      "default" : false,
+      "name" : "visitedShop",
+      "type" : "bool"
+    },
+    {
+      "default" : 0,
+      "name" : "rumorsHeard",
+      "type" : "number"
+    },
+    {
+      "default" : "traveler",
+      "name" : "playerName",
+      "type" : "text"
+    }
+  ]
+}

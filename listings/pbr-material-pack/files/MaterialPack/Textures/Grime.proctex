@@ -1,0 +1,18 @@
+{
+  "angle" : 0,
+  "colorA" : [0.15, 0.15, 0.15],
+  "colorB" : [0.95, 0.95, 0.95],
+  "colorC" : [0.02, 0.03, 0.05],
+  "columns" : 8,
+  "fraction" : 0.5,
+  "generator" : "fbm",
+  "height" : 512,
+  "margin" : 0.2,
+  "normalStrength" : 1.5,
+  "octaves" : 6,
+  "rows" : 8,
+  "scale" : 6,
+  "seed" : 21,
+  "variation" : 0.25,
+  "width" : 512
+}

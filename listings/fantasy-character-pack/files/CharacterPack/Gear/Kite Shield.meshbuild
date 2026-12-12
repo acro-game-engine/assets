@@ -1,0 +1,117 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "bevel" : 0.01,
+      "color" : [0.72, 0.15, 0.13],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Board",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "profile" : [
+        [-0.22, 0.2],
+        [0.22, 0.2],
+        [0.2, -0.1],
+        [0, -0.36],
+        [-0.2, -0.1]
+      ],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 24,
+      "shape" : "extrude",
+      "size" : [1, 1, 0.03],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.42, 0.44, 0.48],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "holes" : [
+        [
+          [-0.21, 0.185],
+          [0.21, 0.185],
+          [0.19, -0.095],
+          [0, -0.345],
+          [-0.19, -0.095]
+        ]
+      ],
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Rim",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "profile" : [
+        [-0.24, 0.215],
+        [0.24, 0.215],
+        [0.22, -0.11],
+        [0, -0.395],
+        [-0.22, -0.11]
+      ],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 24,
+      "shape" : "extrude",
+      "size" : [1, 1, 0.04],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.95, 0.74, 0.3],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Chevron",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, -0.02, 0.005],
+      "profile" : [
+        [-0.2, -0.05],
+        [0, 0.1],
+        [0.2, -0.05],
+        [0.2, 0.03],
+        [0, 0.18],
+        [-0.2, 0.03]
+      ],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 24,
+      "shape" : "extrude",
+      "size" : [1, 1, 0.04],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.72, 0.74, 0.78],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Boss",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.08, 0.02],
+      "rotation" : [90, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 10,
+      "shape" : "hemisphere",
+      "size" : [0.07, 0.035, 0.07],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

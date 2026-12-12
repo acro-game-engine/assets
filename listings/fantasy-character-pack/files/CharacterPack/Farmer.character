@@ -1,0 +1,66 @@
+{
+  "attachments" : [
+    {
+      "asset" : "CharacterPack/Gear/Farmer Hair.meshbuild",
+      "bone" : "head",
+      "name" : "Hair",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Straw Hat.meshbuild",
+      "bone" : "head",
+      "name" : "Straw Hat",
+      "position" : [0, 0.22, 0],
+      "rotation" : [-6, 0, 0],
+      "scale" : 1.1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Farmer Bib.meshbuild",
+      "bone" : "chest",
+      "name" : "Bib",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Pitchfork.meshbuild",
+      "bone" : "hand.R",
+      "name" : "Pitchfork",
+      "position" : [0, -0.085, 0.02],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    }
+  ],
+  "clips" : [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+  ],
+  "colors" : {
+    "accent" : [0.42, 0.3, 0.18],
+    "body" : [0.9, 0.84, 0.68],
+    "eyes" : [0.2, 0.15, 0.1],
+    "legs" : [0.3, 0.42, 0.6],
+    "skin" : [0.78, 0.55, 0.4]
+  },
+  "defaultClip" : "idle",
+  "proportions" : {
+    "arms" : 1,
+    "head" : 1.1,
+    "height" : 0.97,
+    "legs" : 1,
+    "neck" : 1,
+    "tail" : 1,
+    "torso" : 1,
+    "width" : 1.08
+  },
+  "segments" : 8,
+  "smooth" : true,
+  "style" : "toy",
+  "template" : "humanoid"
+}

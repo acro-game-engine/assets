@@ -1,0 +1,140 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.76, 0.54, 0.33],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Shaft",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.2, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 8,
+      "shape" : "cylinder",
+      "size" : [0.035, 1.5, 0.035],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.26, 0.26, 0.29],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Bar",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.96, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.2, 0.03, 0.025],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.26, 0.26, 0.29],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Neck",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.94, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 6,
+      "shape" : "cylinder",
+      "size" : [0.03, 0.06, 0.03],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.26, 0.26, 0.29],
+      "deform" : [
+        {
+          "taper" : [0.4, 0.4]
+        }
+      ],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Tine",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0.085, 1.1, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 6,
+      "shape" : "cylinder",
+      "size" : [0.014, 0.26, 0.014],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.26, 0.26, 0.29],
+      "deform" : [
+        {
+          "taper" : [0.4, 0.4]
+        }
+      ],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Tine Mid",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 1.1, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 6,
+      "shape" : "cylinder",
+      "size" : [0.014, 0.26, 0.014],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.26, 0.26, 0.29],
+      "deform" : [
+        {
+          "taper" : [0.4, 0.4]
+        }
+      ],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Tine L",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [-0.085, 1.1, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 6,
+      "shape" : "cylinder",
+      "size" : [0.014, 0.26, 0.014],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

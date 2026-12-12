@@ -1,0 +1,59 @@
+{
+  "description" : "Elite mobs: two rolls on Common Mob Drops, one guaranteed piece of uncommon gear (a nested pick group), a 10% shot at an epic, and better money.",
+  "entries" : [
+    {
+      "count" : 2,
+      "table" : "GameplayKit/Loot/Common Mob Drops.loot"
+    },
+    {
+      "entries" : [
+        {
+          "item" : "copperSword",
+          "weight" : 3
+        },
+        {
+          "item" : "buckler",
+          "weight" : 3
+        },
+        {
+          "item" : "leatherCap",
+          "weight" : 3
+        },
+        {
+          "item" : "huntersBow",
+          "weight" : 2
+        },
+        {
+          "classes" : [
+            "mage",
+            "priest"
+          ],
+          "item" : "apprenticeRobe",
+          "weight" : 2
+        }
+      ],
+      "pick" : 1
+    },
+    {
+      "chance" : 10,
+      "entries" : [
+        {
+          "item" : "greatAxe",
+          "weight" : 2
+        },
+        {
+          "item" : "runedBlade"
+        }
+      ],
+      "pick" : 1
+    },
+    {
+      "chance" : 35,
+      "count" : "1-2",
+      "item" : "roughGem"
+    }
+  ],
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "money" : "40-90",
+  "name" : "Elite Drops"
+}

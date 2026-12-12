@@ -1,0 +1,243 @@
+{
+  "background" : [0.03, 0.035, 0.06],
+  "duration" : 1.6,
+  "emitters" : [
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "alpha",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0.25,
+      "bursts" : [
+        {
+          "count" : 22,
+          "cycles" : 1,
+          "interval" : 0,
+          "time" : 0
+        }
+      ],
+      "capacity" : 64,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.42, 0.35, 0.26, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.42, 0.35, 0.26, 0.6],
+          "time" : 0.08
+        },
+        {
+          "color" : [0.38, 0.33, 0.26, 0.3],
+          "time" : 0.6
+        },
+        {
+          "color" : [0.38, 0.33, 0.26, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 4,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0.15, 0],
+      "groundHeight" : 0,
+      "intensity" : 1,
+      "killOnCollision" : false,
+      "lifetime" : [0.8, 1.2],
+      "lit" : false,
+      "name" : "Ring",
+      "orbit" : 3.2,
+      "position" : [0, 0.1, 0],
+      "prewarm" : 0,
+      "randomStartFrame" : false,
+      "rate" : 0,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.22, 0.02, 0],
+      "size" : [0.14, 0.2],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 0.6
+        },
+        {
+          "time" : 1,
+          "value" : 2.6
+        }
+      ],
+      "softness" : 0.15,
+      "speed" : [0.2, 0.5],
+      "spin" : 1,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.3,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "VFXPack/Textures/Puff.png",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "alpha",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0.25,
+      "bursts" : [
+        {
+          "count" : 8,
+          "cycles" : 1,
+          "interval" : 0,
+          "time" : 0
+        }
+      ],
+      "capacity" : 32,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.42, 0.35, 0.26, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.42, 0.35, 0.26, 0.45],
+          "time" : 0.1
+        },
+        {
+          "color" : [0.38, 0.33, 0.26, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 3,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 1,
+      "killOnCollision" : false,
+      "lifetime" : [0.8, 1.2],
+      "lit" : false,
+      "name" : "Puffs",
+      "orbit" : 0,
+      "position" : [0, 0.12, 0],
+      "prewarm" : 0,
+      "randomStartFrame" : false,
+      "rate" : 0,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.25, 0.02, 0],
+      "size" : [0.18, 0.25],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 0.6
+        },
+        {
+          "time" : 1,
+          "value" : 2
+        }
+      ],
+      "softness" : 0.15,
+      "speed" : [0.5, 1],
+      "spin" : 0.8,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.6,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "VFXPack/Textures/Puff.png",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "alpha",
+      "bounce" : 0.3,
+      "brightnessVariation" : 0,
+      "bursts" : [
+        {
+          "count" : 10,
+          "cycles" : 1,
+          "interval" : 0,
+          "time" : 0
+        }
+      ],
+      "capacity" : 32,
+      "collidesWithGround" : true,
+      "color" : [
+        {
+          "color" : [0.12, 0.1, 0.08, 1],
+          "time" : 0
+        },
+        {
+          "color" : [0.12, 0.1, 0.08, 1],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.8,
+      "gravity" : [0, -9.81, 0],
+      "groundHeight" : 0,
+      "intensity" : 1,
+      "killOnCollision" : false,
+      "lifetime" : [0.5, 0.9],
+      "lit" : false,
+      "name" : "Pebbles",
+      "orbit" : 0,
+      "position" : [0, 0.05, 0],
+      "prewarm" : 0,
+      "randomStartFrame" : false,
+      "rate" : 0,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.2, 0.02, 0],
+      "size" : [0.016, 0.024],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0,
+      "speed" : [1.5, 3],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.9,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    }
+  ],
+  "ground" : false
+}

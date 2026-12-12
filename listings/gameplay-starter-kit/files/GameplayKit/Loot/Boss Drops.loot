@@ -1,0 +1,45 @@
+{
+  "description" : "Bosses: Elite Drops twice, then one guaranteed prize from a nested group (an epic weapon, the rare ring, or a 1-in-20 legendary cloak), elixirs, and a big purse.",
+  "entries" : [
+    {
+      "count" : 2,
+      "table" : "GameplayKit/Loot/Elite Drops.loot"
+    },
+    {
+      "entries" : [
+        {
+          "entries" : [
+            {
+              "item" : "greatAxe"
+            },
+            {
+              "item" : "runedBlade"
+            }
+          ],
+          "pick" : 1,
+          "weight" : 12
+        },
+        {
+          "item" : "signetRing",
+          "weight" : 7
+        },
+        {
+          "item" : "dragonscaleCloak"
+        }
+      ],
+      "pick" : 1
+    },
+    {
+      "chance" : 75,
+      "count" : "1-2",
+      "item" : "elixirOfVigor"
+    },
+    {
+      "chance" : 25,
+      "item" : "travelersPack"
+    }
+  ],
+  "itemTable" : "GameplayKit/Data/Items.table",
+  "money" : "250-500",
+  "name" : "Boss Drops"
+}

@@ -1,0 +1,137 @@
+{
+  "colors" : {
+    "accent" : "#E8B04A",
+    "accentText" : "#1A1206",
+    "barBackground" : "#0B0F15CC",
+    "control" : "#26303DEE",
+    "controlHover" : "#34414FEE",
+    "health" : "#C9473D",
+    "hudText" : "#F3F0E8",
+    "panel" : "#121820E8",
+    "panelBorder" : "#3C4A5C",
+    "secondaryText" : "#9AA6B5",
+    "text" : "#EEF1F5"
+  },
+  "focus" : "resume",
+  "hide" : {
+    "duration" : 0.15,
+    "kind" : "fade"
+  },
+  "navigation" : [
+    "resume",
+    "settings",
+    "keybinds",
+    "quitToMenu",
+    "quitGame"
+  ],
+  "scaleMode" : "fit",
+  "show" : {
+    "duration" : 0.2,
+    "kind" : "fade"
+  },
+  "size" : [1280, 720],
+  "theme" : "game",
+  "values" : {
+    "zoneName" : "Millbrook"
+  },
+  "widgets" : [
+    {
+      "anchor" : "fill",
+      "background" : "#05080CB4",
+      "id" : "dim",
+      "type" : "panel"
+    },
+    {
+      "align" : "stretch",
+      "anchor" : "center",
+      "background" : "panel",
+      "borderColor" : "panelBorder",
+      "cornerRadius" : 14,
+      "id" : "pauseMenu",
+      "padding" : 26,
+      "show" : {
+        "duration" : 0.22,
+        "easing" : "backOut",
+        "kind" : "scale",
+        "scale" : 0.9
+      },
+      "spacing" : 12,
+      "type" : "vstack",
+      "width" : 340
+    },
+    {
+      "color" : "accent",
+      "fontSize" : 34,
+      "id" : "title",
+      "parent" : "pauseMenu",
+      "text" : "Paused",
+      "textAlign" : "center",
+      "type" : "label"
+    },
+    {
+      "color" : "secondaryText",
+      "fontSize" : 13,
+      "id" : "subtitle",
+      "parent" : "pauseMenu",
+      "text" : "{zoneName}",
+      "textAlign" : "center",
+      "type" : "label"
+    },
+    {
+      "height" : 6,
+      "id" : "gap",
+      "parent" : "pauseMenu",
+      "type" : "spacer"
+    },
+    {
+      "event" : "resume",
+      "height" : 40,
+      "id" : "resume",
+      "parent" : "pauseMenu",
+      "primary" : true,
+      "text" : "Resume",
+      "type" : "button"
+    },
+    {
+      "event" : "openSettings",
+      "height" : 36,
+      "id" : "settings",
+      "parent" : "pauseMenu",
+      "text" : "Settings",
+      "type" : "button"
+    },
+    {
+      "event" : "openKeybinds",
+      "height" : 36,
+      "id" : "keybinds",
+      "parent" : "pauseMenu",
+      "text" : "Key Bindings",
+      "type" : "button"
+    },
+    {
+      "event" : "quitToMenu",
+      "height" : 36,
+      "id" : "quitToMenu",
+      "parent" : "pauseMenu",
+      "text" : "Quit to Main Menu",
+      "type" : "button"
+    },
+    {
+      "event" : "quitGame",
+      "height" : 36,
+      "id" : "quitGame",
+      "parent" : "pauseMenu",
+      "text" : "Quit Game",
+      "type" : "button"
+    },
+    {
+      "color" : "secondaryText",
+      "fontSize" : 12,
+      "id" : "hint",
+      "parent" : "pauseMenu",
+      "text" : "Esc to resume",
+      "textAlign" : "center",
+      "type" : "label"
+    }
+  ]
+}

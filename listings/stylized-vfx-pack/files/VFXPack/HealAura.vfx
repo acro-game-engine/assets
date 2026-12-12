@@ -1,0 +1,295 @@
+{
+  "background" : [0.03, 0.035, 0.06],
+  "duration" : 3,
+  "emitters" : [
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 256,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.25, 1, 0.35, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.25, 1, 0.35, 0.7],
+          "time" : 0.3
+        },
+        {
+          "color" : [0.2, 0.9, 0.3, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 1.2,
+      "killOnCollision" : false,
+      "lifetime" : [0.6, 0.9],
+      "lit" : false,
+      "name" : "Base",
+      "orbit" : 0.4,
+      "position" : [0, 0.03, 0],
+      "prewarm" : 1,
+      "randomStartFrame" : false,
+      "rate" : 60,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.75, 0.02, 0],
+      "size" : [0.02, 0.035],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0,
+      "speed" : [0, 0.05],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.4,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 256,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.15, 1, 0.3, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.15, 1, 0.3, 1],
+          "time" : 0.2
+        },
+        {
+          "color" : [0.4, 1, 0.2, 0.8],
+          "time" : 0.8
+        },
+        {
+          "color" : [0.6, 1, 0.2, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0.3,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 1.4,
+      "killOnCollision" : false,
+      "lifetime" : [1.2, 1.6],
+      "lit" : false,
+      "name" : "Helix",
+      "orbit" : 0.6,
+      "position" : [0, 0.05, 0],
+      "prewarm" : 2,
+      "randomStartFrame" : false,
+      "rate" : 40,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.65, 0.02, 0],
+      "size" : [0.016, 0.024],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0,
+      "speed" : [0.8, 1.4],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0,
+      "spriteTag" : "",
+      "stretch" : 0.06,
+      "stretchMode" : "streak",
+      "subEmitters" : [],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 64,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.5, 1, 0.4, 1],
+          "time" : 0
+        },
+        {
+          "color" : [0.3, 1, 0.35, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0.5,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 1.6,
+      "killOnCollision" : false,
+      "lifetime" : [1.2, 1.8],
+      "lit" : false,
+      "name" : "Plus",
+      "orbit" : 0,
+      "position" : [0, 0.2, 0],
+      "prewarm" : 2,
+      "randomStartFrame" : false,
+      "rate" : 7,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.5, 0.02, 0],
+      "size" : [0.06, 0.09],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 0
+        },
+        {
+          "time" : 0.2,
+          "value" : 1
+        },
+        {
+          "time" : 0.8,
+          "value" : 1
+        },
+        {
+          "time" : 1,
+          "value" : 0
+        }
+      ],
+      "softness" : 0,
+      "speed" : [0.5, 0.9],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0.1,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "VFXPack/Textures/Star.png",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    },
+    {
+      "armWidth" : 0.5,
+      "atlasColumns" : 1,
+      "atlasRows" : 1,
+      "attraction" : 0,
+      "blend" : "additive",
+      "bounce" : 0.4,
+      "brightnessVariation" : 0,
+      "bursts" : [],
+      "capacity" : 64,
+      "collidesWithGround" : false,
+      "color" : [
+        {
+          "color" : [0.2, 1, 0.35, 0],
+          "time" : 0
+        },
+        {
+          "color" : [0.2, 1, 0.35, 0.12],
+          "time" : 0.4
+        },
+        {
+          "color" : [0.2, 1, 0.35, 0],
+          "time" : 1
+        }
+      ],
+      "delay" : 0,
+      "direction" : [0, 1, 0],
+      "drag" : 0,
+      "frameBlending" : false,
+      "frameCount" : 0,
+      "frameRate" : 0,
+      "friction" : 0.2,
+      "gravity" : [0, 0, 0],
+      "groundHeight" : 0,
+      "intensity" : 0.8,
+      "killOnCollision" : false,
+      "lifetime" : [1.2, 1.6],
+      "lit" : false,
+      "name" : "Column",
+      "orbit" : 0,
+      "position" : [0, 0.45, 0],
+      "prewarm" : 2,
+      "randomStartFrame" : false,
+      "rate" : 6,
+      "rotation" : [0, 0, 0],
+      "seed" : 1,
+      "shape" : "disc",
+      "shapeSize" : [0.35, 0.02, 0],
+      "size" : [0.45, 0.55],
+      "sizeOverLife" : [
+        {
+          "time" : 0,
+          "value" : 1
+        }
+      ],
+      "softness" : 0.4,
+      "speed" : [0.6, 0.8],
+      "spin" : 0,
+      "spiralArms" : 0,
+      "spiralTwist" : 0,
+      "spread" : 0,
+      "spriteTag" : "",
+      "stretch" : 0,
+      "stretchMode" : "scaled",
+      "subEmitters" : [],
+      "texture" : "",
+      "turbulence" : 0,
+      "turbulenceFrequency" : 1
+    }
+  ],
+  "ground" : false
+}

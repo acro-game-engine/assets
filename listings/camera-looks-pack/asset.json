@@ -1,0 +1,29 @@
+{
+  "name": "Camera Looks Pack",
+  "summary": "12 camera looks (.postfx) made with the Post-FX Builder: cinematic, golden hour, moonlit night, noir, retro VHS, horror, underwater and more.",
+  "description": "12 ready-made camera looks made with Acro's Post-FX Builder. Each look is one `.postfx` file: a tonemapper plus exposure, bloom, color grading (contrast, lift, gamma, gain, saturation), vignette, chromatic aberration, film grain and, for two of them, depth of field. No LUT textures are used, so every setting can be edited with sliders.\n\n## Looks\n\n- **Clean Neutral**: ACES filmic tonemapping and nothing else. A sane default for any 3D scene, and a good starting point for your own look.\n- **Cinematic**: teal-tinted shadows and warm highlights, slight extra contrast, gentle bloom, a soft vignette, a little grain and chromatic aberration. For cutscenes and story games.\n- **Golden Hour**: warm gain, lifted warm shadows, a bit more saturation and bloom. For late-afternoon and sunset scenes.\n- **Moonlit Night**: about 1.6 stops darker, desaturated and pushed blue, with stronger bloom so lit windows and lamps stand out. Turns a daylight scene into a \"day for night\" shot; it looks best with a low sun or a night sky.\n- **Noir**: black and white, high contrast, a vignette and heavy grain.\n- **Retro VHS**: Reinhard tonemapping, raised purple-tinted blacks, lower contrast, strong chromatic aberration (color fringes), grain and bloom. For 80s-style or found-footage scenes.\n- **Faded Film**: low contrast with milky lifted blacks, muted colors and light grain, like old print film. For flashbacks and memories.\n- **Vivid Arcade**: very saturated, punchy contrast and bloom, almost no vignette. For bright arcade, toy-like and cartoon games.\n- **Dreamy**: soft, pastel and pink-lifted, strong bloom, a wide soft vignette and shallow depth of field (focus 11 m). For dream sequences and menus.\n- **Horror**: dark, desaturated and green-tinted, with a heavy vignette, strong grain and some color fringing.\n- **Underwater**: blue-green gain with red pulled down, low contrast, bloom, a vignette and depth of field (focus 9 m). Pair it with blue fog for underwater levels.\n- **Desert Heat**: brighter exposure, strong warm gain with blue pulled down, bloom and light grain. For deserts, heat and harsh noon sun.\n\nThe pack also has a small test scene, `TestScene/LookTest.scene`: a park path with colored spheres on pedestals, lamp posts, a neon ring, towers and a forest backdrop, built from one mesh build (`Look Test Plaza.meshbuild`). Its Main Camera looks down the path and uses Cinematic. Every image on this page is that scene.\n\n## Using them in Acro\n\n1. Unzip into your project's `Assets/` folder. You get `Assets/CameraLooks/` with the 12 `.postfx` files and the `TestScene/` folder. Keep the `.meta` files: they hold the asset IDs the test scene uses.\n2. To use a look, select your Camera entity and set its **Post FX** field in the Inspector to one of the files (or run the `postfx.assign` tool). A camera's profile replaces the scene's `PostProcess` component.\n3. To blend a look in by area (a cave, a haunted room, under water), add a `PostFXVolume` component (box or sphere, blend distance, priority, weight) and set its profile to the file.\n4. Double-click a `.postfx` file to open it in the **Post-FX** tab: a sample scene, presets, a slider for every setting and a before/after split.\n5. To see a look in the Scene view while you edit, use View > Scene Post-FX > On (or Split for before/after). It shows the profile of the scene's camera.\n\n## Notes and limitations\n\n- The images were made in the editor's Scene view with Scene Post-FX on (the before/after images show the same view without and with the look). The editor previews on an 8-bit image, so bloom is weaker there than in a game, and the lamp and neon glows look subtle in the images.\n- In our tests (Acro editor, Dec 2026) the camera's post-FX did not show in the editor's Game view during play, nor in `view.screenshot` with `source: \"game\"` or `\"camera\"`. The Scene view and the Post-FX tab did show it. Check your look in a built game too.\n- Depth of field in Dreamy and Underwater uses fixed focus distances (11 m and 9 m). Set `focusDistance` to your scene's subject distance, or set `focusTarget` to an entity name to auto-focus on it.\n- Grain and chromatic aberration are strong in Noir, Retro VHS and Horror on purpose. Lower `filmGrain` and `chromaticAberration` for a cleaner version.\n- Moonlit Night only darkens and tints the image. It does not change lights or the sky.\n",
+  "category": "vfx",
+  "tags": [
+    "post-processing",
+    "color-grading",
+    "camera",
+    "cinematic",
+    "bloom"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg",
+    "preview-5.jpg"
+  ]
+}

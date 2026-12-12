@@ -1,0 +1,23 @@
+{
+  "arpeggio" : 0,
+  "arpeggioTime" : 0.1,
+  "attack" : 0.05,
+  "bitCrush" : 0,
+  "decay" : 0.14,
+  "duty" : 0.5,
+  "dutySweep" : 0,
+  "frequency" : 7000,
+  "highPass" : 1500,
+  "lowPass" : 6000,
+  "minFrequency" : 0,
+  "punch" : 0,
+  "sampleRate" : 44100,
+  "seed" : 21,
+  "slide" : -1.2,
+  "slideAcceleration" : 0,
+  "sustain" : 0.04,
+  "vibratoDepth" : 0,
+  "vibratoRate" : 8,
+  "volume" : 1,
+  "waveform" : "noise"
+}

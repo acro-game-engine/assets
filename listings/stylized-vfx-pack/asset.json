@@ -1,0 +1,30 @@
+{
+  "name": "Stylized VFX Pack",
+  "summary": "15 stylized particle effects (fire, smoke, explosions, magic, ice, lightning, weather, pickups) made with the VFX Builder.",
+  "description": "15 stylized particle effects made with Acro's VFX Builder: bold colors, soft additive glows and readable shapes, tuned to read well at night. Each effect is a `.vfx` file, a stack of GPU particle emitters, and comes with the five small textures it uses (a soft cloud puff, a 4-point star, a ring, an ice shard and a 4-frame lightning flipbook).\n\n## Effects\n\nLooping effects run until you remove them. One-shot effects fire once when spawned.\n\n- **Campfire** (looping): flames, a hot core, a warm glow, drifting embers and dark smoke. Place it at the base of a log pile.\n- **TorchFlame** (looping): a small upright flame with embers and a thin smoke wisp, for the tip of a torch or brazier.\n- **SmokeColumn** (looping): a tall, slow column of billowing grey smoke over a dark base, for chimneys, burning wrecks and signal fires.\n- **Explosion** (one-shot): a flash, an expanding shockwave ring, a billowing fireball, dark smoke, ground-bouncing sparks and glowing debris.\n- **SparkBurst** (one-shot): a spray of hot sparks that bounce on the ground, with a flash and glints, for metal impacts and sword clashes.\n- **ArcaneHit** (one-shot): a violet flash, a ring, streaking shards and drifting star motes, for a magic projectile landing. It is centered 1 m above its origin.\n- **HealAura** (looping): green streaks and stars rising from a glowing circle about 1.5 m across, with a soft green column. Use it on a character being healed.\n- **FireBoltTrail** (looping): a bright fireball head with a flame tail, embers and smoke streaming behind it along the entity's local -Z. It is centered 1 m up. Particles stay in world space, so parenting it to a moving projectile (flying along +Z) leaves a trail.\n- **IceShatter** (one-shot): ice shards that tumble and bounce on the ground, frost mist and glints, for freezing hits and breaking ice.\n- **PickupSparkle** (looping): twinkling gold stars, a small glow and rising motes around a point 0.4 m up, to mark collectibles.\n- **DustPuff** (one-shot): a ring of dust that rolls outward along the ground, plus a few pebbles, for landings and heavy footsteps.\n- **RainSplash** (looping): a 5 x 5 m patch of rain whose drops splash where they hit the ground (y = 0).\n- **PortalSwirl** (looping): a standing portal: a dense cyan-to-violet vortex of swirling streaks, a glowing rim, a violet core and sparkles drawn inward. It is about 2.5 m across, centered 1.4 m up and facing +Z.\n- **LightningZap** (one-shot): a lightning bolt about 3.5 m tall that flickers four times, with a ground flash, a ring and blue sparks.\n- **LevelUp** (one-shot): a golden ring of sparks rolling outward, a rising pillar of streaks, a spiral and a burst of stars overhead.\n\n## Using them in Acro\n\n1. Unzip into your project's `Assets/` folder. You get `Assets/VFXPack/`, holding the `.vfx` files and a `Textures/` folder. Keep the `.meta` files: they hold the asset IDs.\n2. Double-click a `.vfx` file to open it in the **VFX Builder** tab. You get a looping preview with Restart, Loop and Pause, and every emitter's settings, so you can recolor or resize an effect there. The preview replays one-shots after the effect's `duration`, but in a scene they fire once.\n3. To place an effect, drag the `.vfx` into the scene. It imports as a prefab with one `ParticleEmitter` child per emitter. Looping effects start steady because they are prewarmed.\n4. To spawn an effect at runtime from a **visual script**, use the **Spawn Effect** node (Effects): set `effect` to the `.vfx`, set `position`, and set `lifetime` (seconds before the spawned effect is removed; use about the effect's duration for one-shots, 0 to keep looping ones).\n5. To spawn one from **game code**, call `context.spawn(\"VFXPack/Explosion.vfx\", at: position)` in a `Script`, then `context.destroy(effect, after: 3)` when it's done. Outside scripts, use `world.spawnPrefab(\"VFXPack/Explosion.vfx\", assets: assets, at: position)`.\n6. In a **Timeline**, a `particles` track key can play any of these `.vfx` files.\n\n## Notes\n\n- None of the effects includes a light. For campfires, torches and portals, add a `PointLight` next to the effect (and a `LightFlicker` for fire), like in the cover image.\n- The props and scene in the images (arch, logs, torch posts, ground) are not included.\n- Sizes are in meters for a 1.8 m character. Every effect's origin sits on the ground, except FireBoltTrail and ArcaneHit, which are centered 1 m above their origin.\n- In our tests, an effect's textures load the first time it is drawn, so an effect's very first frames in a session can show plain soft discs. To avoid that, spawn each effect once off-screen at load.\n",
+  "category": "vfx",
+  "tags": [
+    "vfx",
+    "particles",
+    "stylized",
+    "magic",
+    "fire",
+    "effects"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-11",
+  "images": [
+    "cover.jpg",
+    "preview-2.jpg",
+    "preview-3.jpg",
+    "preview-4.jpg",
+    "preview-5.jpg"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "h",
+        "scale" : 0.6,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Stone_Height.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "tint",
+        "scale" : 0.25,
+        "sharpness" : 4,
+        "texture" : "MaterialPack/Textures/Stone_Tint.proctex",
+        "type" : "triplanar"
+      },
+      {
+        "id" : "dark",
+        "type" : "color",
+        "value" : [0.13, 0.125, 0.115, 1]
+      },
+      {
+        "id" : "light",
+        "type" : "color",
+        "value" : [0.4, 0.38, 0.35, 1]
+      },
+      {
+        "a" : "dark",
+        "b" : "light",
+        "c" : "h.x",
+        "id" : "base",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "id" : "warm",
+        "type" : "color",
+        "value" : [0.32, 0.27, 0.2, 1]
+      },
+      {
+        "a" : "tint.x",
+        "b" : 0.45,
+        "c" : 0,
+        "id" : "tintAmt",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : "base",
+        "b" : "warm",
+        "factor" : "tintAmt",
+        "id" : "final",
+        "mode" : "mix",
+        "type" : "blend"
+      },
+      {
+        "id" : "rough",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.8,
+        "outMin" : 0.95,
+        "type" : "remap",
+        "value" : "h.x"
+      },
+      {
+        "id" : "ao",
+        "inMax" : 0.5,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.6,
+        "type" : "remap",
+        "value" : "h.x"
+      },
+      {
+        "id" : "tiling",
+        "scale" : [4, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:ba80930dfba4b70071e6389c04286efb#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      }
+    ],
+    "output" : {
+      "baseColor" : "final.rgb",
+      "normal" : "nm.xyz",
+      "occlusion" : "ao",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

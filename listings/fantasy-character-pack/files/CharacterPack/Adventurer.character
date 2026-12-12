@@ -1,0 +1,74 @@
+{
+  "attachments" : [
+    {
+      "asset" : "CharacterPack/Gear/Adventurer Hair.meshbuild",
+      "bone" : "head",
+      "name" : "Hair",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Adventurer Tunic.meshbuild",
+      "bone" : "hips",
+      "name" : "Tunic",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Short Sword.meshbuild",
+      "bone" : "hand.R",
+      "name" : "Sword",
+      "position" : [0, -0.085, 0.02],
+      "rotation" : [70, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Backpack.meshbuild",
+      "bone" : "chest",
+      "name" : "Backpack",
+      "position" : [0, 0, -0.2],
+      "rotation" : [0, 0, 0],
+      "scale" : 1
+    },
+    {
+      "asset" : "CharacterPack/Gear/Bracer.meshbuild",
+      "bone" : "lowerArm.L",
+      "name" : "Bracer",
+      "position" : [0, -0.12, 0],
+      "rotation" : [0, 0, 0],
+      "scale" : 0.9
+    }
+  ],
+  "clips" : [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "attack",
+    "die"
+  ],
+  "colors" : {
+    "accent" : [0.32, 0.2, 0.12],
+    "body" : [0.18, 0.48, 0.46],
+    "eyes" : [0.15, 0.25, 0.12],
+    "legs" : [0.44, 0.32, 0.22],
+    "skin" : [0.86, 0.66, 0.5]
+  },
+  "defaultClip" : "idle",
+  "proportions" : {
+    "arms" : 1,
+    "head" : 1.1,
+    "height" : 1,
+    "legs" : 1,
+    "neck" : 1,
+    "tail" : 1,
+    "torso" : 1,
+    "width" : 1
+  },
+  "segments" : 8,
+  "smooth" : true,
+  "style" : "toy",
+  "template" : "humanoid"
+}

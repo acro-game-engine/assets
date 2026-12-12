@@ -1,0 +1,173 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [3, 1.5],
+        "type" : "uv"
+      },
+      {
+        "id" : "crust",
+        "texture" : "MaterialPack/Textures/Lava_Crust.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:23f2aabcfc54b9e50bc921f5a972f440#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "rn",
+        "normalMap" : true,
+        "texture" : "asset:ba80930dfba4b70071e6389c04286efb#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "a" : "nm.xyz",
+        "b" : "rn.xyz",
+        "c" : 0,
+        "id" : "nsum",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "flow",
+        "speed" : [0.02, 0.012],
+        "type" : "scrollUV",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "heat",
+        "texture" : "MaterialPack/Textures/Lava_Heat.proctex",
+        "type" : "texture",
+        "uv" : "flow"
+      },
+      {
+        "a" : "crust.x",
+        "b" : 0,
+        "c" : 0,
+        "id" : "crack",
+        "op" : "oneMinus",
+        "type" : "math"
+      },
+      {
+        "a" : 0.3,
+        "b" : 0.75,
+        "c" : "heat.x",
+        "id" : "hotSpots",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "a" : "crack",
+        "b" : "hotSpots",
+        "c" : 0,
+        "id" : "glowAmt",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "hot",
+        "type" : "color",
+        "value" : [6.5, 1.4, 0.15, 1]
+      },
+      {
+        "a" : "hot",
+        "b" : "glowAmt",
+        "c" : 0,
+        "id" : "glow",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : 0.5,
+        "b" : 0.9,
+        "c" : "heat.x",
+        "id" : "edge",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "a" : "edge",
+        "b" : 0.12,
+        "c" : 0,
+        "id" : "ember0",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : [0.6, 0.08, 0],
+        "b" : "ember0",
+        "c" : 0,
+        "id" : "ember",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : "glow",
+        "b" : "ember",
+        "c" : 0,
+        "id" : "emis",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "rock",
+        "type" : "color",
+        "value" : [0.022, 0.019, 0.018, 1]
+      },
+      {
+        "id" : "molten",
+        "type" : "color",
+        "value" : [0.25, 0.05, 0.01, 1]
+      },
+      {
+        "a" : "rock",
+        "b" : "molten",
+        "c" : "crack",
+        "id" : "base",
+        "op" : "lerp",
+        "type" : "math"
+      },
+      {
+        "a" : 0.9,
+        "b" : 0.5,
+        "c" : "crack",
+        "id" : "rough",
+        "op" : "lerp",
+        "type" : "math"
+      }
+    ],
+    "output" : {
+      "baseColor" : "base.rgb",
+      "emissive" : "emis.rgb",
+      "normal" : "nsum.xyz",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

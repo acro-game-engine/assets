@@ -1,0 +1,123 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "color" : [0.56, 0.37, 0.22],
+      "deform" : [
+        {
+          "noise" : {
+            "amount" : 0.006,
+            "scale" : 0.1,
+            "seed" : 3
+          }
+        }
+      ],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Shaft",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.25, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 8,
+      "shape" : "cylinder",
+      "size" : [0.04, 1.55, 0.04],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.36, 0.23, 0.14],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Claw",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0.04, 1.06, 0],
+      "repeat" : {
+        "count" : 3,
+        "offset" : [0, 0, 0],
+        "radial" : {
+          "angle" : 360,
+          "axis" : "y",
+          "radius" : 0
+        }
+      },
+      "rotation" : [0, 0, -20],
+      "roughness" : 0.8,
+      "segments" : 6,
+      "shape" : "cone",
+      "size" : [0.025, 0.16, 0.025],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.5, 0.85, 1],
+      "glow" : [0.4, 0.8, 1],
+      "glowStrength" : 3,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Crystal",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 1.12, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.5,
+      "segments" : 24,
+      "shape" : "pyramid",
+      "size" : [0.09, 0.2, 0.09],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.5, 0.85, 1],
+      "glow" : [0.4, 0.8, 1],
+      "glowStrength" : 3,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Crystal Base",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0.99, 0],
+      "rotation" : [180, 0, 0],
+      "roughness" : 0.5,
+      "segments" : 24,
+      "shape" : "pyramid",
+      "size" : [0.09, 0.08, 0.09],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.5, 0.2, 0.5],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Wrap",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 8,
+      "shape" : "cylinder",
+      "size" : [0.05, 0.12, 0.05],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

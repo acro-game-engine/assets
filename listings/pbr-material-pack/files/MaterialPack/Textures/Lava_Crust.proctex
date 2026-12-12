@@ -1,0 +1,18 @@
+{
+  "angle" : 0,
+  "colorA" : [1, 1, 1],
+  "colorB" : [1, 1, 1],
+  "colorC" : [0, 0, 0],
+  "columns" : 8,
+  "fraction" : 0.5,
+  "generator" : "cells",
+  "height" : 1024,
+  "margin" : 0.07,
+  "normalStrength" : 5,
+  "octaves" : 4,
+  "rows" : 8,
+  "scale" : 5,
+  "seed" : 91,
+  "variation" : 0.25,
+  "width" : 1024
+}

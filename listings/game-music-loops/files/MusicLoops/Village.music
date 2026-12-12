@@ -1,0 +1,1496 @@
+{
+  "arrangement": [
+    "square",
+    "market",
+    "evening"
+  ],
+  "genre": "pop",
+  "key": "F",
+  "master": {
+    "reverbMix": 0.18,
+    "reverbSize": 0.45,
+    "volume": 0.9
+  },
+  "mood": "happy",
+  "sampleRate": 44100,
+  "scale": "major",
+  "sections": [
+    {
+      "bars": 16,
+      "chordBeats": 3,
+      "name": "square",
+      "progression": "I vi IV V7 I vi ii V7 IV I ii V7 I vi ii7 V7",
+      "tracks": {
+        "Accordion": {
+          "notes": [
+            {
+              "length": 0.95,
+              "pitch": "A3",
+              "start": 0,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 1,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 2,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.425,
+              "pitch": "F4",
+              "start": 3,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.475,
+              "pitch": "E4",
+              "start": 4.5,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 5,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "D4",
+              "start": 6,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 8,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "E4",
+              "start": 9,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 11,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "A3",
+              "start": 12,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 13,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 14,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "A4",
+              "start": 15,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 17,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 18,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 19,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 20,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "E4",
+              "start": 21,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 24,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 25,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb4",
+              "start": 26,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "A4",
+              "start": 27,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 29,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.425,
+              "pitch": "G4",
+              "start": 30,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.475,
+              "pitch": "A4",
+              "start": 31.5,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb4",
+              "start": 32,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "G4",
+              "start": 33,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 35,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 36,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 37,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "A3",
+              "start": 38,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "D4",
+              "start": 39,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 41,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb3",
+              "start": 42,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 43,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 44,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "E4",
+              "start": 45,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 47,
+              "velocity": 0.75
+            }
+          ]
+        },
+        "Fiddle": {
+          "mute": true
+        },
+        "Glock": {
+          "mute": true
+        }
+      }
+    },
+    {
+      "bars": 16,
+      "chordBeats": 3,
+      "name": "market",
+      "progression": "IV V7 I vi IV V7 I I",
+      "tracks": {
+        "Accordion": {
+          "notes": [
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 0,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 1,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 2,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 3,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 4,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 5,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "A4",
+              "start": 6,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 8,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "D4",
+              "start": 9,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "A3",
+              "start": 11,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb3",
+              "start": 12,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 13,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 14,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 15,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 16,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb4",
+              "start": 17,
+              "velocity": 0.75
+            },
+            {
+              "length": 2.85,
+              "pitch": "A4",
+              "start": 18,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 21,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 22,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "C4",
+              "start": 23,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 24,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 25,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 26,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 27,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 28,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 29,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "A4",
+              "start": 30,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 32,
+              "velocity": 0.83
+            },
+            {
+              "length": 1.9,
+              "pitch": "D4",
+              "start": 33,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "A3",
+              "start": 35,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb3",
+              "start": 36,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "D4",
+              "start": 37,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "F4",
+              "start": 38,
+              "velocity": 0.75
+            },
+            {
+              "length": 0.95,
+              "pitch": "E4",
+              "start": 39,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "G4",
+              "start": 40,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "Bb4",
+              "start": 41,
+              "velocity": 0.75
+            },
+            {
+              "length": 1.9,
+              "pitch": "A4",
+              "start": 42,
+              "velocity": 0.83
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 44,
+              "velocity": 0.83
+            },
+            {
+              "length": 2.85,
+              "pitch": "F4",
+              "start": 45,
+              "velocity": 0.83
+            }
+          ]
+        },
+        "Fiddle": {
+          "mute": true
+        }
+      }
+    },
+    {
+      "bars": 16,
+      "chordBeats": 3,
+      "name": "evening",
+      "progression": "vi vi IV IV I I V V",
+      "tracks": {
+        "Accordion": {
+          "mute": true
+        },
+        "Drums": {
+          "pattern": {
+            "kind": "drums",
+            "style": "sparse"
+          }
+        },
+        "Fiddle": {
+          "notes": [
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 0,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 1,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "F5",
+              "start": 2,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.425,
+              "pitch": "E5",
+              "start": 3,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 4.5,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 5,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.9,
+              "pitch": "F5",
+              "start": 6,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 8,
+              "velocity": 0.78
+            },
+            {
+              "length": 2.85,
+              "pitch": "Bb4",
+              "start": 9,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 12,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "F5",
+              "start": 13,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 14,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.425,
+              "pitch": "G5",
+              "start": 15,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.475,
+              "pitch": "F5",
+              "start": 16.5,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 17,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.9,
+              "pitch": "E5",
+              "start": 18,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 20,
+              "velocity": 0.78
+            },
+            {
+              "length": 2.85,
+              "pitch": "E5",
+              "start": 21,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 24,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 25,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "F5",
+              "start": 26,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.425,
+              "pitch": "E5",
+              "start": 27,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.475,
+              "pitch": "D5",
+              "start": 28.5,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "A4",
+              "start": 29,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.9,
+              "pitch": "F5",
+              "start": 30,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "D5",
+              "start": 32,
+              "velocity": 0.78
+            },
+            {
+              "length": 2.85,
+              "pitch": "Bb4",
+              "start": 33,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 36,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "F5",
+              "start": 37,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "A5",
+              "start": 38,
+              "velocity": 0.7
+            },
+            {
+              "length": 1.425,
+              "pitch": "G5",
+              "start": 39,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.475,
+              "pitch": "F5",
+              "start": 40.5,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 41,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "G5",
+              "start": 42,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "E5",
+              "start": 43,
+              "velocity": 0.7
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 44,
+              "velocity": 0.78
+            },
+            {
+              "length": 1.9,
+              "pitch": "Bb4",
+              "start": 45,
+              "velocity": 0.78
+            },
+            {
+              "length": 0.95,
+              "pitch": "C5",
+              "start": 47,
+              "velocity": 0.7
+            }
+          ]
+        },
+        "Glock": {
+          "mute": true
+        },
+        "Guitar": {
+          "pattern": {
+            "kind": "arpeggio",
+            "octave": 3,
+            "rate": 1,
+            "style": "up"
+          }
+        }
+      }
+    }
+  ],
+  "seed": 303,
+  "swing": 0,
+  "tempo": 112.5,
+  "timeSignature": [
+    3,
+    4
+  ],
+  "tracks": [
+    {
+      "instrument": "bass",
+      "name": "Bass",
+      "pattern": {
+        "kind": "bass",
+        "octave": 2,
+        "rate": 3,
+        "style": "root"
+      },
+      "samples": {
+        "preset": "Upright Bass (VSCO 2 CE)",
+        "program": 32,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "F1",
+            "release": 0.25,
+            "root": "E1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass E1.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "G#1",
+            "low": "F#1",
+            "release": 0.25,
+            "root": "G1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass G1.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "C2",
+            "low": "A1",
+            "release": 0.25,
+            "root": "A#1",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass As1.ogg",
+            "tune": -7
+          },
+          {
+            "gain": 4,
+            "high": "E2",
+            "low": "C#2",
+            "release": 0.25,
+            "root": "D2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass D2.ogg",
+            "tune": -16
+          },
+          {
+            "gain": 4,
+            "high": "G2",
+            "low": "F2",
+            "release": 0.25,
+            "root": "F#2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Fs2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "B2",
+            "low": "G#2",
+            "release": 0.25,
+            "root": "A2",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass A2.ogg",
+            "tune": -9
+          },
+          {
+            "gain": 4,
+            "high": "D3",
+            "low": "C3",
+            "release": 0.25,
+            "root": "C#3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Cs3.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F#3",
+            "low": "D#3",
+            "release": 0.25,
+            "root": "E3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass E3.ogg",
+            "tune": 3
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G3",
+            "release": 0.25,
+            "root": "G#3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass Gs3.ogg"
+          },
+          {
+            "gain": 4,
+            "low": "A#3",
+            "release": 0.25,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Upright Bass/UprightBass B3.ogg"
+          }
+        ]
+      },
+      "volume": 0.875
+    },
+    {
+      "instrument": "pluck",
+      "name": "Guitar",
+      "pan": -0.25,
+      "pattern": {
+        "kind": "chords",
+        "rate": 1,
+        "style": "offbeat"
+      },
+      "reverb": 0.2,
+      "samples": {
+        "preset": "Nylon Guitar (FreePats Spanish Classical Guitar)",
+        "program": 24,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "G#1",
+            "release": 0.3,
+            "root": "G1",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar G1.ogg",
+            "tune": -9
+          },
+          {
+            "gain": 4,
+            "high": "B1",
+            "low": "A1",
+            "release": 0.3,
+            "root": "A#1",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar As1.ogg",
+            "tune": -7
+          },
+          {
+            "gain": 4,
+            "high": "D2",
+            "low": "C2",
+            "release": 0.3,
+            "root": "C#2",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar Cs2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "F2",
+            "low": "D#2",
+            "release": 0.3,
+            "root": "E2",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar E2.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A2",
+            "low": "F#2",
+            "release": 0.3,
+            "root": "G2",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar G2.ogg",
+            "tune": -9
+          },
+          {
+            "gain": 4,
+            "high": "C3",
+            "low": "A#2",
+            "release": 0.3,
+            "root": "B2",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar B2.ogg",
+            "tune": -8
+          },
+          {
+            "gain": 4,
+            "high": "D#3",
+            "low": "C#3",
+            "release": 0.3,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar D3.ogg",
+            "tune": -5
+          },
+          {
+            "gain": 4,
+            "high": "F#3",
+            "low": "E3",
+            "release": 0.3,
+            "root": "F3",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar F3.ogg",
+            "tune": -4
+          },
+          {
+            "gain": 4,
+            "high": "A3",
+            "low": "G3",
+            "release": 0.3,
+            "root": "G#3",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar Gs3.ogg",
+            "tune": -8
+          },
+          {
+            "gain": 4,
+            "high": "C4",
+            "low": "A#3",
+            "release": 0.3,
+            "root": "B3",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar B3.ogg",
+            "tune": -13
+          },
+          {
+            "gain": 4,
+            "high": "D#4",
+            "low": "C#4",
+            "release": 0.3,
+            "root": "D4",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar D4.ogg",
+            "tune": -8
+          },
+          {
+            "gain": 4,
+            "high": "G4",
+            "low": "E4",
+            "release": 0.3,
+            "root": "F4",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar F4.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A#4",
+            "low": "G#4",
+            "release": 0.3,
+            "root": "A4",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar A4.ogg",
+            "tune": -3
+          },
+          {
+            "gain": 4,
+            "high": "C#5",
+            "low": "B4",
+            "release": 0.3,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar C5.ogg",
+            "tune": -10
+          },
+          {
+            "gain": 4,
+            "high": "E5",
+            "low": "D5",
+            "release": 0.3,
+            "root": "D#5",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar Ds5.ogg",
+            "tune": -4
+          },
+          {
+            "gain": 4,
+            "high": "G5",
+            "low": "F5",
+            "release": 0.3,
+            "root": "F#5",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar Fs5.ogg"
+          },
+          {
+            "gain": 4,
+            "high": "A#5",
+            "low": "G#5",
+            "release": 0.3,
+            "root": "A5",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar A5.ogg",
+            "tune": -9
+          },
+          {
+            "gain": 4,
+            "low": "B5",
+            "release": 0.3,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Nylon Guitar/NylonGuitar C6.ogg",
+            "tune": -6
+          }
+        ]
+      },
+      "volume": 0.656
+    },
+    {
+      "instrument": "bell",
+      "name": "Glock",
+      "pan": 0.35,
+      "pattern": {
+        "kind": "arpeggio",
+        "octave": 6,
+        "rate": 1,
+        "style": "up"
+      },
+      "reverb": 0.35,
+      "samples": {
+        "preset": "Glockenspiel (VSCO 2 CE)",
+        "program": 9,
+        "zones": [
+          {
+            "gain": 4,
+            "high": "A5",
+            "release": 0.8,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel G5.ogg",
+            "tune": -8
+          },
+          {
+            "gain": 4,
+            "high": "D#6",
+            "low": "A#5",
+            "release": 0.8,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel C6.ogg",
+            "tune": -12
+          },
+          {
+            "gain": 4,
+            "high": "A6",
+            "low": "E6",
+            "release": 0.8,
+            "root": "G6",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel G6.ogg",
+            "tune": -12
+          },
+          {
+            "gain": 4,
+            "high": "D#7",
+            "low": "A#6",
+            "release": 0.8,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel C7.ogg",
+            "tune": -15
+          },
+          {
+            "gain": 4,
+            "high": "A7",
+            "low": "E7",
+            "release": 0.8,
+            "root": "G7",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel G7.ogg",
+            "tune": -16
+          },
+          {
+            "gain": 4,
+            "low": "A#7",
+            "release": 0.8,
+            "root": "C8",
+            "sample": "MusicLoops/Instruments/Glockenspiel/Glockenspiel C8.ogg",
+            "tune": -24
+          }
+        ]
+      },
+      "volume": 0.438
+    },
+    {
+      "instrument": "organ",
+      "name": "Accordion",
+      "pan": 0.1,
+      "pattern": {
+        "kind": "none",
+        "octave": -1
+      },
+      "reverb": 0.25,
+      "samples": {
+        "preset": "Accordion (FreePats Button Accordion HN)",
+        "program": 21,
+        "zones": [
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "C3",
+            "loop": true,
+            "loopEnd": 46337,
+            "loopStart": 20046,
+            "release": 0.15,
+            "root": "B2",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion B2.ogg",
+            "tune": -23
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "E3",
+            "loop": true,
+            "loopEnd": 58014,
+            "loopStart": 22735,
+            "low": "C#3",
+            "release": 0.15,
+            "root": "D3",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion D3.ogg",
+            "tune": -29
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "G3",
+            "loop": true,
+            "loopEnd": 61190,
+            "loopStart": 25405,
+            "low": "F3",
+            "release": 0.15,
+            "root": "F#3",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion Fs3.ogg",
+            "tune": -7
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A#3",
+            "loop": true,
+            "loopEnd": 63808,
+            "loopStart": 35648,
+            "low": "G#3",
+            "release": 0.15,
+            "root": "A3",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion A3.ogg",
+            "tune": -22
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "D4",
+            "loop": true,
+            "loopEnd": 62024,
+            "loopStart": 35304,
+            "low": "B3",
+            "release": 0.15,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion C4.ogg",
+            "tune": -17
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "F4",
+            "loop": true,
+            "loopEnd": 56050,
+            "loopStart": 29627,
+            "low": "D#4",
+            "release": 0.15,
+            "root": "E4",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion E4.ogg",
+            "tune": -14
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A4",
+            "loop": true,
+            "loopEnd": 58843,
+            "loopStart": 31510,
+            "low": "F#4",
+            "release": 0.15,
+            "root": "G4",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion G4.ogg",
+            "tune": -18
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "C5",
+            "loop": true,
+            "loopEnd": 56663,
+            "loopStart": 29611,
+            "low": "A#4",
+            "release": 0.15,
+            "root": "B4",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion B4.ogg",
+            "tune": -14
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "E5",
+            "loop": true,
+            "loopEnd": 53711,
+            "loopStart": 18741,
+            "low": "C#5",
+            "release": 0.15,
+            "root": "D5",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion D5.ogg",
+            "tune": -15
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 56688,
+            "loopStart": 17117,
+            "low": "F5",
+            "release": 0.15,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Accordion/Accordion G5.ogg",
+            "tune": -8
+          }
+        ]
+      },
+      "volume": 0.875
+    },
+    {
+      "instrument": "strings",
+      "name": "Fiddle",
+      "pan": -0.05,
+      "pattern": {
+        "kind": "none"
+      },
+      "reverb": 0.35,
+      "samples": {
+        "preset": "Solo Violin (VSCO 2 CE)",
+        "program": 40,
+        "zones": [
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A3",
+            "loop": true,
+            "loopEnd": 78791,
+            "loopStart": 26537,
+            "release": 0.35,
+            "root": "G3",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin G3.ogg",
+            "tune": 3
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "D4",
+            "loop": true,
+            "loopEnd": 88363,
+            "loopStart": 44111,
+            "low": "A#3",
+            "release": 0.35,
+            "root": "C4",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin C4.ogg"
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "F4",
+            "loop": true,
+            "loopEnd": 92598,
+            "loopStart": 37049,
+            "low": "D#4",
+            "release": 0.35,
+            "root": "E4",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin E4.ogg"
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A4",
+            "loop": true,
+            "loopEnd": 90531,
+            "loopStart": 40605,
+            "low": "F#4",
+            "release": 0.35,
+            "root": "G4",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin G4.ogg",
+            "tune": -4
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "D5",
+            "loop": true,
+            "loopEnd": 147392,
+            "loopStart": 100108,
+            "low": "A#4",
+            "release": 0.35,
+            "root": "C5",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin C5.ogg"
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "F5",
+            "loop": true,
+            "loopEnd": 94452,
+            "loopStart": 26479,
+            "low": "D#5",
+            "release": 0.35,
+            "root": "E5",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin E5.ogg",
+            "tune": -20
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A5",
+            "loop": true,
+            "loopEnd": 83949,
+            "loopStart": 40579,
+            "low": "F#5",
+            "release": 0.35,
+            "root": "G5",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin G5.ogg",
+            "tune": -6
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "D6",
+            "loop": true,
+            "loopEnd": 105133,
+            "loopStart": 44112,
+            "low": "A#5",
+            "release": 0.35,
+            "root": "C6",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin C6.ogg",
+            "tune": -8
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "F6",
+            "loop": true,
+            "loopEnd": 81618,
+            "loopStart": 41678,
+            "low": "D#6",
+            "release": 0.35,
+            "root": "E6",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin E6.ogg",
+            "tune": -21
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "high": "A6",
+            "loop": true,
+            "loopEnd": 207367,
+            "loopStart": 157219,
+            "low": "F#6",
+            "release": 0.35,
+            "root": "G6",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin G6.ogg",
+            "tune": 22
+          },
+          {
+            "attack": 0.03,
+            "gain": 4,
+            "loop": true,
+            "loopEnd": 101478,
+            "loopStart": 33595,
+            "low": "A#6",
+            "release": 0.35,
+            "root": "C7",
+            "sample": "MusicLoops/Instruments/Solo Violin/SoloViolin C7.ogg",
+            "tune": -11
+          }
+        ]
+      },
+      "volume": 0.802
+    },
+    {
+      "instrument": "drums",
+      "name": "Drums",
+      "pattern": {
+        "kind": "drums",
+        "style": "waltz"
+      },
+      "samples": {
+        "drums": {
+          "clap": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/clap.ogg"
+          },
+          "closedHat": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/closedHat.ogg"
+          },
+          "crash": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/crash.ogg"
+          },
+          "highTom": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/highTom.ogg"
+          },
+          "kick": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/kick.ogg"
+          },
+          "lowTom": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/lowTom.ogg"
+          },
+          "midTom": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/midTom.ogg",
+            "tune": 300
+          },
+          "openHat": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/openHat.ogg"
+          },
+          "pedalHat": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/pedalHat.ogg"
+          },
+          "ride": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/ride.ogg"
+          },
+          "rim": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/rim.ogg"
+          },
+          "snare": {
+            "gain": 4,
+            "sample": "MusicLoops/Instruments/Drum Kit/snare.ogg"
+          }
+        },
+        "preset": "Drum Kit (VCSL)",
+        "program": 0
+      },
+      "volume": 0.656
+    }
+  ]
+}

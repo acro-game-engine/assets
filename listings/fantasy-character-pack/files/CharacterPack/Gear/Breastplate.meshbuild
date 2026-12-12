@@ -1,0 +1,108 @@
+{
+  "animations" : [],
+  "parts" : [
+    {
+      "axis" : "y",
+      "color" : [0.72, 0.74, 0.78],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Plate",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, 0, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "sections" : [
+        {
+          "at" : -0.2,
+          "roundness" : 1.6,
+          "size" : [0.32, 0.22]
+        },
+        {
+          "at" : 0,
+          "roundness" : 1.6,
+          "size" : [0.38, 0.27]
+        },
+        {
+          "at" : 0.18,
+          "roundness" : 1.6,
+          "size" : [0.4, 0.26]
+        },
+        {
+          "at" : 0.24,
+          "roundness" : 1.6,
+          "size" : [0.22, 0.18]
+        }
+      ],
+      "segments" : 24,
+      "shape" : "loft",
+      "size" : [1, 1, 1],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.3, 0.18, 0.1],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Belt",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, -0.22, 0],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 16,
+      "shape" : "cylinder",
+      "size" : [0.34, 0.06, 0.24],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.95, 0.74, 0.3],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0.7,
+      "name" : "Buckle",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, -0.22, 0.12],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.35,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.06, 0.05, 0.02],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    },
+    {
+      "color" : [0.72, 0.15, 0.13],
+      "glow" : [0, 0, 0],
+      "glowStrength" : 1,
+      "material" : "",
+      "metallic" : 0,
+      "name" : "Tabard",
+      "opacity" : 1,
+      "parent" : "",
+      "position" : [0, -0.05, 0.135],
+      "rotation" : [0, 0, 0],
+      "roughness" : 0.8,
+      "segments" : 24,
+      "shape" : "box",
+      "size" : [0.2, 0.34, 0.02],
+      "texture" : "",
+      "textureScale" : [1, 1],
+      "thickness" : 0.1,
+      "worldUV" : false
+    }
+  ]
+}

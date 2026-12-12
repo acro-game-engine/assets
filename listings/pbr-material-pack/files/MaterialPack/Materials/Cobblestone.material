@@ -1,0 +1,91 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [4, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "c",
+        "texture" : "MaterialPack/Textures/Cobble.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "g",
+        "texture" : "MaterialPack/Textures/Grime.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "a" : "c.rgb",
+        "b" : "g.rgb",
+        "factor" : 0.6,
+        "id" : "dirty",
+        "mode" : "overlay",
+        "type" : "blend"
+      },
+      {
+        "a" : 0.02,
+        "b" : 0.12,
+        "c" : "c.x",
+        "id" : "gap",
+        "op" : "smoothstep",
+        "type" : "math"
+      },
+      {
+        "id" : "rough",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.72,
+        "outMin" : 1,
+        "type" : "remap",
+        "value" : "gap"
+      },
+      {
+        "id" : "ao",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.35,
+        "type" : "remap",
+        "value" : "gap"
+      },
+      {
+        "id" : "nm",
+        "normalMap" : true,
+        "texture" : "asset:5abd99198632ddd99f29cf0f9e1d3db3#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      }
+    ],
+    "output" : {
+      "baseColor" : "dirty.rgb",
+      "normal" : "nm.xyz",
+      "occlusion" : "ao",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

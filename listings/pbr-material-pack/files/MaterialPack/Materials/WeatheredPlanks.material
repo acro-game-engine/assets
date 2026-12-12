@@ -1,0 +1,148 @@
+{
+  "addressMode" : "repeat",
+  "alphaCutoff" : 0.5,
+  "alphaMode" : "opaque",
+  "baseColor" : [0.8, 0.8, 0.8, 1],
+  "checker" : false,
+  "doubleSided" : false,
+  "emissive" : 0,
+  "emissiveColor" : [0, 0, 0],
+  "emissiveStrength" : 1,
+  "filter" : "linear",
+  "graph" : {
+    "nodes" : [
+      {
+        "id" : "tiling",
+        "scale" : [1, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "p",
+        "texture" : "MaterialPack/Textures/Planks_Layout.proctex",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "gt",
+        "scale" : [2, 1],
+        "type" : "uv"
+      },
+      {
+        "id" : "w",
+        "texture" : "MaterialPack/Textures/Wood_Weathered.proctex",
+        "type" : "texture",
+        "uv" : "gt"
+      },
+      {
+        "id" : "pv",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.15,
+        "type" : "remap",
+        "value" : "p.x"
+      },
+      {
+        "a" : "w.rgb",
+        "b" : "pv",
+        "c" : 0,
+        "id" : "shade0",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "ft",
+        "scale" : [1, 2],
+        "type" : "uv"
+      },
+      {
+        "id" : "fib",
+        "texture" : "MaterialPack/Textures/Brushed.proctex",
+        "type" : "texture",
+        "uv" : "ft"
+      },
+      {
+        "id" : "fibShade",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 1.1,
+        "outMin" : 0.7,
+        "type" : "remap",
+        "value" : "fib.x"
+      },
+      {
+        "a" : "shade0",
+        "b" : "fibShade",
+        "c" : 0,
+        "id" : "shade",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "a" : "shade",
+        "b" : 1,
+        "c" : 0,
+        "id" : "dirty",
+        "op" : "multiply",
+        "type" : "math"
+      },
+      {
+        "id" : "pn",
+        "normalMap" : true,
+        "texture" : "asset:a0c461c55946bcdee92a71a94ca2a446#normal",
+        "type" : "texture",
+        "uv" : "tiling"
+      },
+      {
+        "id" : "wn",
+        "normalMap" : true,
+        "texture" : "asset:f7588ef9043a974c6a8fcd19953b2406#normal",
+        "type" : "texture",
+        "uv" : "gt"
+      },
+      {
+        "a" : "pn.xyz",
+        "b" : "wn.xyz",
+        "c" : 0,
+        "id" : "nsum",
+        "op" : "add",
+        "type" : "math"
+      },
+      {
+        "id" : "ao",
+        "inMax" : 0.5,
+        "inMin" : 0,
+        "outMax" : 1,
+        "outMin" : 0.3,
+        "type" : "remap",
+        "value" : "p.x"
+      },
+      {
+        "id" : "rough",
+        "inMax" : 1,
+        "inMin" : 0,
+        "outMax" : 0.82,
+        "outMin" : 0.95,
+        "type" : "remap",
+        "value" : "fib.x"
+      }
+    ],
+    "output" : {
+      "baseColor" : "dirty.rgb",
+      "normal" : "nsum.xyz",
+      "occlusion" : "ao",
+      "roughness" : "rough"
+    }
+  },
+  "metallic" : 0,
+  "mipFilter" : "linear",
+  "normalScale" : 1,
+  "occlusionStrength" : 1,
+  "roughness" : 0.5,
+  "shading" : "pbr",
+  "shininess" : 48,
+  "specular" : 0.35,
+  "uvOffset" : [0, 0],
+  "uvRotation" : 0,
+  "uvScale" : [1, 1]
+}

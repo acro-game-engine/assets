@@ -1,0 +1,1064 @@
+{
+  "cellSize" : [4, 4, 4],
+  "cells" : [
+    {
+      "at" : [3, 0, 4],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 0, 4],
+      "layer" : "corners",
+      "piece" : "Wall Corner Outer",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 0, 1],
+      "layer" : "walls",
+      "piece" : "Archway",
+      "rotation" : 90
+    },
+    {
+      "at" : [5, 0, 1],
+      "layer" : "walls",
+      "piece" : "Wall"
+    },
+    {
+      "at" : [5, 0, 1],
+      "layer" : "walls 2",
+      "piece" : "Wall Torch",
+      "rotation" : 180
+    },
+    {
+      "at" : [8, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 0, 2],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 270
+    },
+    {
+      "at" : [8, 0, 3],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner"
+    },
+    {
+      "at" : [8, 0, 3],
+      "layer" : "walls 2",
+      "piece" : "Cell Bars",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 0, 5],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 2],
+      "layer" : "walls",
+      "piece" : "Wall Torch"
+    },
+    {
+      "at" : [1, 0, 0],
+      "layer" : "walls",
+      "piece" : "Doorway",
+      "rotation" : 180
+    },
+    {
+      "at" : [1, 0, 6],
+      "layer" : "walls",
+      "piece" : "Wall Torch"
+    },
+    {
+      "at" : [2, 0, 5],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [1, 0, 3],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [1, 0, 3],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [6, 0, 2],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 0, 6],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 0, 6],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [8, 0, 2],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 0, 1],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 4],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 180
+    },
+    {
+      "at" : [2, 0, 4],
+      "layer" : "corners",
+      "piece" : "Wall Corner Outer"
+    },
+    {
+      "at" : [1, 0, 2],
+      "layer" : "walls",
+      "piece" : "Archway"
+    },
+    {
+      "at" : [0, 0, 4],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 180
+    },
+    {
+      "at" : [6, 0, 1],
+      "layer" : "walls",
+      "piece" : "Doorway",
+      "rotation" : 270
+    },
+    {
+      "at" : [7, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 180
+    },
+    {
+      "at" : [7, 0, 3],
+      "layer" : "walls",
+      "piece" : "Wall"
+    },
+    {
+      "at" : [7, 0, 3],
+      "layer" : "walls 2",
+      "piece" : "Cell Bars",
+      "rotation" : 180
+    },
+    {
+      "at" : [3, 0, 2],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner"
+    },
+    {
+      "at" : [4, 0, 1],
+      "layer" : "walls",
+      "piece" : "Wall Torch"
+    },
+    {
+      "at" : [4, 0, 1],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 180
+    },
+    {
+      "at" : [3, 0, 5],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 0, 5],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 180
+    },
+    {
+      "at" : [8, 0, 1],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 90
+    },
+    {
+      "at" : [2, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 180
+    },
+    {
+      "at" : [1, 0, 4],
+      "layer" : "walls",
+      "piece" : "Archway",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 0, 6],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 6],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner"
+    },
+    {
+      "at" : [6, 0, 0],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 180
+    },
+    {
+      "at" : [6, 0, 3],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 270
+    },
+    {
+      "at" : [6, 0, 3],
+      "layer" : "walls 2",
+      "piece" : "Cell Bars",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 1, 7],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 1, 8],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 90
+    },
+    {
+      "at" : [2, 1, 7],
+      "layer" : "corners",
+      "piece" : "Wall Corner Outer",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 7],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 7],
+      "layer" : "corners",
+      "piece" : "Wall Corner Outer",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 1, 9],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 1, 6],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 180
+    },
+    {
+      "at" : [2, 1, 9],
+      "layer" : "walls",
+      "piece" : "Wall"
+    },
+    {
+      "at" : [3, 1, 9],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner"
+    },
+    {
+      "at" : [2, 1, 6],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 6],
+      "layer" : "walls",
+      "piece" : "Wall",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 6],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [1, 1, 6],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 1, 8],
+      "layer" : "walls",
+      "piece" : "Wall Torch",
+      "rotation" : 270
+    },
+    {
+      "at" : [1, 1, 9],
+      "layer" : "walls",
+      "piece" : "Wall Torch"
+    },
+    {
+      "at" : [3, 1, 5],
+      "layer" : "walls",
+      "piece" : "Wall Corner Inner",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 5],
+      "layer" : "walls 2",
+      "piece" : "Wall",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 0, 0],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 0, 2],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [0, 0, 5],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 0, 6],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [1, 0, 0],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [1, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [1, 0, 2],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [1, 0, 3],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [1, 0, 4],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [1, 0, 5],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [1, 0, 6],
+      "piece" : "Floor Cracked"
+    },
+    {
+      "at" : [2, 0, 0],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [2, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [2, 0, 2],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 4],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 5],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 6],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 0, 0],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [3, 0, 1],
+      "piece" : "Floor Cracked",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 0, 2],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 0, 4],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [4, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [5, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [6, 0, 0],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [6, 0, 1],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [6, 0, 2],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [6, 0, 3],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [7, 0, 0],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [7, 0, 2],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [7, 0, 3],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [8, 0, 0],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [8, 0, 1],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [8, 0, 2],
+      "piece" : "Floor Cracked"
+    },
+    {
+      "at" : [8, 0, 3],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 1, 6],
+      "piece" : "Floor Cracked",
+      "rotation" : 270
+    },
+    {
+      "at" : [0, 1, 7],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [0, 1, 8],
+      "piece" : "Floor Cracked"
+    },
+    {
+      "at" : [0, 1, 9],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [1, 1, 6],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [1, 1, 7],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [1, 1, 8],
+      "piece" : "Floor"
+    },
+    {
+      "at" : [1, 1, 9],
+      "piece" : "Floor Cracked"
+    },
+    {
+      "at" : [2, 1, 6],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 1, 7],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [2, 1, 8],
+      "piece" : "Floor Cracked"
+    },
+    {
+      "at" : [2, 1, 9],
+      "piece" : "Floor",
+      "rotation" : 180
+    },
+    {
+      "at" : [3, 1, 7],
+      "piece" : "Floor",
+      "rotation" : 90
+    },
+    {
+      "at" : [3, 1, 8],
+      "piece" : "Floor",
+      "rotation" : 270
+    },
+    {
+      "at" : [7, 0, 1],
+      "piece" : "Floor Grate"
+    },
+    {
+      "at" : [0, 0, 4],
+      "piece" : "Floor Grate"
+    },
+    {
+      "at" : [3, 1, 9],
+      "piece" : "Floor Grate"
+    },
+    {
+      "at" : [3, 0, 5],
+      "piece" : "Stairs"
+    },
+    {
+      "at" : [1, 0, 0],
+      "piece" : "Door",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 0, 6],
+      "piece" : "Ceiling"
+    },
+    {
+      "at" : [1, 0, 6],
+      "piece" : "Ceiling"
+    },
+    {
+      "at" : [2, 0, 6],
+      "piece" : "Ceiling"
+    },
+    {
+      "at" : [1, 0, 1],
+      "piece" : "Pillar"
+    },
+    {
+      "at" : [2, 0, 1],
+      "piece" : "Pillar"
+    },
+    {
+      "at" : [0, 0, 0],
+      "piece" : "Brazier"
+    },
+    {
+      "at" : [3, 0, 2],
+      "piece" : "Brazier"
+    },
+    {
+      "at" : [3, 0, 0],
+      "piece" : "Barrel (Corner)",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 0, 2],
+      "piece" : "Crate (Corner)",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 0],
+      "piece" : "Chest (Wall)",
+      "rotation" : 180
+    },
+    {
+      "at" : [6, 0, 3],
+      "piece" : "Bones (Corner)",
+      "rotation" : 270
+    },
+    {
+      "at" : [8, 0, 3],
+      "piece" : "Bones",
+      "rotation" : 90
+    },
+    {
+      "at" : [7, 0, 3],
+      "piece" : "Barrel (Corner)"
+    },
+    {
+      "at" : [8, 0, 0],
+      "piece" : "Crate (Corner)",
+      "rotation" : 90
+    },
+    {
+      "at" : [6, 0, 0],
+      "piece" : "Barrel (Corner)",
+      "rotation" : 180
+    },
+    {
+      "at" : [6, 0, 2],
+      "piece" : "Brazier"
+    },
+    {
+      "at" : [1, 0, 5],
+      "piece" : "Pillar"
+    },
+    {
+      "at" : [2, 0, 6],
+      "piece" : "Chest (Wall)"
+    },
+    {
+      "at" : [0, 0, 6],
+      "piece" : "Bones (Corner)",
+      "rotation" : 270
+    },
+    {
+      "at" : [2, 0, 4],
+      "piece" : "Brazier"
+    },
+    {
+      "at" : [3, 0, 4],
+      "piece" : "Barrel (Corner)",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 0, 5],
+      "piece" : "Crate (Corner)",
+      "rotation" : 180
+    },
+    {
+      "at" : [1, 1, 8],
+      "piece" : "Brazier"
+    },
+    {
+      "at" : [2, 1, 9],
+      "piece" : "Chest (Wall)"
+    },
+    {
+      "at" : [0, 1, 9],
+      "piece" : "Crate (Corner)",
+      "rotation" : 270
+    },
+    {
+      "at" : [3, 1, 7],
+      "piece" : "Barrel (Corner)",
+      "rotation" : 90
+    },
+    {
+      "at" : [0, 1, 6],
+      "piece" : "Barrel (Corner)",
+      "rotation" : 180
+    },
+    {
+      "at" : [2, 1, 7],
+      "piece" : "Crate"
+    },
+    {
+      "at" : [3, 1, 9],
+      "piece" : "Bones (Corner)"
+    },
+    {
+      "at" : [0, 0, 2],
+      "piece" : "Banner"
+    },
+    {
+      "at" : [0, 0, 0],
+      "piece" : "Banner",
+      "rotation" : 180
+    },
+    {
+      "at" : [0, 1, 9],
+      "piece" : "Banner"
+    },
+    {
+      "at" : [3, 1, 9],
+      "piece" : "Banner"
+    },
+    {
+      "at" : [8, 0, 2],
+      "piece" : "Banner",
+      "rotation" : 90
+    }
+  ],
+  "chunkSize" : 16,
+  "collider" : true,
+  "layers" : [
+    "floor",
+    "walls",
+    "walls 2",
+    "walls 3",
+    "corners",
+    "corners 2",
+    "doors",
+    "decor",
+    "props",
+    "ceiling"
+  ],
+  "pieces" : [
+    {
+      "asset" : "DungeonKit/Pieces/Floor.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "floor",
+      "material" : "",
+      "name" : "Floor",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Floor Cracked.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "floor",
+      "material" : "",
+      "name" : "Floor Cracked",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Floor Grate.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "floor",
+      "material" : "",
+      "name" : "Floor Grate",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Wall.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Wall",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Wall Torch.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Wall Torch",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Wall Corner Inner.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Wall Corner Inner",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Wall Corner Outer.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "corners",
+      "material" : "",
+      "name" : "Wall Corner Outer",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Doorway.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Doorway",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Archway.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Archway",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Cell Bars.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "walls",
+      "material" : "",
+      "name" : "Cell Bars",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Door.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "doors",
+      "material" : "",
+      "name" : "Door",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Stairs.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 2],
+      "layer" : "floor",
+      "material" : "",
+      "name" : "Stairs",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Ceiling.meshbuild",
+      "collider" : "box",
+      "footprint" : [1, 1],
+      "layer" : "ceiling",
+      "material" : "",
+      "name" : "Ceiling",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [4, 0.5, 4]
+    },
+    {
+      "asset" : "DungeonKit/Pieces/Pillar.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Pillar",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Banner.meshbuild",
+      "collider" : "none",
+      "footprint" : [1, 1],
+      "layer" : "decor",
+      "material" : "",
+      "name" : "Banner",
+      "offset" : [0, 0, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Chest.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Chest",
+      "offset" : [0, 0.2, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Barrel.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Barrel",
+      "offset" : [0, 0.2, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Crate.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Crate",
+      "offset" : [0, 0.2, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Bones.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Bones",
+      "offset" : [0, 0.2, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Brazier.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Brazier",
+      "offset" : [0, 0.2, 0],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Chest.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Chest (Wall)",
+      "offset" : [0, 0.2, 1],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Barrel.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Barrel (Corner)",
+      "offset" : [1, 0.2, 1],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Crate.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Crate (Corner)",
+      "offset" : [0.95, 0.2, 0.95],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    },
+    {
+      "asset" : "DungeonKit/Props/Bones.meshbuild",
+      "collider" : "auto",
+      "footprint" : [1, 1],
+      "layer" : "props",
+      "material" : "",
+      "name" : "Bones (Corner)",
+      "offset" : [0.85, 0.2, 0.85],
+      "rotation" : 0,
+      "scale" : [1, 1, 1],
+      "size" : [0, 0, 0]
+    }
+  ]
+}
