@@ -1,0 +1,15 @@
+{
+  "name": "Tiles floor material",
+  "summary": "A tiled floor texture and a ready-made PBR material that uses it.",
+  "description": "A 256 × 256 tiling floor texture and the `Floor.material` from SampleGame: physically based, roughness 0.85, repeated six times across a surface.\n\nUnzip it into your project's `Assets/` folder. The `.meta` files keep the asset IDs, so the material finds its texture as soon as the editor sees them. Drag `Floor.material` onto any mesh, or change its UV scale in the inspector.",
+  "category": "materials",
+  "tags": ["floor", "tiles", "pbr", "texture"],
+  "author": {"name": "The Acro Team", "url": "https://github.com/acro-game-engine"},
+  "license": "MPL-2.0",
+  "license_url": "https://www.mozilla.org/MPL/2.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-10-31",
+  "images": ["cover.svg", "texture.png"],
+  "source": "https://github.com/acro-game-engine/samples/tree/main/Projects/SampleGame/Assets"
+}

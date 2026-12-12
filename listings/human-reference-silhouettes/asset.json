@@ -1,0 +1,25 @@
+{
+  "name": "Human reference silhouettes",
+  "summary": "Front and side silhouettes of a realistic and a stylized human, for fitting models in the Mesh Builder.",
+  "description": "Two pairs of straight-on silhouettes on transparent backgrounds: a realistic adult at 7.5 heads tall and a stylized figure. Each pair is a front view (seen from -Z) and a right view (seen from +X), in an A-pose with the arms clear of the body.\n\nThey are made for the Mesh Builder's `meshBuild.compare`, which overlays a model on its references and measures how well it fits:\n\n```\n{\"path\": \"Models/Human.meshbuild\",\n \"references\": {\"front\": \"References/RealisticHuman/front.png\",\n                \"right\": \"References/RealisticHuman/right.png\"},\n \"referenceSize\": {\"height\": 1.75}}\n```\n\nThey were drawn by a script from published proportions, with no third-party images. Each folder's README lists the measurements.",
+  "category": "2d-art",
+  "tags": [
+    "reference",
+    "character",
+    "mesh builder",
+    "human"
+  ],
+  "author": {
+    "name": "The Acro Team",
+    "url": "https://github.com/acro-game-engine"
+  },
+  "license": "MPL-2.0",
+  "license_url": "https://www.mozilla.org/MPL/2.0/",
+  "version": "1.0.0",
+  "acro": "1.0+",
+  "updated": "2026-12-01",
+  "images": [
+    "cover.svg"
+  ],
+  "source": "https://github.com/acro-game-engine/samples/tree/main/Projects/SampleGame/References"
+}
